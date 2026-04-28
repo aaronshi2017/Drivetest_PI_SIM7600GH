@@ -1,0 +1,40 @@
+{
+    "device_id": "e45f01990709",
+    "sms_number": "14373188687",
+    "PI_number": "14373188687",
+    "plmn": "302720",
+    "earfcn": [
+        675,
+        3050,
+        2435,
+        5060,
+        2050
+    ],
+    "PING_DESTINATION": "google.com",
+    "LTE_B2_AT_Command": "AT+CNBP=0x40000000,0x0000000000000000000000000000000000000000000000000000000000000002,0x000000000000003F",
+    "LTE_AllBand_AT_Command": "AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F",
+    "apn": "ltemobile.apn",
+    "ping_size": 64,
+    "ping_count": 10,
+    "ping_timeout": 12,
+    "sms_message": "test message",
+    "test_sms": true,
+    "test_ping": true,
+    "test_rf": true,
+    "sms_times": 1,
+    "ping_times": 3,
+    "rf_times": 1,
+    "use_random_gps": true,
+    "plmn_mapping": {
+        "rogersplmn": "302720",
+        "stmplmn": "302723",
+        "plmn_mapping": {
+            "ROGERS ROGERS": "302720",
+            "Rogers Wireless ROGERS": "302720",
+            "ROGERS SPACEX SAT ROGERS": "302723",
+            "SpaceX ROGERS": "302723",
+            "ROGERS SATELLITE": "302723",
+            "302 723 ROGERS": "302723"
+        }
+    }
+}

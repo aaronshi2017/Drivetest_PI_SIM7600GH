@@ -1,0 +1,284 @@
+2025-11-06 07:11:05,437 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-11-06 07:39:37,437 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-11-09 05:51:30,092 [lte_test_app] INFO: WebSocket client connected: Address(host='192.168.10.1', port=62860)
+2025-11-09 05:51:49,227 [lte_test_app] INFO: Created TestSession with ID: 06357b58_20251109
+2025-11-09 05:51:49,228 [lte_test_app] INFO: Session 06357b58_20251109 started with test loop
+2025-11-09 05:51:49,232 [lte_test_app] INFO: Starting test loop for session 06357b58_20251109
+2025-11-09 05:51:49,233 [lte_test_app] DEBUG: Initializing TestService
+2025-11-09 05:51:49,257 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-11-09 05:51:49,258 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-11-09 05:51:49,259 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-11-09 05:51:49,260 [lte_test_app] INFO: Sending command: AT
+2025-11-09 05:51:50,762 [lte_test_app] INFO: Complete response received: OK
+2025-11-09 05:51:50,763 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-11-09 05:51:50,764 [lte_test_app] INFO: Processed response: OK
+2025-11-09 05:51:50,765 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-11-09 05:51:50,766 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-11-09 05:51:50,767 [lte_test_app] DEBUG: TestService initialized
+2025-11-09 05:51:50,817 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-11-09 05:51:53,319 [lte_test_app] INFO: Complete response received: OK
+2025-11-09 05:51:53,320 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-11-09 05:51:53,321 [lte_test_app] INFO: Processed response: OK
+2025-11-09 05:51:53,322 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-11-09 05:51:53,322 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-11-09 05:51:54,325 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-11-09 05:51:54,326 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-11-09 05:51:54,327 [lte_test_app] INFO: Processed response: 
+2025-11-09 05:51:54,528 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-11-09 05:51:54,731 [lte_test_app] INFO: Received line: +CMGS: 190 (attempt 1, test 1/1)
+2025-11-09 05:51:54,732 [lte_test_app] INFO: SMS sent successfully at time: 2025-11-09 05:51:54.731893 (attempt 1)
+2025-11-09 05:51:54,732 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-11-09 05:51:54,767 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-11-09 05:51:54,767 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-11-09 05:51:54,768 [lte_test_app] INFO: Sending command: AT
+2025-11-09 05:51:56,271 [lte_test_app] INFO: Complete response received: OK
+2025-11-09 05:51:56,272 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-11-09 05:51:56,273 [lte_test_app] INFO: Processed response: OK
+2025-11-09 05:51:56,273 [lte_test_app] INFO: AT command successful on attempt 1
+2025-11-09 05:51:56,274 [lte_test_app] INFO: Starting ping test with 3 attempts
+2025-11-09 05:51:56,275 [lte_test_app] INFO: Starting ping the 0 test
+2025-11-09 05:52:05,627 [lte_test_app] INFO: Raw ping output: PING google.com(lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65)) from 2605:8d80:680:5fa5:a0a1:b763:b6fe:76fe usb0: 64 data bytes
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=1 ttl=112 time=64.1 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=2 ttl=112 time=62.4 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=3 ttl=112 time=65.4 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=4 ttl=112 time=68.2 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=5 ttl=112 time=62.2 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=6 ttl=112 time=71.0 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=7 ttl=112 time=69.1 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=8 ttl=112 time=67.1 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=9 ttl=112 time=65.8 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=10 ttl=112 time=65.1 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 62.200/66.041/70.964/2.693 ms
+
+2025-11-09 05:52:05,633 [lte_test_app] INFO: Ping test 0 done!
+2025-11-09 05:52:05,664 [lte_test_app] INFO: Ping Test 1/3 saved to DB
+2025-11-09 05:52:05,765 [lte_test_app] INFO: Starting ping the 1 test
+2025-11-09 05:52:14,913 [lte_test_app] INFO: Raw ping output: PING google.com(lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a)) from 2605:8d80:680:5fa5:a0a1:b763:b6fe:76fe usb0: 64 data bytes
+72 bytes from lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a): icmp_seq=1 ttl=112 time=61.6 ms
+72 bytes from lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a): icmp_seq=2 ttl=112 time=93.0 ms
+72 bytes from lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a): icmp_seq=3 ttl=112 time=97.1 ms
+72 bytes from lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a): icmp_seq=4 ttl=112 time=62.8 ms
+72 bytes from lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a): icmp_seq=5 ttl=112 time=64.8 ms
+72 bytes from lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a): icmp_seq=6 ttl=112 time=65.3 ms
+72 bytes from lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a): icmp_seq=7 ttl=112 time=65.6 ms
+72 bytes from lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a): icmp_seq=8 ttl=112 time=65.9 ms
+72 bytes from lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a): icmp_seq=9 ttl=112 time=63.3 ms
+72 bytes from lcyyzn-in-f138.1e100.net (2607:f8b0:4023:1807::8a): icmp_seq=10 ttl=112 time=66.1 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9005ms
+rtt min/avg/max/mdev = 61.636/70.544/97.115/12.376 ms
+
+2025-11-09 05:52:14,915 [lte_test_app] INFO: Ping test 1 done!
+2025-11-09 05:52:14,940 [lte_test_app] INFO: Ping Test 2/3 saved to DB
+2025-11-09 05:52:15,041 [lte_test_app] INFO: Starting ping the 2 test
+2025-11-09 05:52:24,311 [lte_test_app] INFO: Raw ping output: PING google.com(lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66)) from 2605:8d80:680:5fa5:a0a1:b763:b6fe:76fe usb0: 64 data bytes
+72 bytes from lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66): icmp_seq=1 ttl=114 time=68.5 ms
+72 bytes from lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66): icmp_seq=2 ttl=114 time=83.2 ms
+72 bytes from lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66): icmp_seq=3 ttl=114 time=58.4 ms
+72 bytes from lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66): icmp_seq=4 ttl=114 time=68.3 ms
+72 bytes from lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66): icmp_seq=5 ttl=114 time=63.4 ms
+72 bytes from lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66): icmp_seq=6 ttl=114 time=857 ms
+72 bytes from lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66): icmp_seq=7 ttl=114 time=61.9 ms
+72 bytes from lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66): icmp_seq=8 ttl=114 time=74.5 ms
+72 bytes from lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66): icmp_seq=9 ttl=114 time=69.1 ms
+72 bytes from lcyyzb-in-f102.1e100.net (2607:f8b0:4023:1804::66): icmp_seq=10 ttl=114 time=80.8 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9012ms
+rtt min/avg/max/mdev = 58.441/148.486/856.727/236.198 ms
+
+2025-11-09 05:52:24,313 [lte_test_app] INFO: Ping test 2 done!
+2025-11-09 05:52:24,325 [lte_test_app] INFO: Ping Test 3/3 saved to DB
+2025-11-09 05:52:24,427 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-11-09 05:52:24,428 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-11-09 05:52:26,935 [lte_test_app] INFO: Complete response received: OK
+2025-11-09 05:52:26,936 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x4E90,189468487,494,EUTRAN-BAND7,3050,5,5,-61,-603,-341,25', 'OK']
+2025-11-09 05:52:26,937 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x4E90,189468487,494,EUTRAN-BAND7,3050,5,5,-61,-603,-341,25
+OK
+2025-11-09 05:52:26,938 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x4E90,189468487,494,EUTRAN-BAND7,3050,5,5,-61,-603,-341,25
+OK
+2025-11-09 05:52:26,941 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-11-09 05:52:26,966 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-11-09 05:52:32,100 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-11-09 05:52:34,605 [lte_test_app] INFO: Complete response received: OK
+2025-11-09 05:52:34,606 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-11-09 05:52:34,607 [lte_test_app] INFO: Processed response: OK
+2025-11-09 05:52:34,607 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-11-09 05:52:34,608 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-11-09 05:52:35,611 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-11-09 05:52:35,612 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-11-09 05:52:35,612 [lte_test_app] INFO: Processed response: 
+2025-11-09 05:52:35,814 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-11-09 05:52:36,016 [lte_test_app] INFO: Received line: +CMGS: 191 (attempt 1, test 1/1)
+2025-11-09 05:52:36,017 [lte_test_app] INFO: SMS sent successfully at time: 2025-11-09 05:52:36.017395 (attempt 1)
+2025-11-09 05:52:36,018 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-11-09 05:52:36,032 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-11-09 05:52:36,033 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-11-09 05:52:36,033 [lte_test_app] INFO: Sending command: AT
+2025-11-09 05:52:37,536 [lte_test_app] INFO: Complete response received: OK
+2025-11-09 05:52:37,536 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-11-09 05:52:37,537 [lte_test_app] INFO: Processed response: OK
+2025-11-09 05:52:37,538 [lte_test_app] INFO: AT command successful on attempt 1
+2025-11-09 05:52:37,539 [lte_test_app] INFO: Starting ping test with 3 attempts
+2025-11-09 05:52:37,540 [lte_test_app] INFO: Starting ping the 0 test
+2025-11-09 05:52:46,711 [lte_test_app] INFO: Raw ping output: PING google.com(lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65)) from 2605:8d80:680:5fa5:a0a1:b763:b6fe:76fe usb0: 64 data bytes
+72 bytes from lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65): icmp_seq=1 ttl=113 time=71.4 ms
+72 bytes from lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65): icmp_seq=2 ttl=113 time=75.9 ms
+72 bytes from lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65): icmp_seq=3 ttl=113 time=74.3 ms
+72 bytes from lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65): icmp_seq=4 ttl=113 time=62.4 ms
+72 bytes from lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65): icmp_seq=5 ttl=113 time=61.0 ms
+72 bytes from lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65): icmp_seq=6 ttl=113 time=59.6 ms
+72 bytes from lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65): icmp_seq=7 ttl=113 time=77.0 ms
+72 bytes from lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65): icmp_seq=8 ttl=113 time=65.1 ms
+72 bytes from lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65): icmp_seq=9 ttl=113 time=65.5 ms
+72 bytes from lcyyzb-in-f101.1e100.net (2607:f8b0:4023:1804::65): icmp_seq=10 ttl=113 time=68.7 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 59.579/68.091/76.965/5.993 ms
+
+2025-11-09 05:52:46,713 [lte_test_app] INFO: Ping test 0 done!
+2025-11-09 05:52:46,725 [lte_test_app] INFO: Ping Test 1/3 saved to DB
+2025-11-09 05:52:46,826 [lte_test_app] INFO: Starting ping the 1 test
+2025-11-09 05:52:55,997 [lte_test_app] INFO: Raw ping output: PING google.com(lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64)) from 2605:8d80:680:5fa5:a0a1:b763:b6fe:76fe usb0: 64 data bytes
+72 bytes from lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64): icmp_seq=1 ttl=114 time=70.6 ms
+72 bytes from lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64): icmp_seq=2 ttl=114 time=71.4 ms
+72 bytes from lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64): icmp_seq=3 ttl=114 time=75.7 ms
+72 bytes from lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64): icmp_seq=4 ttl=114 time=69.0 ms
+72 bytes from lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64): icmp_seq=5 ttl=114 time=67.2 ms
+72 bytes from lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64): icmp_seq=6 ttl=114 time=88.4 ms
+72 bytes from lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64): icmp_seq=7 ttl=114 time=66.6 ms
+72 bytes from lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64): icmp_seq=8 ttl=114 time=71.4 ms
+72 bytes from lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64): icmp_seq=9 ttl=114 time=67.8 ms
+72 bytes from lcyyzb-in-f100.1e100.net (2607:f8b0:4023:1804::64): icmp_seq=10 ttl=114 time=62.1 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 62.126/71.029/88.446/6.740 ms
+
+2025-11-09 05:52:55,998 [lte_test_app] INFO: Ping test 1 done!
+2025-11-09 05:52:56,015 [lte_test_app] INFO: Ping Test 2/3 saved to DB
+2025-11-09 05:52:56,116 [lte_test_app] INFO: Starting ping the 2 test
+2025-11-09 05:53:05,283 [lte_test_app] INFO: Raw ping output: PING google.com(lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a)) from 2605:8d80:680:5fa5:a0a1:b763:b6fe:76fe usb0: 64 data bytes
+72 bytes from lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a): icmp_seq=1 ttl=114 time=65.1 ms
+72 bytes from lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a): icmp_seq=2 ttl=114 time=89.1 ms
+72 bytes from lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a): icmp_seq=3 ttl=114 time=78.0 ms
+72 bytes from lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a): icmp_seq=4 ttl=114 time=76.2 ms
+72 bytes from lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a): icmp_seq=5 ttl=114 time=64.5 ms
+72 bytes from lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a): icmp_seq=6 ttl=114 time=63.1 ms
+72 bytes from lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a): icmp_seq=7 ttl=114 time=71.5 ms
+72 bytes from lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a): icmp_seq=8 ttl=114 time=69.4 ms
+72 bytes from lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a): icmp_seq=9 ttl=114 time=66.4 ms
+72 bytes from lcyyzb-in-f138.1e100.net (2607:f8b0:4023:1804::8a): icmp_seq=10 ttl=114 time=70.1 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9015ms
+rtt min/avg/max/mdev = 63.087/71.341/89.094/7.534 ms
+
+2025-11-09 05:53:05,284 [lte_test_app] INFO: Ping test 2 done!
+2025-11-09 05:53:05,296 [lte_test_app] INFO: Ping Test 3/3 saved to DB
+2025-11-09 05:53:05,398 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-11-09 05:53:05,399 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-11-09 05:53:07,906 [lte_test_app] INFO: Complete response received: OK
+2025-11-09 05:53:07,907 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x4E90,189468487,494,EUTRAN-BAND7,3050,5,5,-61,-604,-342,25', 'OK']
+2025-11-09 05:53:07,908 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x4E90,189468487,494,EUTRAN-BAND7,3050,5,5,-61,-604,-342,25
+OK
+2025-11-09 05:53:07,909 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x4E90,189468487,494,EUTRAN-BAND7,3050,5,5,-61,-604,-342,25
+OK
+2025-11-09 05:53:07,909 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-11-09 05:53:07,922 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-11-09 05:53:13,055 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-11-09 05:53:15,560 [lte_test_app] INFO: Complete response received: OK
+2025-11-09 05:53:15,561 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-11-09 05:53:15,561 [lte_test_app] INFO: Processed response: OK
+2025-11-09 05:53:15,562 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-11-09 05:53:15,563 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-11-09 05:53:16,565 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-11-09 05:53:16,567 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-11-09 05:53:16,568 [lte_test_app] INFO: Processed response: 
+2025-11-09 05:53:16,770 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-11-09 05:53:16,972 [lte_test_app] INFO: Received line: +CMGS: 192 (attempt 1, test 1/1)
+2025-11-09 05:53:16,973 [lte_test_app] INFO: SMS sent successfully at time: 2025-11-09 05:53:16.973291 (attempt 1)
+2025-11-09 05:53:16,973 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-11-09 05:53:16,986 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-11-09 05:53:16,987 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-11-09 05:53:16,988 [lte_test_app] INFO: Sending command: AT
+2025-11-09 05:53:18,490 [lte_test_app] INFO: Complete response received: OK
+2025-11-09 05:53:18,491 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-11-09 05:53:18,491 [lte_test_app] INFO: Processed response: OK
+2025-11-09 05:53:18,492 [lte_test_app] INFO: AT command successful on attempt 1
+2025-11-09 05:53:18,493 [lte_test_app] INFO: Starting ping test with 3 attempts
+2025-11-09 05:53:18,493 [lte_test_app] INFO: Starting ping the 0 test
+2025-11-09 05:53:27,774 [lte_test_app] INFO: Raw ping output: PING google.com(lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b)) from 2605:8d80:680:5fa5:a0a1:b763:b6fe:76fe usb0: 64 data bytes
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=1 ttl=112 time=74.9 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=2 ttl=112 time=65.1 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=3 ttl=112 time=63.2 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=4 ttl=112 time=69.1 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=5 ttl=112 time=67.6 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=6 ttl=112 time=69.5 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=7 ttl=112 time=64.7 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=8 ttl=112 time=68.0 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=9 ttl=112 time=67.8 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=10 ttl=112 time=73.0 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 63.177/68.302/74.948/3.455 ms
+
+2025-11-09 05:53:27,775 [lte_test_app] INFO: Ping test 0 done!
+2025-11-09 05:53:27,792 [lte_test_app] INFO: Ping Test 1/3 saved to DB
+2025-11-09 05:53:27,893 [lte_test_app] INFO: Starting ping the 1 test
+2025-11-09 05:53:36,998 [lte_test_app] INFO: Raw ping output: PING google.com(lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65)) from 2605:8d80:680:5fa5:a0a1:b763:b6fe:76fe usb0: 64 data bytes
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=1 ttl=112 time=60.6 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=2 ttl=112 time=71.2 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=3 ttl=112 time=70.0 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=4 ttl=112 time=69.0 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=5 ttl=112 time=71.9 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=6 ttl=112 time=192 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=7 ttl=112 time=71.4 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=8 ttl=112 time=66.6 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=9 ttl=112 time=65.4 ms
+72 bytes from lcyyzn-in-f101.1e100.net (2607:f8b0:4023:1807::65): icmp_seq=10 ttl=112 time=67.7 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9012ms
+rtt min/avg/max/mdev = 60.624/80.635/192.432/37.406 ms
+
+2025-11-09 05:53:36,999 [lte_test_app] INFO: Ping test 1 done!
+2025-11-09 05:53:37,010 [lte_test_app] INFO: Ping Test 2/3 saved to DB
+2025-11-09 05:53:37,111 [lte_test_app] INFO: Starting ping the 2 test
+2025-11-09 05:53:47,159 [lte_test_app] INFO: Raw ping output: PING google.com(lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b)) from 2605:8d80:680:5fa5:a0a1:b763:b6fe:76fe usb0: 64 data bytes
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=2 ttl=112 time=205 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=3 ttl=112 time=67.7 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=4 ttl=112 time=68.5 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=5 ttl=112 time=70.3 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=6 ttl=112 time=68.7 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=7 ttl=112 time=64.4 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=8 ttl=112 time=67.0 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=9 ttl=112 time=93.0 ms
+72 bytes from lcyyzn-in-f139.1e100.net (2607:f8b0:4023:1807::8b): icmp_seq=10 ttl=112 time=73.5 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 9 received, 10% packet loss, time 9025ms
+rtt min/avg/max/mdev = 64.403/86.445/204.893/42.624 ms
+
+2025-11-09 05:53:47,160 [lte_test_app] INFO: Ping test 2 done!
+2025-11-09 05:53:47,173 [lte_test_app] INFO: Ping Test 3/3 saved to DB
+2025-11-09 05:53:47,274 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-11-09 05:53:47,275 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-11-09 05:53:49,783 [lte_test_app] INFO: Complete response received: OK
+2025-11-09 05:53:49,783 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x4E90,189468487,494,EUTRAN-BAND7,3050,5,5,-59,-607,-345,23', 'OK']
+2025-11-09 05:53:49,784 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x4E90,189468487,494,EUTRAN-BAND7,3050,5,5,-59,-607,-345,23
+OK
+2025-11-09 05:53:49,785 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x4E90,189468487,494,EUTRAN-BAND7,3050,5,5,-59,-607,-345,23
+OK
+2025-11-09 05:53:49,786 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-11-09 05:53:49,799 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-11-09 05:53:49,949 [lte_test_app] INFO: Session 06357b58_20251109 stopped
+2025-11-09 05:53:49,969 [lte_test_app] INFO: Session 06357b58_20251109 stopped
+2025-11-09 05:53:54,911 [lte_test_app] INFO: Test loop for session 06357b58_20251109 stopped
+2025-11-09 05:54:41,284 [lte_test_app] INFO: WebSocket client disconnected: Address(host='192.168.10.1', port=62860)

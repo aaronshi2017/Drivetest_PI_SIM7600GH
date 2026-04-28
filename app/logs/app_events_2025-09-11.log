@@ -1,0 +1,2122 @@
+2025-09-11 00:00:10,776 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-11 00:00:13,008 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=55508)
+2025-09-11 00:00:29,840 [lte_test_app] INFO: Created TestSession with ID: 88f9d32b_20250911
+2025-09-11 00:00:29,841 [lte_test_app] INFO: Session 88f9d32b_20250911 started with test loop
+2025-09-11 00:00:29,846 [lte_test_app] INFO: Starting test loop for session 88f9d32b_20250911
+2025-09-11 00:00:29,847 [lte_test_app] DEBUG: Initializing TestService
+2025-09-11 00:00:29,863 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-11 00:00:29,864 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-11 00:00:29,865 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-09-11 00:00:29,866 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:00:31,368 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:00:31,368 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:00:31,369 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:00:31,369 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-09-11 00:00:31,370 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-09-11 00:00:31,370 [lte_test_app] DEBUG: TestService initialized
+2025-09-11 00:00:31,397 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:00:33,899 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:00:33,900 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:00:33,901 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:00:33,902 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:00:33,902 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:00:34,904 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:00:34,905 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:00:34,906 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:00:35,108 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:00:35,309 [lte_test_app] INFO: Received line: +CMGS: 113 (attempt 1, test 1/1)
+2025-09-11 00:00:35,315 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:00:35.315405 (attempt 1)
+2025-09-11 00:00:35,317 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:00:35,356 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:00:35,359 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:00:35,360 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:00:36,862 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:00:36,863 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:00:36,864 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:00:36,866 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:00:36,867 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:00:36,869 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:00:46,020 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=116 time=38.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=116 time=36.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=116 time=32.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=4 ttl=116 time=39.3 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=5 ttl=116 time=37.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=6 ttl=116 time=26.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=7 ttl=116 time=35.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=8 ttl=116 time=33.4 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=9 ttl=116 time=27.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=10 ttl=116 time=28.4 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9012ms
+rtt min/avg/max/mdev = 26.623/33.628/39.315/4.479 ms
+
+2025-09-11 00:00:46,022 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:00:46,041 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:00:46,143 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:00:46,144 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:00:48,647 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:00:48,648 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-157,-1142,-807,9', 'OK']
+2025-09-11 00:00:48,649 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-157,-1142,-807,9
+OK
+2025-09-11 00:00:48,649 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-157,-1142,-807,9
+OK
+2025-09-11 00:00:48,649 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:00:48,665 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:00:53,810 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:00:56,312 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:00:56,313 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:00:56,313 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:00:56,314 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:00:56,315 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:00:57,317 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:00:57,317 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:00:57,317 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:00:57,518 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:00:57,723 [lte_test_app] INFO: Received line: +CMGS: 114 (attempt 1, test 1/1)
+2025-09-11 00:00:57,724 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:00:57.724485 (attempt 1)
+2025-09-11 00:00:57,724 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:00:57,739 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:00:57,740 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:00:57,740 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:00:59,242 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:00:59,243 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:00:59,244 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:00:59,245 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:00:59,246 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:00:59,246 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:01:08,373 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=30.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=66.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=35.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=46.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=105 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=51.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=21.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=20.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=39.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=31.7 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 20.630/44.824/105.143/24.105 ms
+
+2025-09-11 00:01:08,374 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:01:08,395 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:01:08,497 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:01:08,500 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:01:11,009 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:01:11,011 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-151,-1152,-807,8', 'OK']
+2025-09-11 00:01:11,013 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-151,-1152,-807,8
+OK
+2025-09-11 00:01:11,014 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-151,-1152,-807,8
+OK
+2025-09-11 00:01:11,016 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:01:11,037 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:01:16,165 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:01:18,667 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:01:18,667 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:01:18,668 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:01:18,669 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:01:18,669 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:01:19,670 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:01:19,671 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:01:19,672 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:01:19,874 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:01:20,075 [lte_test_app] INFO: Received line: +CMGS: 115 (attempt 1, test 1/1)
+2025-09-11 00:01:20,076 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:01:20.076751 (attempt 1)
+2025-09-11 00:01:20,077 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:01:20,089 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:01:20,090 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:01:20,091 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:01:21,593 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:01:21,593 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:01:21,594 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:01:21,594 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:01:21,594 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:01:21,595 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:01:30,678 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=39.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=28.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=41.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=42.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=32.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=33.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=25.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=34.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=32.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=50.4 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 25.015/35.926/50.425/7.100 ms
+
+2025-09-11 00:01:30,679 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:01:30,690 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:01:30,795 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:01:30,796 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:01:33,305 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:01:33,307 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-132,-1149,-832,10', 'OK']
+2025-09-11 00:01:33,308 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-132,-1149,-832,10
+OK
+2025-09-11 00:01:33,309 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-132,-1149,-832,10
+OK
+2025-09-11 00:01:33,310 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:01:33,329 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:01:38,459 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:01:40,961 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:01:40,962 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:01:40,963 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:01:40,963 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:01:40,964 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:01:41,965 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:01:41,966 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:01:41,966 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:01:42,168 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:01:42,369 [lte_test_app] INFO: Received line: +CMGS: 116 (attempt 1, test 1/1)
+2025-09-11 00:01:42,370 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:01:42.370764 (attempt 1)
+2025-09-11 00:01:42,371 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:01:42,381 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:01:42,382 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:01:42,382 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:01:43,883 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:01:43,884 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:01:43,885 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:01:43,886 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:01:43,886 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:01:43,887 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:01:52,953 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=54.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=27.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=41.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=49.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=49.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=31.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=39.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=63.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=37.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=29.4 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 27.299/42.323/63.544/11.243 ms
+
+2025-09-11 00:01:52,954 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:01:52,968 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:01:53,070 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:01:53,070 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:01:55,575 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:01:55,576 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-152,-1147,-811,8', 'OK']
+2025-09-11 00:01:55,577 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-152,-1147,-811,8
+OK
+2025-09-11 00:01:55,579 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-152,-1147,-811,8
+OK
+2025-09-11 00:01:55,580 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:01:55,593 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:02:00,751 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:02:03,261 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:02:03,263 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:02:03,263 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:02:03,264 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:02:03,264 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:02:04,266 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:02:04,266 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:02:04,267 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:02:04,469 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:02:04,670 [lte_test_app] INFO: Received line: +CMGS: 117 (attempt 1, test 1/1)
+2025-09-11 00:02:04,671 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:02:04.671642 (attempt 1)
+2025-09-11 00:02:04,672 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:02:04,685 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:02:04,686 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:02:04,687 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:02:06,189 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:02:06,190 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:02:06,190 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:02:06,191 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:02:06,191 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:02:06,192 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:02:15,300 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=34.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=47.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=48.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=43.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=40.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=25.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=25.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=39.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=51.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=39.1 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 25.145/39.378/50.953/8.409 ms
+
+2025-09-11 00:02:15,302 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:02:15,312 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:02:15,413 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:02:15,414 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:02:17,918 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:02:17,918 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-154,-1148,-816,8', 'OK']
+2025-09-11 00:02:17,919 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-154,-1148,-816,8
+OK
+2025-09-11 00:02:17,920 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-154,-1148,-816,8
+OK
+2025-09-11 00:02:17,921 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:02:17,932 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:02:23,055 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:02:25,556 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:02:25,557 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:02:25,558 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:02:25,559 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:02:25,560 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:02:26,562 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:02:26,563 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:02:26,564 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:02:26,765 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:02:26,968 [lte_test_app] INFO: Received line: +CMGS: 118 (attempt 1, test 1/1)
+2025-09-11 00:02:26,970 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:02:26.970671 (attempt 1)
+2025-09-11 00:02:26,972 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:02:26,996 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:02:26,998 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:02:27,000 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:02:28,504 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:02:28,506 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:02:28,508 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:02:28,510 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:02:28,512 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:02:28,514 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:02:37,597 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=40.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=44.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=30.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=42.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=29.9 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=35.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=54.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=35.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=44.9 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=37.2 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9012ms
+rtt min/avg/max/mdev = 29.902/39.478/54.791/7.040 ms
+
+2025-09-11 00:02:37,599 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:02:37,611 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:02:37,713 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:02:37,714 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:02:40,218 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:02:40,219 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-146,-1134,-801,8', 'OK']
+2025-09-11 00:02:40,220 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-146,-1134,-801,8
+OK
+2025-09-11 00:02:40,220 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-146,-1134,-801,8
+OK
+2025-09-11 00:02:40,221 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:02:40,233 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:02:45,360 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:02:47,863 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:02:47,864 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:02:47,865 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:02:47,866 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:02:47,867 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:02:48,869 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:02:48,870 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:02:48,870 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:02:49,071 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:02:49,273 [lte_test_app] INFO: Received line: +CMGS: 119 (attempt 1, test 1/1)
+2025-09-11 00:02:49,274 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:02:49.274859 (attempt 1)
+2025-09-11 00:02:49,275 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:02:49,288 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:02:49,289 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:02:49,290 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:02:50,792 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:02:50,793 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:02:50,795 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:02:50,796 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:02:50,797 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:02:50,799 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:02:59,861 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=49.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=22.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=52.9 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=32.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=35.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=37.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=31.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=24.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=40.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=34.7 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9005ms
+rtt min/avg/max/mdev = 22.663/36.095/52.912/9.093 ms
+
+2025-09-11 00:02:59,863 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:02:59,875 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:02:59,976 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:02:59,977 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:03:02,481 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:03:02,482 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-147,-1147,-806,9', 'OK']
+2025-09-11 00:03:02,483 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-147,-1147,-806,9
+OK
+2025-09-11 00:03:02,483 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-147,-1147,-806,9
+OK
+2025-09-11 00:03:02,484 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:03:02,494 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:03:07,625 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:03:10,128 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:03:10,131 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:03:10,132 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:03:10,132 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:03:10,132 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:03:11,134 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:03:11,135 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:03:11,136 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:03:11,337 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:03:11,539 [lte_test_app] INFO: Received line: +CMGS: 120 (attempt 1, test 1/1)
+2025-09-11 00:03:11,540 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:03:11.540248 (attempt 1)
+2025-09-11 00:03:11,540 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:03:11,551 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:03:11,551 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:03:11,552 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:03:13,053 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:03:13,054 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:03:13,055 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:03:13,056 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:03:13,057 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:03:13,058 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:03:22,121 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=35.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=39.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=27.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=37.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=32.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=50.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=40.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=40.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=36.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=27.3 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 27.250/36.561/50.725/6.561 ms
+
+2025-09-11 00:03:22,122 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:03:22,147 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:03:22,248 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:03:22,249 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:03:24,753 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:03:24,754 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-151,-1148,-800,8', 'OK']
+2025-09-11 00:03:24,755 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-151,-1148,-800,8
+OK
+2025-09-11 00:03:24,756 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-151,-1148,-800,8
+OK
+2025-09-11 00:03:24,757 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:03:24,780 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:03:29,943 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:03:32,445 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:03:32,447 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:03:32,449 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:03:32,450 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:03:32,452 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:03:33,456 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:03:33,458 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:03:33,459 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:03:33,662 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:03:33,864 [lte_test_app] INFO: Received line: +CMGS: 121 (attempt 1, test 1/1)
+2025-09-11 00:03:33,865 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:03:33.865065 (attempt 1)
+2025-09-11 00:03:33,866 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:03:33,888 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:03:33,889 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:03:33,890 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:03:35,391 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:03:35,392 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:03:35,393 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:03:35,393 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:03:35,393 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:03:35,394 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:03:44,476 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=31.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=56.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=35.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=54.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=30.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=46.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=33.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=38.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=26.9 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=43.4 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9015ms
+rtt min/avg/max/mdev = 26.909/39.729/56.649/9.797 ms
+
+2025-09-11 00:03:44,484 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:03:44,529 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:03:44,636 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:03:44,637 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:03:47,159 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:03:47,168 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-149,-1146,-805,7', 'OK']
+2025-09-11 00:03:47,170 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-149,-1146,-805,7
+OK
+2025-09-11 00:03:47,174 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-149,-1146,-805,7
+OK
+2025-09-11 00:03:47,176 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:03:47,194 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:03:52,322 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:03:54,824 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:03:54,825 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:03:54,827 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:03:54,828 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:03:54,829 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:03:55,832 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:03:55,833 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:03:55,834 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:03:56,038 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:03:56,239 [lte_test_app] INFO: Received line: +CMGS: 122 (attempt 1, test 1/1)
+2025-09-11 00:03:56,241 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:03:56.241252 (attempt 1)
+2025-09-11 00:03:56,242 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:03:56,254 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:03:56,255 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:03:56,255 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:03:57,757 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:03:57,758 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:03:57,759 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:03:57,759 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:03:57,760 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:03:57,761 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:04:06,862 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=53.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=30.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=51.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=36.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=29.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=48.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=48.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=25.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=28.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=25.9 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9008ms
+rtt min/avg/max/mdev = 25.345/37.602/53.304/10.667 ms
+
+2025-09-11 00:04:06,863 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:04:06,877 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:04:06,978 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:04:06,979 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:04:09,484 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:04:09,484 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-147,-1141,-799,9', 'OK']
+2025-09-11 00:04:09,485 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-147,-1141,-799,9
+OK
+2025-09-11 00:04:09,486 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-147,-1141,-799,9
+OK
+2025-09-11 00:04:09,486 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:04:09,497 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:04:14,628 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:04:17,130 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:04:17,131 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:04:17,133 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:04:17,134 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:04:17,135 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:04:18,138 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:04:18,139 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:04:18,140 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:04:18,341 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:04:18,543 [lte_test_app] INFO: Received line: +CMGS: 123 (attempt 1, test 1/1)
+2025-09-11 00:04:18,544 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:04:18.543943 (attempt 1)
+2025-09-11 00:04:18,544 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:04:18,557 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:04:18,558 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:04:18,559 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:04:20,061 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:04:20,061 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:04:20,062 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:04:20,062 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:04:20,063 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:04:20,064 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:04:29,140 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=43.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=38.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=37.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=39.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=34.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=27.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=30.9 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=29.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=48.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=43.4 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 27.384/37.270/48.128/6.414 ms
+
+2025-09-11 00:04:29,141 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:04:29,153 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:04:29,254 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:04:29,256 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:04:31,759 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:04:31,760 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-144,-1131,-802,10', 'OK']
+2025-09-11 00:04:31,760 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-144,-1131,-802,10
+OK
+2025-09-11 00:04:31,760 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-144,-1131,-802,10
+OK
+2025-09-11 00:04:31,761 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:04:31,770 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:04:36,897 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:04:39,398 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:04:39,399 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:04:39,400 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:04:39,401 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:04:39,402 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:04:40,403 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:04:40,404 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:04:40,405 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:04:40,607 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:04:40,809 [lte_test_app] INFO: Received line: +CMGS: 124 (attempt 1, test 1/1)
+2025-09-11 00:04:40,810 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:04:40.810036 (attempt 1)
+2025-09-11 00:04:40,810 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:04:40,822 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:04:40,822 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:04:40,823 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:04:42,324 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:04:42,325 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:04:42,325 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:04:42,326 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:04:42,327 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:04:42,327 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:04:51,432 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=40.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=30.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=27.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=26.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=48.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=23.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=46.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=35.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=31.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=32.2 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 23.346/34.137/48.390/7.939 ms
+
+2025-09-11 00:04:51,433 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:04:51,444 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:04:51,545 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:04:51,546 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:04:54,049 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:04:54,051 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-162,-1135,-782,9', 'OK']
+2025-09-11 00:04:54,051 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-162,-1135,-782,9
+OK
+2025-09-11 00:04:54,052 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-162,-1135,-782,9
+OK
+2025-09-11 00:04:54,053 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:04:54,064 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:04:54,255 [lte_test_app] INFO: Session 88f9d32b_20250911 stopped
+2025-09-11 00:04:59,233 [lte_test_app] INFO: Test loop for session 88f9d32b_20250911 stopped
+2025-09-11 00:06:46,701 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=55508)
+2025-09-11 00:06:59,020 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-11 00:07:01,706 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=59776)
+2025-09-11 00:07:08,691 [lte_test_app] INFO: Created TestSession with ID: b70cb1d5_20250911
+2025-09-11 00:07:08,692 [lte_test_app] INFO: Session b70cb1d5_20250911 started with test loop
+2025-09-11 00:07:08,697 [lte_test_app] INFO: Starting test loop for session b70cb1d5_20250911
+2025-09-11 00:07:08,698 [lte_test_app] DEBUG: Initializing TestService
+2025-09-11 00:07:08,712 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-11 00:07:08,713 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-11 00:07:08,714 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-09-11 00:07:08,715 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:07:10,217 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:10,218 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:07:10,219 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:07:10,220 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-09-11 00:07:10,220 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-09-11 00:07:10,221 [lte_test_app] DEBUG: TestService initialized
+2025-09-11 00:07:10,246 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:07:13,749 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:13,750 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:07:13,750 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:07:13,751 [lte_test_app] ERROR: Attempt 1/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:07:14,751 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:07:18,263 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:18,268 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:07:18,275 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:07:18,276 [lte_test_app] ERROR: Attempt 2/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:07:19,278 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:07:22,789 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:22,790 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:07:22,791 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:07:22,792 [lte_test_app] ERROR: Attempt 3/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:07:23,793 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:07:27,298 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:27,298 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:07:27,298 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:07:27,299 [lte_test_app] ERROR: Attempt 4/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:07:28,303 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:07:31,806 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:31,807 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:07:31,808 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:07:31,809 [lte_test_app] ERROR: Attempt 5/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:07:32,809 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:07:36,312 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:36,313 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:07:36,313 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:07:36,314 [lte_test_app] ERROR: Attempt 6/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:07:37,315 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:07:40,817 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:40,818 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:07:40,818 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:07:40,819 [lte_test_app] ERROR: Attempt 7/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:07:41,821 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:07:45,324 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:45,324 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:07:45,325 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:07:45,325 [lte_test_app] ERROR: Attempt 8/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:07:46,326 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:07:49,829 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:49,830 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:07:49,831 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:07:49,832 [lte_test_app] ERROR: Attempt 9/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:07:50,833 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:07:54,336 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:54,337 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:07:54,337 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:07:54,338 [lte_test_app] ERROR: Attempt 10/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:07:55,339 [lte_test_app] ERROR: No GPS fix after 10 attempts
+2025-09-11 00:07:55,355 [lte_test_app] INFO: Saved fallback GPS (0.0,0.0)
+2025-09-11 00:07:55,356 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:07:57,858 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:07:57,858 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:07:57,859 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:07:57,860 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:07:57,860 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:07:58,862 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:07:58,862 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:07:58,863 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:07:59,064 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:07:59,265 [lte_test_app] INFO: Received line: +CMGS: 125 (attempt 1, test 1/1)
+2025-09-11 00:07:59,266 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:07:59.266522 (attempt 1)
+2025-09-11 00:07:59,268 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:07:59,282 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:07:59,283 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:07:59,284 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:08:00,785 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:00,786 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:08:00,786 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:08:00,787 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:08:00,788 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:08:00,788 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:08:09,895 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=116 time=36.5 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=116 time=49.2 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=116 time=34.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=4 ttl=116 time=31.2 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=5 ttl=116 time=50.4 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=6 ttl=116 time=27.3 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=7 ttl=116 time=31.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=8 ttl=116 time=20.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=9 ttl=116 time=22.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=10 ttl=116 time=25.7 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 20.758/33.080/50.391/9.613 ms
+
+2025-09-11 00:08:09,897 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:08:09,915 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:08:10,017 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:08:10,018 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:08:12,522 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:12,523 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-90,-981,-745,11', 'OK']
+2025-09-11 00:08:12,523 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-90,-981,-745,11
+OK
+2025-09-11 00:08:12,524 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-90,-981,-745,11
+OK
+2025-09-11 00:08:12,524 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:08:12,544 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:08:17,684 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:08:21,187 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:21,188 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:08:21,189 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:08:21,190 [lte_test_app] ERROR: Attempt 1/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:08:22,192 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:08:25,694 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:25,696 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:08:25,697 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:08:25,698 [lte_test_app] ERROR: Attempt 2/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:08:26,698 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:08:30,201 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:30,202 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:08:30,203 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:08:30,203 [lte_test_app] ERROR: Attempt 3/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:08:31,204 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:08:34,706 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:34,707 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:08:34,708 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:08:34,708 [lte_test_app] ERROR: Attempt 4/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:08:35,709 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:08:39,217 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:39,218 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:08:39,219 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:08:39,220 [lte_test_app] ERROR: Attempt 5/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:08:40,221 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:08:43,725 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:43,726 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:08:43,727 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:08:43,728 [lte_test_app] ERROR: Attempt 6/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:08:44,728 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:08:48,231 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:48,232 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:08:48,233 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:08:48,234 [lte_test_app] ERROR: Attempt 7/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:08:49,235 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:08:52,738 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:52,739 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:08:52,740 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:08:52,741 [lte_test_app] ERROR: Attempt 8/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:08:53,741 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:08:57,244 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:08:57,245 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:08:57,246 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:08:57,247 [lte_test_app] ERROR: Attempt 9/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:08:58,248 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-11 00:09:01,751 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:09:01,751 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-11 00:09:01,752 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-11 00:09:01,753 [lte_test_app] ERROR: Attempt 10/10: failed to parse line='+CGPSINFO: ,,,,,,,,'
+2025-09-11 00:09:02,753 [lte_test_app] ERROR: No GPS fix after 10 attempts
+2025-09-11 00:09:02,767 [lte_test_app] INFO: Saved fallback GPS (0.0,0.0)
+2025-09-11 00:09:02,769 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:09:05,271 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:09:05,272 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:09:05,273 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:09:05,274 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:09:05,274 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:09:06,276 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:09:06,277 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:09:06,278 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:09:06,479 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:09:06,681 [lte_test_app] INFO: Received line: +CMGS: 126 (attempt 1, test 1/1)
+2025-09-11 00:09:06,682 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:09:06.682190 (attempt 1)
+2025-09-11 00:09:06,683 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:09:06,698 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:09:06,699 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:09:06,700 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:09:08,201 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:09:08,203 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:09:08,203 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:09:08,204 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:09:08,205 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:09:08,206 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:09:17,330 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=1 ttl=117 time=37.8 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=2 ttl=117 time=31.2 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=3 ttl=117 time=24.4 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=4 ttl=117 time=37.2 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=5 ttl=117 time=31.5 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=6 ttl=117 time=46.4 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=7 ttl=117 time=29.7 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=8 ttl=117 time=42.4 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=9 ttl=117 time=47.3 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=10 ttl=117 time=64.4 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 24.394/39.222/64.427/10.965 ms
+
+2025-09-11 00:09:17,331 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:09:17,346 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:09:17,447 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:09:17,447 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:09:19,951 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:09:19,952 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-108,-982,-726,11', 'OK']
+2025-09-11 00:09:19,953 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-108,-982,-726,11
+OK
+2025-09-11 00:09:19,954 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-108,-982,-726,11
+OK
+2025-09-11 00:09:19,955 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:09:19,970 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:09:20,122 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,137 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,152 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,166 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,179 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,194 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,259 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,274 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,284 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,298 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,313 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,324 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:20,357 [lte_test_app] INFO: Session b70cb1d5_20250911 stopped
+2025-09-11 00:09:25,085 [lte_test_app] INFO: Test loop for session b70cb1d5_20250911 stopped
+2025-09-11 00:19:14,204 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=56862)
+2025-09-11 00:19:40,384 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=59776)
+2025-09-11 00:20:05,500 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=36568)
+2025-09-11 00:20:19,654 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=51046)
+2025-09-11 00:20:29,796 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=48306)
+2025-09-11 00:20:34,226 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=56862)
+2025-09-11 00:20:45,173 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=45536)
+2025-09-11 00:20:45,508 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=36568)
+2025-09-11 00:20:59,660 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=51046)
+2025-09-11 00:21:09,803 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=48306)
+2025-09-11 00:23:21,062 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=47970)
+2025-09-11 00:23:45,226 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=45536)
+2025-09-11 00:24:01,349 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=45768)
+2025-09-11 00:24:16,693 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=51538)
+2025-09-11 00:24:21,074 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=47970)
+2025-09-11 00:24:41,357 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=45768)
+2025-09-11 00:25:04,177 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=51538)
+2025-09-11 00:25:04,517 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=40048)
+2025-09-11 00:25:29,744 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=47498)
+2025-09-11 00:26:04,528 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=40048)
+2025-09-11 00:27:56,878 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=47450)
+2025-09-11 00:28:06,840 [lte_test_app] INFO: Created TestSession with ID: 4d854106_20250911
+2025-09-11 00:28:06,841 [lte_test_app] INFO: Session 4d854106_20250911 started with test loop
+2025-09-11 00:28:06,846 [lte_test_app] INFO: Starting test loop for session 4d854106_20250911
+2025-09-11 00:28:06,846 [lte_test_app] DEBUG: Initializing TestService
+2025-09-11 00:28:06,857 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-11 00:28:06,857 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-11 00:28:06,858 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-09-11 00:28:06,859 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:28:08,360 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:28:08,361 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:28:08,361 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:28:08,362 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-09-11 00:28:08,362 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-09-11 00:28:08,363 [lte_test_app] DEBUG: TestService initialized
+2025-09-11 00:28:08,379 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:28:10,880 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:28:10,881 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:28:10,881 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:28:10,882 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:28:10,882 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:28:11,883 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:28:11,884 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:28:11,885 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:28:12,087 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:28:12,288 [lte_test_app] INFO: Received line: +CMGS: 127 (attempt 1, test 1/1)
+2025-09-11 00:28:12,289 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:28:12.289575 (attempt 1)
+2025-09-11 00:28:12,290 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:28:12,301 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:28:12,303 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:28:12,303 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:28:13,805 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:28:13,805 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:28:13,806 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:28:13,806 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:28:13,806 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:28:13,808 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:28:23,004 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s05-in-x0e.1e100.net (2607:f8b0:400b:80c::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=1 ttl=117 time=34.1 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=2 ttl=117 time=26.8 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=3 ttl=117 time=38.4 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=4 ttl=117 time=29.0 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=5 ttl=117 time=33.9 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=6 ttl=117 time=45.1 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=7 ttl=117 time=48.8 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=8 ttl=117 time=33.0 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=9 ttl=117 time=41.8 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=10 ttl=117 time=30.2 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 26.781/36.106/48.813/6.860 ms
+
+2025-09-11 00:28:23,005 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:28:23,018 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:28:23,120 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:28:23,121 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:28:25,625 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:28:25,628 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-156,-1136,-796,7', 'OK']
+2025-09-11 00:28:25,630 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-156,-1136,-796,7
+OK
+2025-09-11 00:28:25,632 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-156,-1136,-796,7
+OK
+2025-09-11 00:28:25,635 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:28:25,652 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:28:30,787 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:28:33,289 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:28:33,290 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:28:33,290 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:28:33,291 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:28:33,291 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:28:34,292 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:28:34,293 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:28:34,294 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:28:34,496 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:28:34,697 [lte_test_app] INFO: Received line: +CMGS: 128 (attempt 1, test 1/1)
+2025-09-11 00:28:34,698 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:28:34.698773 (attempt 1)
+2025-09-11 00:28:34,699 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:28:34,712 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:28:34,713 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:28:34,714 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:28:36,215 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:28:36,216 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:28:36,216 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:28:36,217 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:28:36,217 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:28:36,218 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:28:45,279 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=37.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=43.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=42.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=30.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=28.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=34.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=31.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=30.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=29.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=27.7 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 27.724/33.540/43.016/5.365 ms
+
+2025-09-11 00:28:45,280 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:28:45,290 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:28:45,391 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:28:45,392 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:28:47,895 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:28:47,896 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-158,-1141,-806,7', 'OK']
+2025-09-11 00:28:47,896 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-158,-1141,-806,7
+OK
+2025-09-11 00:28:47,896 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-158,-1141,-806,7
+OK
+2025-09-11 00:28:47,897 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:28:47,908 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:28:48,032 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=47498)
+2025-09-11 00:28:53,033 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:28:55,535 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:28:55,537 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:28:55,538 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:28:55,539 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:28:55,540 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:28:56,543 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:28:56,544 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:28:56,545 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:28:56,747 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:28:56,948 [lte_test_app] INFO: Received line: +CMGS: 129 (attempt 1, test 1/1)
+2025-09-11 00:28:56,949 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:28:56.949253 (attempt 1)
+2025-09-11 00:28:56,950 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:28:56,962 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:28:56,963 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:28:56,964 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:28:58,466 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:28:58,466 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:28:58,466 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:28:58,467 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:28:58,468 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:28:58,469 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:29:07,563 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=39.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=30.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=35.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=41.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=45.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=50.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=33.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=38.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=44.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=56.9 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9017ms
+rtt min/avg/max/mdev = 30.541/41.671/56.908/7.575 ms
+
+2025-09-11 00:29:07,564 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:29:07,579 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:29:07,681 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:29:07,682 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:29:10,185 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:29:10,186 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-154,-1136,-805,8', 'OK']
+2025-09-11 00:29:10,186 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-154,-1136,-805,8
+OK
+2025-09-11 00:29:10,187 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-154,-1136,-805,8
+OK
+2025-09-11 00:29:10,188 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:29:10,199 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:29:15,343 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:29:17,850 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:29:17,855 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:29:17,857 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:29:17,863 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:29:17,865 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:29:18,872 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:29:18,879 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:29:18,881 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:29:19,086 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:29:19,296 [lte_test_app] INFO: Received line: +CMGS: 130 (attempt 1, test 1/1)
+2025-09-11 00:29:19,304 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:29:19.304233 (attempt 1)
+2025-09-11 00:29:19,307 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:29:19,334 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:29:19,336 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:29:19,338 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:29:20,842 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:29:20,845 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:29:20,847 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:29:20,849 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:29:20,852 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:29:20,855 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:29:29,936 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=32.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=38.9 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=34.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=26.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=26.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=39.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=38.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=34.9 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=29.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=30.9 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 26.360/33.108/39.029/4.565 ms
+
+2025-09-11 00:29:29,937 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:29:29,950 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:29:30,052 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:29:30,053 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:29:32,557 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:29:32,559 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-146,-1132,-806,8', 'OK']
+2025-09-11 00:29:32,561 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-146,-1132,-806,8
+OK
+2025-09-11 00:29:32,563 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-146,-1132,-806,8
+OK
+2025-09-11 00:29:32,565 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:29:32,577 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:29:37,704 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 00:29:40,205 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:29:40,206 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 00:29:40,206 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:29:40,207 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 00:29:40,208 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 00:29:41,210 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 00:29:41,210 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 00:29:41,211 [lte_test_app] INFO: Processed response: 
+2025-09-11 00:29:41,413 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 00:29:41,615 [lte_test_app] INFO: Received line: +CMTI: "ME",0 (attempt 1, test 1/1)
+2025-09-11 00:29:41,816 [lte_test_app] INFO: Received line: +CMGS: 131 (attempt 1, test 1/1)
+2025-09-11 00:29:41,817 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 00:29:41.817624 (attempt 1)
+2025-09-11 00:29:41,818 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 00:29:41,830 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 00:29:41,831 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 00:29:41,832 [lte_test_app] INFO: Sending command: AT
+2025-09-11 00:29:43,334 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:29:43,335 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 00:29:43,335 [lte_test_app] INFO: Processed response: OK
+2025-09-11 00:29:43,336 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 00:29:43,336 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 00:29:43,336 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 00:29:52,434 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:6a28:61c2:f51e:6547:3349:27dd usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=117 time=47.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=117 time=31.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=117 time=30.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=117 time=45.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=117 time=30.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=117 time=26.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=117 time=30.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=117 time=48.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=117 time=27.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=117 time=35.8 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 26.073/35.234/47.971/8.050 ms
+
+2025-09-11 00:29:52,435 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 00:29:52,448 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 00:29:52,549 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 00:29:52,551 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 00:29:55,055 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 00:29:55,059 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-158,-1138,-820,9', 'OK']
+2025-09-11 00:29:55,061 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-158,-1138,-820,9
+OK
+2025-09-11 00:29:55,063 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-158,-1138,-820,9
+OK
+2025-09-11 00:29:55,064 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 00:29:55,088 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 00:29:55,313 [lte_test_app] INFO: Session 4d854106_20250911 stopped
+2025-09-11 00:29:55,346 [lte_test_app] INFO: Session 4d854106_20250911 stopped
+2025-09-11 00:29:55,416 [lte_test_app] INFO: Session 4d854106_20250911 stopped
+2025-09-11 00:29:56,132 [lte_test_app] INFO: Session 4d854106_20250911 stopped
+2025-09-11 00:30:00,204 [lte_test_app] INFO: Test loop for session 4d854106_20250911 stopped
+2025-09-11 00:34:10,225 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=40324)
+2025-09-11 00:34:35,422 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=47450)
+2025-09-11 00:34:49,355 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=43706)
+2025-09-11 00:35:08,639 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=36880)
+2025-09-11 00:35:10,242 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=40324)
+2025-09-11 00:35:19,387 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=50972)
+2025-09-11 00:35:29,362 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=43706)
+2025-09-11 00:35:39,810 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=40282)
+2025-09-11 00:35:48,646 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=36880)
+2025-09-11 00:36:19,414 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=50972)
+2025-09-11 13:06:26,261 [lte_test_app] INFO: Initializing LTEModule with config: {'device_id': 'e45f01990709', 'sms_number': '14373188687', 'PI_number': '14373188687', 'plmn': '302720', 'earfcn': [675, 3050, 2435, 5060], 'PING_DESTINATION': 'google.com', 'LTE_B2_AT_Command': 'AT+CNBP=0x40000000,0x0000000000000000000000000000000000000000000000000000000000000002,0x000000000000003F', 'LTE_AllBand_AT_Command': 'AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F', 'apn': 'ltemobile.apn', 'ping_size': 64, 'ping_count': 10, 'ping_timeout': 12, 'sms_message': 'test message', 'test_sms': True, 'test_ping': True, 'test_rf': True, 'sms_times': 1, 'ping_times': 1, 'rf_times': 1, 'use_random_gps': True, 'plmn_mapping': {'rogersplmn': '302720', 'stmplmn': '302723', 'plmn_mapping': {'ROGERS ROGERS': '302720', 'Rogers Wireless ROGERS': '302720', 'ROGERS SPACEX SAT ROGERS': '302723', 'SpaceX ROGERS': '302723', 'ROGERS SATELLITE': '302723', '302 723 ROGERS': '302723'}}}
+2025-09-11 13:06:26,288 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-11 13:06:26,289 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-11 13:06:26,291 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-09-11 13:06:26,293 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:06:27,794 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:27,795 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:06:27,795 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:06:27,796 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-09-11 13:06:27,796 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-09-11 13:06:27,796 [lte_test_app] INFO: Check modem response:
+2025-09-11 13:06:27,796 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:06:29,297 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:29,298 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:06:29,298 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:06:29,299 [lte_test_app] INFO: Enable modem AT echo:
+2025-09-11 13:06:29,299 [lte_test_app] INFO: Sending command: ATE1
+2025-09-11 13:06:30,800 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:30,801 [lte_test_app] INFO: Raw AT response: ['ATE1', 'OK']
+2025-09-11 13:06:30,801 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:06:30,801 [lte_test_app] INFO: Force LTE only
+2025-09-11 13:06:30,802 [lte_test_app] INFO: Sending command: AT+CNMP=38
+2025-09-11 13:06:32,304 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:32,305 [lte_test_app] INFO: Raw AT response: ['AT+CNMP=38', 'OK']
+2025-09-11 13:06:32,306 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:06:32,308 [lte_test_app] INFO: Set to all bands
+2025-09-11 13:06:32,309 [lte_test_app] INFO: Sending command: AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F
+2025-09-11 13:06:34,813 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:34,813 [lte_test_app] INFO: Raw AT response: ['AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F', 'OK']
+2025-09-11 13:06:34,814 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:06:34,815 [lte_test_app] INFO: Configuring IPv4 and APN:
+2025-09-11 13:06:34,815 [lte_test_app] INFO: Sending command: AT+CGDCONT=1,"IP","ltemobile.apn"
+2025-09-11 13:06:36,317 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:36,317 [lte_test_app] INFO: Raw AT response: ['AT+CGDCONT=1,"IP","ltemobile.apn"', 'OK']
+2025-09-11 13:06:36,318 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:06:36,319 [lte_test_app] INFO: Print out the configured IP and APN
+2025-09-11 13:06:36,319 [lte_test_app] INFO: Sending command: at+cgdcont?
+2025-09-11 13:06:42,344 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:42,345 [lte_test_app] INFO: Raw AT response: ['at+cgdcont?', '+CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0', '+CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1', '+CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', 'OK']
+2025-09-11 13:06:42,347 [lte_test_app] INFO: Processed response: +CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0
++CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1
++CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
+OK
+2025-09-11 13:06:42,348 [lte_test_app] INFO: Setting SMS text mode with AT+CMGF=1
+2025-09-11 13:06:42,349 [lte_test_app] INFO: Sending command: AT+CMGF=1
+2025-09-11 13:06:43,851 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:43,851 [lte_test_app] INFO: Raw AT response: ['AT+CMGF=1', 'OK']
+2025-09-11 13:06:43,852 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:06:43,852 [lte_test_app] INFO: Configuring SMS storage to modem memory with AT+CPMS="ME","ME","ME"
+2025-09-11 13:06:43,852 [lte_test_app] INFO: Sending command: AT+CPMS="ME","ME","ME"
+2025-09-11 13:06:46,355 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:46,355 [lte_test_app] INFO: Raw AT response: ['AT+CPMS="ME","ME","ME"', '+CPMS: 1,23,1,23,1,23', 'OK']
+2025-09-11 13:06:46,355 [lte_test_app] INFO: Processed response: +CPMS: 1,23,1,23,1,23
+OK
+2025-09-11 13:06:46,356 [lte_test_app] INFO: Configuring SMS notifications with AT+CNMI=2,1,0,0,0
+2025-09-11 13:06:46,356 [lte_test_app] INFO: Sending command: AT+CNMI=2,1,0,0,0
+2025-09-11 13:06:47,858 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:47,859 [lte_test_app] INFO: Raw AT response: ['AT+CNMI=2,1,0,0,0', 'OK']
+2025-09-11 13:06:47,860 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:06:47,860 [lte_test_app] INFO: Configuring SMS status report with at+csmp=49,167,0,0
+2025-09-11 13:06:47,861 [lte_test_app] INFO: Sending command: at+csmp=49,167,0,0
+2025-09-11 13:06:49,364 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:49,365 [lte_test_app] INFO: Raw AT response: ['at+csmp=49,167,0,0', 'OK']
+2025-09-11 13:06:49,366 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:06:49,367 [lte_test_app] INFO: Clearing all SMS with AT+CMGD=1,4
+2025-09-11 13:06:49,368 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 13:06:51,870 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:51,872 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 13:06:51,874 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:06:51,876 [lte_test_app] INFO: Print out the assigned IP address
+2025-09-11 13:06:51,877 [lte_test_app] INFO: Sending command: at+cgpaddr=1
+2025-09-11 13:06:55,385 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:06:55,386 [lte_test_app] INFO: Raw AT response: ['at+cgpaddr=1', '+CGPADDR: 1,100.75.121.237', 'OK']
+2025-09-11 13:06:55,386 [lte_test_app] INFO: Processed response: +CGPADDR: 1,100.75.121.237
+OK
+2025-09-11 13:06:55,387 [lte_test_app] INFO: Print out the connected sessions:
+2025-09-11 13:06:55,388 [lte_test_app] INFO: Sending command: at+cgact?
+2025-09-11 13:07:01,397 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:07:01,398 [lte_test_app] INFO: Raw AT response: ['at+cgact?', '+CGACT: 1,1', '+CGACT: 2,1', '+CGACT: 3,0', '+CGACT: 4,0', '+CGACT: 5,0', '+CGACT: 6,1', 'OK']
+2025-09-11 13:07:01,399 [lte_test_app] INFO: Processed response: +CGACT: 1,1
++CGACT: 2,1
++CGACT: 3,0
++CGACT: 4,0
++CGACT: 5,0
++CGACT: 6,1
+OK
+2025-09-11 13:07:01,400 [lte_test_app] INFO: Ensuring modem is ready for SIM card
+2025-09-11 13:07:01,401 [lte_test_app] INFO: Sending command: AT+CPIN?
+2025-09-11 13:07:04,903 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:07:04,904 [lte_test_app] INFO: Raw AT response: ['AT+CPIN?', '+CPIN: READY', 'OK']
+2025-09-11 13:07:04,904 [lte_test_app] INFO: Processed response: +CPIN: READY
+OK
+2025-09-11 13:07:04,905 [lte_test_app] INFO: Sending command: AT+CREG?
+2025-09-11 13:07:08,407 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:07:08,408 [lte_test_app] INFO: Raw AT response: ['AT+CREG?', '+CREG: 0,1', 'OK']
+2025-09-11 13:07:08,409 [lte_test_app] INFO: Processed response: +CREG: 0,1
+OK
+2025-09-11 13:07:08,409 [lte_test_app] INFO: Sending command: AT+COPS=2
+2025-09-11 13:07:10,912 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:07:10,914 [lte_test_app] INFO: Raw AT response: ['AT+COPS=2', 'OK']
+2025-09-11 13:07:10,915 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:07:20,916 [lte_test_app] INFO: Sending command: AT+COPS=1,2,302720,7
+2025-09-11 13:07:26,418 [lte_test_app] INFO: Unsolicited SMS message detected: SMS DONE
+2025-09-11 13:07:36,435 [lte_test_app] INFO: Interface usb0 found in routing table
+2025-09-11 13:07:38,625 [lte_test_app] INFO: Ping via usb0 to google.com output:
+PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=117 time=32.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=117 time=43.7 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=117 time=32.0 ms
+
+--- google.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 31.988/35.903/43.684/5.501 ms
+
+2025-09-11 13:07:38,626 [lte_test_app] INFO: Ping to google.com via usb0 succeeded.
+2025-09-11 13:07:38,630 [lte_test_app] INFO: Final routing table after initialization:
+default via 192.168.225.1 dev usb0 proto dhcp src 192.168.225.48 metric 600 
+192.168.10.0/24 dev end0 proto kernel scope link src 192.168.10.2 metric 101 
+192.168.225.0/24 dev usb0 proto kernel scope link src 192.168.225.48 metric 600 
+
+2025-09-11 13:07:38,631 [lte_test_app] INFO: LTE module initialized successfully with provided config
+2025-09-11 13:07:38,632 [lte_test_app] INFO: Querying SIM number with AT+CNUM
+2025-09-11 13:07:38,632 [lte_test_app] INFO: Sending command: AT+CNUM
+2025-09-11 13:07:40,635 [lte_test_app] INFO: Raw AT response: ['AT+CNUM', '+CNUM: "My Number","+14373188687",145']
+2025-09-11 13:07:40,635 [lte_test_app] INFO: Processed response: +CNUM: "My Number","+14373188687",145
+2025-09-11 13:07:40,636 [lte_test_app] INFO: Retrieved SIM number: 14373188687
+2025-09-11 13:07:41,281 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=43156)
+2025-09-11 13:08:00,662 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=40282)
+2025-09-11 13:08:05,580 [lte_test_app] INFO: Created TestSession with ID: 93cbcb77_20250911
+2025-09-11 13:08:05,580 [lte_test_app] INFO: Session 93cbcb77_20250911 started with test loop
+2025-09-11 13:08:05,584 [lte_test_app] INFO: Starting test loop for session 93cbcb77_20250911
+2025-09-11 13:08:05,584 [lte_test_app] DEBUG: Initializing TestService
+2025-09-11 13:08:05,594 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-11 13:08:05,595 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-11 13:08:05,596 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-09-11 13:08:05,596 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:08:07,098 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:08:07,099 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:08:07,100 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:08:07,101 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-09-11 13:08:07,102 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-09-11 13:08:07,103 [lte_test_app] DEBUG: TestService initialized
+2025-09-11 13:08:07,121 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 13:08:09,624 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:08:09,625 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 13:08:09,626 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:08:09,627 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 13:08:09,628 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 13:08:10,630 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 13:08:10,632 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 13:08:10,632 [lte_test_app] INFO: Processed response: 
+2025-09-11 13:08:10,834 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 13:08:11,037 [lte_test_app] INFO: Received line: +CMGS: 132 (attempt 1, test 1/1)
+2025-09-11 13:08:11,038 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 13:08:11.037971 (attempt 1)
+2025-09-11 13:08:11,038 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 13:08:11,053 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 13:08:11,054 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 13:08:11,055 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:08:12,556 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:08:12,557 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:08:12,557 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:08:12,558 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 13:08:12,558 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 13:08:12,558 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 13:08:21,639 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=117 time=44.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=117 time=45.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=117 time=40.3 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=4 ttl=117 time=53.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=5 ttl=117 time=65.5 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=6 ttl=117 time=45.5 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=7 ttl=117 time=38.5 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=8 ttl=117 time=46.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=9 ttl=117 time=46.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=10 ttl=117 time=43.7 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9012ms
+rtt min/avg/max/mdev = 38.451/46.819/65.496/7.208 ms
+
+2025-09-11 13:08:21,640 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 13:08:21,660 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 13:08:21,762 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 13:08:21,763 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 13:08:24,266 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:08:24,267 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-148,-962,-644,8', 'OK']
+2025-09-11 13:08:24,267 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-148,-962,-644,8
+OK
+2025-09-11 13:08:24,267 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-148,-962,-644,8
+OK
+2025-09-11 13:08:24,268 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 13:08:24,278 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 13:08:29,408 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 13:08:31,911 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:08:31,912 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 13:08:31,913 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:08:31,913 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 13:08:31,914 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 13:08:32,916 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 13:08:32,916 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 13:08:32,917 [lte_test_app] INFO: Processed response: 
+2025-09-11 13:08:33,118 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 13:08:33,319 [lte_test_app] INFO: Received line: +CMGS: 133 (attempt 1, test 1/1)
+2025-09-11 13:08:33,319 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 13:08:33.319909 (attempt 1)
+2025-09-11 13:08:33,320 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 13:08:33,329 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 13:08:33,330 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 13:08:33,330 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:08:34,832 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:08:34,832 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:08:34,833 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:08:34,833 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 13:08:34,833 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 13:08:34,834 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 13:08:43,910 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=117 time=84.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=117 time=52.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=117 time=48.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=4 ttl=117 time=45.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=5 ttl=117 time=44.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=6 ttl=117 time=43.2 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=7 ttl=117 time=42.2 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=8 ttl=117 time=50.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=9 ttl=117 time=48.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=10 ttl=117 time=38.2 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 38.209/49.835/84.865/12.371 ms
+
+2025-09-11 13:08:43,912 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 13:08:43,927 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 13:08:44,029 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 13:08:44,029 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 13:08:46,533 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:08:46,533 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-154,-965,-643,9', 'OK']
+2025-09-11 13:08:46,534 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-154,-965,-643,9
+OK
+2025-09-11 13:08:46,534 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-154,-965,-643,9
+OK
+2025-09-11 13:08:46,535 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 13:08:46,548 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 13:08:51,676 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 13:08:54,178 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:08:54,179 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 13:08:54,180 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:08:54,181 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 13:08:54,182 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 13:08:55,184 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 13:08:55,184 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 13:08:55,185 [lte_test_app] INFO: Processed response: 
+2025-09-11 13:08:55,386 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 13:08:55,587 [lte_test_app] INFO: Received line: +CMGS: 134 (attempt 1, test 1/1)
+2025-09-11 13:08:55,587 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 13:08:55.587744 (attempt 1)
+2025-09-11 13:08:55,588 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 13:08:55,598 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 13:08:55,599 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 13:08:55,599 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:08:57,100 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:08:57,101 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:08:57,101 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:08:57,102 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 13:08:57,102 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 13:08:57,103 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 13:09:06,223 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=117 time=60.4 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=117 time=53.2 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=117 time=53.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=4 ttl=117 time=36.5 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=5 ttl=117 time=43.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=6 ttl=117 time=53.3 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=7 ttl=117 time=51.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=8 ttl=117 time=55.1 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=9 ttl=117 time=49.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=10 ttl=117 time=79.1 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9012ms
+rtt min/avg/max/mdev = 36.515/53.716/79.073/10.485 ms
+
+2025-09-11 13:09:06,224 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 13:09:06,239 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 13:09:06,341 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 13:09:06,342 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 13:09:08,845 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:09:08,846 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-152,-965,-641,8', 'OK']
+2025-09-11 13:09:08,846 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-152,-965,-641,8
+OK
+2025-09-11 13:09:08,846 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-152,-965,-641,8
+OK
+2025-09-11 13:09:08,847 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 13:09:08,856 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 13:09:13,987 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 13:09:16,490 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:09:16,491 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 13:09:16,492 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:09:16,493 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 13:09:16,494 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 13:09:17,495 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 13:09:17,496 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 13:09:17,496 [lte_test_app] INFO: Processed response: 
+2025-09-11 13:09:17,697 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 13:09:17,898 [lte_test_app] INFO: Received line: +CMGS: 135 (attempt 1, test 1/1)
+2025-09-11 13:09:17,899 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 13:09:17.899244 (attempt 1)
+2025-09-11 13:09:17,899 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 13:09:17,914 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 13:09:17,915 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 13:09:17,915 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:09:19,416 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:09:19,417 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:09:19,417 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:09:19,418 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 13:09:19,418 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 13:09:19,418 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 13:09:28,612 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=118 time=24.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=118 time=51.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=118 time=30.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=118 time=59.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=118 time=48.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=118 time=66.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=118 time=43.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=118 time=50.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=118 time=67.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=118 time=40.6 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 24.461/48.265/67.540/13.347 ms
+
+2025-09-11 13:09:28,613 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 13:09:28,628 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 13:09:28,730 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 13:09:28,731 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 13:09:31,235 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:09:31,236 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-154,-970,-645,8', 'OK']
+2025-09-11 13:09:31,236 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-154,-970,-645,8
+OK
+2025-09-11 13:09:31,236 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-154,-970,-645,8
+OK
+2025-09-11 13:09:31,237 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 13:09:31,250 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 13:09:36,379 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 13:09:38,883 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:09:38,884 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 13:09:38,886 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:09:38,887 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 13:09:38,888 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 13:09:39,890 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 13:09:39,890 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 13:09:39,891 [lte_test_app] INFO: Processed response: 
+2025-09-11 13:09:40,092 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 13:09:40,293 [lte_test_app] INFO: Received line: +CMGS: 136 (attempt 1, test 1/1)
+2025-09-11 13:09:40,294 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 13:09:40.294722 (attempt 1)
+2025-09-11 13:09:40,295 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 13:09:40,307 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 13:09:40,307 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 13:09:40,307 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:09:41,808 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:09:41,809 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:09:41,809 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:09:41,810 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 13:09:41,810 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 13:09:41,811 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 13:09:50,893 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=118 time=83.1 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=118 time=94.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=118 time=33.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=118 time=40.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=118 time=57.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=118 time=46.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=118 time=53.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=118 time=55.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=118 time=53.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=118 time=42.1 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 33.189/55.877/94.037/18.001 ms
+
+2025-09-11 13:09:50,895 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 13:09:50,913 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 13:09:51,014 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 13:09:51,015 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 13:09:53,519 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:09:53,519 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-147,-961,-641,8', 'OK']
+2025-09-11 13:09:53,520 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-147,-961,-641,8
+OK
+2025-09-11 13:09:53,520 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-147,-961,-641,8
+OK
+2025-09-11 13:09:53,521 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 13:09:53,533 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 13:09:58,661 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 13:10:01,164 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:10:01,166 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 13:10:01,166 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:10:01,168 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 13:10:01,169 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 13:10:02,171 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 13:10:02,171 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 13:10:02,172 [lte_test_app] INFO: Processed response: 
+2025-09-11 13:10:02,373 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 13:10:02,574 [lte_test_app] INFO: Received line: +CMGS: 137 (attempt 1, test 1/1)
+2025-09-11 13:10:02,574 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 13:10:02.574741 (attempt 1)
+2025-09-11 13:10:02,575 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 13:10:02,586 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 13:10:02,586 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 13:10:02,587 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:10:04,088 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:10:04,088 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:10:04,089 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:10:04,089 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 13:10:04,089 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 13:10:04,090 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 13:10:13,170 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=118 time=47.2 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=118 time=38.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=118 time=46.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=118 time=55.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=118 time=44.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=118 time=61.9 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=118 time=55.9 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=118 time=42.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=118 time=60.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=118 time=43.0 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 38.574/49.609/61.902/7.815 ms
+
+2025-09-11 13:10:13,171 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 13:10:13,186 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 13:10:13,288 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 13:10:13,288 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 13:10:15,792 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:10:15,793 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-149,-961,-629,9', 'OK']
+2025-09-11 13:10:15,793 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-149,-961,-629,9
+OK
+2025-09-11 13:10:15,794 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-149,-961,-629,9
+OK
+2025-09-11 13:10:15,794 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 13:10:15,806 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 13:10:20,936 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 13:10:23,439 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:10:23,440 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 13:10:23,441 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:10:23,442 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 13:10:23,443 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 13:10:24,444 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 13:10:24,445 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 13:10:24,445 [lte_test_app] INFO: Processed response: 
+2025-09-11 13:10:24,646 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 13:10:25,248 [lte_test_app] INFO: Received line: +CMGS: 138 (attempt 1, test 1/1)
+2025-09-11 13:10:25,248 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 13:10:25.248720 (attempt 1)
+2025-09-11 13:10:25,249 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 13:10:25,260 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 13:10:25,260 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 13:10:25,261 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:10:26,762 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:10:26,762 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:10:26,763 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:10:26,763 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 13:10:26,763 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 13:10:26,764 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 13:10:35,925 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=117 time=29.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=117 time=51.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=117 time=41.2 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=4 ttl=117 time=47.5 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=5 ttl=117 time=48.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=6 ttl=117 time=47.1 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=7 ttl=117 time=55.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=8 ttl=117 time=27.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=9 ttl=117 time=27.7 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=10 ttl=117 time=51.7 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 27.558/42.923/55.863/10.201 ms
+
+2025-09-11 13:10:35,926 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 13:10:35,943 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 13:10:36,045 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 13:10:36,045 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 13:10:38,549 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:10:38,549 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-149,-960,-650,8', 'OK']
+2025-09-11 13:10:38,550 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-149,-960,-650,8
+OK
+2025-09-11 13:10:38,550 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-149,-960,-650,8
+OK
+2025-09-11 13:10:38,551 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 13:10:38,562 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 13:10:43,689 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 13:10:46,191 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:10:46,191 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 13:10:46,192 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:10:46,192 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 13:10:46,193 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 13:10:47,194 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 13:10:47,194 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 13:10:47,195 [lte_test_app] INFO: Processed response: 
+2025-09-11 13:10:47,396 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 13:10:47,597 [lte_test_app] INFO: Received line: +CMGS: 139 (attempt 1, test 1/1)
+2025-09-11 13:10:47,598 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 13:10:47.597964 (attempt 1)
+2025-09-11 13:10:47,598 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 13:10:47,608 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 13:10:47,609 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 13:10:47,609 [lte_test_app] INFO: Sending command: AT
+2025-09-11 13:10:49,111 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:10:49,112 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 13:10:49,113 [lte_test_app] INFO: Processed response: OK
+2025-09-11 13:10:49,114 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 13:10:49,115 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 13:10:49,116 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 13:10:58,219 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=117 time=52.4 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=117 time=35.3 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=117 time=67.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=4 ttl=117 time=45.4 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=5 ttl=117 time=48.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=6 ttl=117 time=59.3 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=7 ttl=117 time=57.4 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=8 ttl=117 time=55.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=9 ttl=117 time=52.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=10 ttl=117 time=57.2 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 35.290/53.212/67.820/8.327 ms
+
+2025-09-11 13:10:58,220 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 13:10:58,236 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 13:10:58,338 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 13:10:58,338 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 13:11:00,842 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 13:11:00,842 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-149,-959,-637,8', 'OK']
+2025-09-11 13:11:00,843 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-149,-959,-637,8
+OK
+2025-09-11 13:11:00,843 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935481,36,EUTRAN-BAND12,5060,3,3,-149,-959,-637,8
+OK
+2025-09-11 13:11:00,844 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 13:11:00,855 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 13:11:03,687 [lte_test_app] INFO: Session 93cbcb77_20250911 stopped
+2025-09-11 13:11:05,965 [lte_test_app] INFO: Test loop for session 93cbcb77_20250911 stopped
+2025-09-11 14:25:13,349 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=41488)
+2025-09-11 14:25:43,273 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=43156)
+2025-09-11 14:59:44,935 [lte_test_app] INFO: Created TestSession with ID: e3423397_20250911
+2025-09-11 14:59:44,936 [lte_test_app] INFO: Session e3423397_20250911 started with test loop
+2025-09-11 14:59:44,944 [lte_test_app] INFO: Starting test loop for session e3423397_20250911
+2025-09-11 14:59:44,945 [lte_test_app] DEBUG: Initializing TestService
+2025-09-11 14:59:44,972 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-11 14:59:44,974 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-11 14:59:44,975 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-09-11 14:59:44,976 [lte_test_app] INFO: Sending command: AT
+2025-09-11 14:59:46,478 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 14:59:46,479 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 14:59:46,479 [lte_test_app] INFO: Processed response: OK
+2025-09-11 14:59:46,480 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-09-11 14:59:46,480 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-09-11 14:59:46,480 [lte_test_app] DEBUG: TestService initialized
+2025-09-11 14:59:46,492 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 14:59:48,993 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 14:59:48,994 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 14:59:48,994 [lte_test_app] INFO: Processed response: OK
+2025-09-11 14:59:48,994 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 14:59:48,995 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 14:59:49,996 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 14:59:49,997 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 14:59:49,997 [lte_test_app] INFO: Processed response: 
+2025-09-11 14:59:50,198 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 14:59:50,399 [lte_test_app] INFO: Received line: +CMGS: 140 (attempt 1, test 1/1)
+2025-09-11 14:59:50,400 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 14:59:50.400089 (attempt 1)
+2025-09-11 14:59:50,400 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 14:59:50,410 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 14:59:50,410 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 14:59:50,411 [lte_test_app] INFO: Sending command: AT
+2025-09-11 14:59:51,912 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 14:59:51,913 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 14:59:51,914 [lte_test_app] INFO: Processed response: OK
+2025-09-11 14:59:51,915 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 14:59:51,916 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 14:59:51,917 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 15:00:01,114 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=117 time=44.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=117 time=53.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=117 time=41.7 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=4 ttl=117 time=40.2 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=5 ttl=117 time=39.2 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=6 ttl=117 time=40.9 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=7 ttl=117 time=36.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=8 ttl=117 time=62.3 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=9 ttl=117 time=52.3 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=10 ttl=117 time=52.0 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9014ms
+rtt min/avg/max/mdev = 36.049/46.258/62.308/7.928 ms
+
+2025-09-11 15:00:01,115 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 15:00:01,129 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 15:00:01,230 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 15:00:01,231 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 15:00:03,735 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 15:00:03,736 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9445122,113,EUTRAN-BAND4,2050,5,5,-187,-1162,-767,6', 'OK']
+2025-09-11 15:00:03,736 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9445122,113,EUTRAN-BAND4,2050,5,5,-187,-1162,-767,6
+OK
+2025-09-11 15:00:03,736 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9445122,113,EUTRAN-BAND4,2050,5,5,-187,-1162,-767,6
+OK
+2025-09-11 15:00:03,736 [lte_test_app] ERROR: RF scan 1 reports non STM signal, 302-720, test fails!
+2025-09-11 15:00:03,737 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 15:00:03,746 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 15:00:08,925 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 15:00:11,428 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 15:00:11,429 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 15:00:11,430 [lte_test_app] INFO: Processed response: OK
+2025-09-11 15:00:11,430 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 15:00:11,431 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 15:00:12,434 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 15:00:12,435 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 15:00:12,436 [lte_test_app] INFO: Processed response: 
+2025-09-11 15:00:12,638 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 15:00:12,840 [lte_test_app] INFO: Received line: +CMGS: 141 (attempt 1, test 1/1)
+2025-09-11 15:00:12,841 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 15:00:12.841396 (attempt 1)
+2025-09-11 15:00:12,842 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 15:00:12,863 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 15:00:12,863 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 15:00:12,864 [lte_test_app] INFO: Sending command: AT
+2025-09-11 15:00:14,366 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 15:00:14,367 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 15:00:14,368 [lte_test_app] INFO: Processed response: OK
+2025-09-11 15:00:14,369 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 15:00:14,370 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 15:00:14,370 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 15:00:23,464 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=118 time=102 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=118 time=47.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=118 time=46.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=118 time=45.5 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=118 time=44.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=118 time=92.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=118 time=40.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=118 time=40.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=118 time=39.8 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=118 time=48.0 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 39.756/54.729/101.979/21.573 ms
+
+2025-09-11 15:00:23,466 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 15:00:23,483 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 15:00:23,584 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 15:00:23,585 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 15:00:26,093 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 15:00:26,094 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9445122,113,EUTRAN-BAND4,2050,5,5,-200,-1175,-786,6', 'OK']
+2025-09-11 15:00:26,094 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9445122,113,EUTRAN-BAND4,2050,5,5,-200,-1175,-786,6
+OK
+2025-09-11 15:00:26,095 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9445122,113,EUTRAN-BAND4,2050,5,5,-200,-1175,-786,6
+OK
+2025-09-11 15:00:26,096 [lte_test_app] ERROR: RF scan 1 reports non STM signal, 302-720, test fails!
+2025-09-11 15:00:26,097 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 15:00:26,111 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 15:00:31,239 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 15:00:33,741 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 15:00:33,741 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 15:00:33,742 [lte_test_app] INFO: Processed response: OK
+2025-09-11 15:00:33,742 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 15:00:33,742 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 15:00:34,744 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 15:00:34,745 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 15:00:34,746 [lte_test_app] INFO: Processed response: 
+2025-09-11 15:00:34,948 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 15:00:35,251 [lte_test_app] INFO: Received line: +CMGS: 142 (attempt 1, test 1/1)
+2025-09-11 15:00:35,252 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 15:00:35.252105 (attempt 1)
+2025-09-11 15:00:35,253 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 15:00:35,269 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 15:00:35,270 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 15:00:35,271 [lte_test_app] INFO: Sending command: AT
+2025-09-11 15:00:36,773 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 15:00:36,774 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 15:00:36,775 [lte_test_app] INFO: Processed response: OK
+2025-09-11 15:00:36,776 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 15:00:36,777 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 15:00:36,778 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 15:00:45,990 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=1 ttl=118 time=51.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=2 ttl=118 time=65.3 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=3 ttl=118 time=65.4 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=4 ttl=118 time=57.7 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=5 ttl=118 time=53.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=6 ttl=118 time=41.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=7 ttl=118 time=57.9 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=8 ttl=118 time=55.0 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=9 ttl=118 time=44.6 ms
+72 bytes from yyz10s20-in-x0e.1e100.net (2607:f8b0:400b:804::200e): icmp_seq=10 ttl=118 time=52.3 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9015ms
+rtt min/avg/max/mdev = 41.015/54.390/65.419/7.434 ms
+
+2025-09-11 15:00:45,992 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 15:00:46,007 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 15:00:46,110 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 15:00:46,111 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 15:00:48,614 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 15:00:48,615 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9445122,113,EUTRAN-BAND4,2050,5,5,-200,-1175,-767,6', 'OK']
+2025-09-11 15:00:48,615 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9445122,113,EUTRAN-BAND4,2050,5,5,-200,-1175,-767,6
+OK
+2025-09-11 15:00:48,616 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9445122,113,EUTRAN-BAND4,2050,5,5,-200,-1175,-767,6
+OK
+2025-09-11 15:00:48,616 [lte_test_app] ERROR: RF scan 1 reports non STM signal, 302-720, test fails!
+2025-09-11 15:00:48,616 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 15:00:48,628 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 15:00:49,513 [lte_test_app] INFO: Session e3423397_20250911 stopped
+2025-09-11 15:00:53,738 [lte_test_app] INFO: Test loop for session e3423397_20250911 stopped
+2025-09-11 18:53:14,354 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=49674)
+2025-09-11 18:53:35,832 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=41488)
+2025-09-11 19:00:34,525 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=49674)
+2025-09-11 19:05:10,398 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=39622)
+2025-09-11 19:14:48,980 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=40056)
+2025-09-11 19:15:09,982 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=39622)
+2025-09-11 19:15:09,984 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=40056)
+2025-09-11 19:18:37,199 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-11 19:18:46,409 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=54244)
+2025-09-11 19:18:46,494 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=54258)
+2025-09-11 19:18:55,693 [lte_test_app] ERROR: Error generating report for session e3423397_20250911: 'InstanceState' object has no attribute '_post_inspect'
+Traceback (most recent call last):
+  File "/home/aaron/fast_web_server/app/routes/testAPI.py", line 349, in generate_report
+    sms_tests = db.query(SMSTest()).filter(
+                ^^^^^^^^^^^^^^^^^^^
+  File "/home/aaron/Probe/.venv/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2955, in query
+    return self._query_cls(entities, self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/aaron/Probe/.venv/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 276, in __init__
+    self._set_entities(entities)
+  File "/home/aaron/Probe/.venv/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 288, in _set_entities
+    self._raw_columns = [
+                        ^
+  File "/home/aaron/Probe/.venv/lib/python3.11/site-packages/sqlalchemy/orm/query.py", line 289, in <listcomp>
+    coercions.expect(
+  File "/home/aaron/Probe/.venv/lib/python3.11/site-packages/sqlalchemy/sql/coercions.py", line 388, in expect
+    insp._post_inspect
+AttributeError: 'InstanceState' object has no attribute '_post_inspect'
+
+2025-09-11 20:14:13,039 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=54258)
+2025-09-11 20:14:13,041 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=54244)
+2025-09-11 20:15:07,990 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-11 20:15:15,687 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=38072)
+2025-09-11 20:15:15,752 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=38084)
+2025-09-11 20:15:20,923 [lte_test_app] ERROR: Error generating report for session e3423397_20250911: type object 'SMSTest' has no attribute 'session_id'
+Traceback (most recent call last):
+  File "/home/aaron/fast_web_server/app/routes/testAPI.py", line 350, in generate_report
+    SMSTest.session_id == session_id,
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'SMSTest' has no attribute 'session_id'
+
+2025-09-11 20:16:13,208 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=38084)
+2025-09-11 20:16:13,212 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=38072)
+2025-09-11 20:30:43,103 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-11 20:32:31,567 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=48416)
+2025-09-11 20:32:31,604 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=48418)
+2025-09-11 20:32:35,847 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=40118)
+2025-09-11 20:32:35,921 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=40120)
+2025-09-11 20:33:59,851 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=60154)
+2025-09-11 20:34:31,595 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=48416)
+2025-09-11 20:34:31,633 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=48418)
+2025-09-11 20:35:28,866 [lte_test_app] INFO: Created TestSession with ID: 4890370a_20250911
+2025-09-11 20:35:28,867 [lte_test_app] INFO: Session 4890370a_20250911 started with test loop
+2025-09-11 20:35:28,871 [lte_test_app] INFO: Starting test loop for session 4890370a_20250911
+2025-09-11 20:35:28,872 [lte_test_app] DEBUG: Initializing TestService
+2025-09-11 20:35:28,884 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-11 20:35:28,885 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-11 20:35:28,886 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-09-11 20:35:28,886 [lte_test_app] INFO: Sending command: AT
+2025-09-11 20:35:30,388 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 20:35:30,389 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 20:35:30,389 [lte_test_app] INFO: Processed response: OK
+2025-09-11 20:35:30,390 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-09-11 20:35:30,390 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-09-11 20:35:30,390 [lte_test_app] DEBUG: TestService initialized
+2025-09-11 20:35:30,409 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 20:35:32,911 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 20:35:32,912 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 20:35:32,913 [lte_test_app] INFO: Processed response: OK
+2025-09-11 20:35:32,913 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 20:35:32,914 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 20:35:33,915 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 20:35:33,916 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 20:35:33,916 [lte_test_app] INFO: Processed response: 
+2025-09-11 20:35:34,118 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 20:35:34,319 [lte_test_app] INFO: Received line: +CMGS: 143 (attempt 1, test 1/1)
+2025-09-11 20:35:34,320 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 20:35:34.319970 (attempt 1)
+2025-09-11 20:35:34,320 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 20:35:34,333 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 20:35:34,334 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 20:35:34,334 [lte_test_app] INFO: Sending command: AT
+2025-09-11 20:35:35,836 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 20:35:35,837 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 20:35:35,837 [lte_test_app] INFO: Processed response: OK
+2025-09-11 20:35:35,837 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 20:35:35,838 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 20:35:35,838 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 20:35:44,980 [lte_test_app] INFO: Raw ping output: PING google.com(yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=1 ttl=117 time=37.3 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=2 ttl=117 time=21.0 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=3 ttl=117 time=33.0 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=4 ttl=117 time=28.8 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=5 ttl=117 time=27.3 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=6 ttl=117 time=32.2 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=7 ttl=117 time=29.1 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=8 ttl=117 time=24.6 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=9 ttl=117 time=27.8 ms
+72 bytes from yyz10s17-in-x0e.1e100.net (2607:f8b0:400b:80c::200e): icmp_seq=10 ttl=117 time=22.4 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 21.034/28.352/37.250/4.705 ms
+
+2025-09-11 20:35:44,983 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 20:35:44,997 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 20:35:45,098 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 20:35:45,100 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 20:35:47,604 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 20:35:47,605 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-108,-959,-696,14', 'OK']
+2025-09-11 20:35:47,606 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-108,-959,-696,14
+OK
+2025-09-11 20:35:47,607 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-108,-959,-696,14
+OK
+2025-09-11 20:35:47,608 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 20:35:47,630 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 20:35:52,758 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 20:35:55,260 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 20:35:55,260 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 20:35:55,261 [lte_test_app] INFO: Processed response: OK
+2025-09-11 20:35:55,262 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 20:35:55,263 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 20:35:56,264 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 20:35:56,264 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 20:35:56,265 [lte_test_app] INFO: Processed response: 
+2025-09-11 20:35:56,466 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 20:35:56,669 [lte_test_app] INFO: Received line: +CMGS: 144 (attempt 1, test 1/1)
+2025-09-11 20:35:56,670 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 20:35:56.670609 (attempt 1)
+2025-09-11 20:35:56,672 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 20:35:56,693 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 20:35:56,695 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 20:35:56,697 [lte_test_app] INFO: Sending command: AT
+2025-09-11 20:35:58,199 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 20:35:58,199 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 20:35:58,200 [lte_test_app] INFO: Processed response: OK
+2025-09-11 20:35:58,200 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 20:35:58,200 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 20:35:58,201 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 20:36:07,294 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=117 time=39.2 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=117 time=35.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=117 time=20.8 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=4 ttl=117 time=36.4 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=5 ttl=117 time=28.5 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=6 ttl=117 time=33.3 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=7 ttl=117 time=26.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=8 ttl=117 time=38.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=9 ttl=117 time=33.5 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=10 ttl=117 time=17.5 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9016ms
+rtt min/avg/max/mdev = 17.546/30.942/39.153/6.992 ms
+
+2025-09-11 20:36:07,295 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 20:36:07,306 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 20:36:07,407 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 20:36:07,408 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 20:36:09,912 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 20:36:09,913 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-85,-960,-749,14', 'OK']
+2025-09-11 20:36:09,913 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-85,-960,-749,14
+OK
+2025-09-11 20:36:09,913 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-85,-960,-749,14
+OK
+2025-09-11 20:36:09,913 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 20:36:09,926 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 20:36:15,050 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-11 20:36:17,551 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 20:36:17,552 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-11 20:36:17,553 [lte_test_app] INFO: Processed response: OK
+2025-09-11 20:36:17,553 [lte_test_app] INFO: Attempt 1 for SMS test ID 0 (test 1/1)
+2025-09-11 20:36:17,554 [lte_test_app] INFO: Sending command: AT+CMGS="14373188687"
+2025-09-11 20:36:18,555 [lte_test_app] INFO: Complete response received: AT+CMGS="14373188687"
+2025-09-11 20:36:18,555 [lte_test_app] INFO: Raw AT response: ['AT+CMGS="14373188687"']
+2025-09-11 20:36:18,556 [lte_test_app] INFO: Processed response: 
+2025-09-11 20:36:18,757 [lte_test_app] INFO: Received line: > (attempt 1, test 1/1)
+2025-09-11 20:36:18,959 [lte_test_app] INFO: Received line: +CMGS: 145 (attempt 1, test 1/1)
+2025-09-11 20:36:18,959 [lte_test_app] INFO: SMS sent successfully at time: 2025-09-11 20:36:18.959897 (attempt 1)
+2025-09-11 20:36:18,960 [lte_test_app] INFO: SMS sending with test ID 0 succeeded after 1 attempt(s)
+2025-09-11 20:36:18,976 [lte_test_app] INFO: SMS test completed, clearing sms_test_active flag (test 1/1)
+2025-09-11 20:36:18,976 [lte_test_app] INFO: Attempt 1/10: Check AT command
+2025-09-11 20:36:18,977 [lte_test_app] INFO: Sending command: AT
+2025-09-11 20:36:20,478 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 20:36:20,479 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-11 20:36:20,479 [lte_test_app] INFO: Processed response: OK
+2025-09-11 20:36:20,480 [lte_test_app] INFO: AT command successful on attempt 1
+2025-09-11 20:36:20,480 [lte_test_app] INFO: Starting ping test with 1 attempts
+2025-09-11 20:36:20,481 [lte_test_app] INFO: Starting ping the 0 test
+2025-09-11 20:36:29,542 [lte_test_app] INFO: Raw ping output: PING google.com(yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e)) from 2605:8d80:683:916e:5233:6dc7:235d:b6da usb0: 64 data bytes
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=1 ttl=117 time=22.7 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=2 ttl=117 time=26.7 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=3 ttl=117 time=27.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=4 ttl=117 time=38.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=5 ttl=117 time=39.7 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=6 ttl=117 time=36.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=7 ttl=117 time=28.4 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=8 ttl=117 time=36.0 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=9 ttl=117 time=27.6 ms
+72 bytes from yyz12s07-in-x0e.1e100.net (2607:f8b0:400b:807::200e): icmp_seq=10 ttl=117 time=25.3 ms
+
+--- google.com ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9013ms
+rtt min/avg/max/mdev = 22.665/30.847/39.664/5.776 ms
+
+2025-09-11 20:36:29,543 [lte_test_app] INFO: Ping test 0 done!
+2025-09-11 20:36:29,554 [lte_test_app] INFO: Ping Test 1/1 saved to DB
+2025-09-11 20:36:29,655 [lte_test_app] INFO: Starting RF scan with 1 attempts
+2025-09-11 20:36:29,656 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-11 20:36:32,159 [lte_test_app] INFO: Complete response received: OK
+2025-09-11 20:36:32,160 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-80,-960,-743,14', 'OK']
+2025-09-11 20:36:32,160 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-80,-960,-743,14
+OK
+2025-09-11 20:36:32,161 [lte_test_app] INFO: RF scan 1/1 response: +CPSI: LTE,Online,302-720,0x75DF,9935413,52,EUTRAN-BAND5,2435,2,2,-80,-960,-743,14
+OK
+2025-09-11 20:36:32,161 [lte_test_app] INFO: RF scan 1 completed successfully
+2025-09-11 20:36:32,173 [lte_test_app] INFO: RF scan 1/1 saved to DB
+2025-09-11 20:36:34,188 [lte_test_app] INFO: Session 4890370a_20250911 stopped
+2025-09-11 20:36:37,284 [lte_test_app] INFO: Test loop for session 4890370a_20250911 stopped
+2025-09-11 20:38:36,526 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=40120)
+2025-09-11 20:38:36,530 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=60154)
+2025-09-11 20:38:36,532 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=40118)
+2025-09-11 20:55:41,792 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-11 20:56:39,522 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=51116)
+2025-09-11 20:59:40,829 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=51116)
+2025-09-11 20:59:52,294 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-11 21:01:09,402 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-11 21:02:14,509 [lte_test_app] INFO: WebSocket client connected: Address(host='127.0.0.1', port=48248)
+2025-09-11 21:06:23,780 [lte_test_app] INFO: WebSocket client connected: Address(host='192.168.10.1', port=61470)
+2025-09-11 21:06:38,916 [lte_test_app] INFO: WebSocket client disconnected: Address(host='192.168.10.1', port=61470)
+2025-09-11 21:07:14,600 [lte_test_app] INFO: WebSocket client disconnected: Address(host='127.0.0.1', port=48248)

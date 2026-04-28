@@ -1,0 +1,930 @@
+2025-09-04 12:50:08,570 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 13:58:58,872 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 14:14:50,439 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 18:50:00,449 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 18:53:28,113 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 18:55:45,845 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 18:58:27,076 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 19:04:37,844 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 19:04:50,160 - INFO - Created TestSession with ID: fc51bb7e_20250904
+2025-09-04 19:17:36,906 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 19:18:07,285 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 19:19:49,351 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 19:19:49,480 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 19:20:04,026 - INFO - Created TestSession with ID: 1926d91a_20250904
+2025-09-04 20:16:35,238 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 20:16:35,369 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 20:17:48,578 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 20:17:48,884 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 20:18:09,093 - INFO - Created TestSession with ID: b95f0881_20250904
+2025-09-04 20:18:23,517 - INFO - Created TestResult with ID: 1 for Session ID: b95f0881_20250904
+2025-09-04 21:02:33,584 - INFO - Created TestSession with ID: d8dd4a13_20250904
+2025-09-04 21:02:35,728 - INFO - Created TestResult with ID: 2 for Session ID: d8dd4a13_20250904
+2025-09-04 21:04:08,038 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:05:18,209 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:06:44,688 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:07:24,378 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:34:13,862 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:35:33,763 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:35:33,917 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:35:53,342 - ERROR - Failed to initialize LTE module: module 'serial' has no attribute 'tools'
+2025-09-04 21:45:51,487 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:45:51,818 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:46:02,108 - ERROR - Failed to initialize LTE module: module 'serial' has no attribute 'tools'
+2025-09-04 21:46:56,738 - ERROR - Failed to initialize LTE module: module 'serial' has no attribute 'tools'
+2025-09-04 21:47:34,427 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:47:34,585 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:47:39,224 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 21:47:39,224 - ERROR - Failed to initialize LTE module: LTEModule.init_serialport() got multiple values for argument 'baud'
+2025-09-04 21:51:37,727 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 21:51:37,728 - ERROR - Failed to initialize LTE module: LTEModule.init_serialport() got multiple values for argument 'baud'
+2025-09-04 21:51:53,180 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:51:53,350 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 21:51:56,743 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 21:51:56,744 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 21:51:56,745 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 21:51:56,745 - INFO - Serial port is not open
+2025-09-04 21:51:56,745 - WARNING - /dev/ttyS0 not responsive
+2025-09-04 21:51:56,746 - INFO - Attempt 1/3 - Checking ports: /dev/ttyUSB3
+2025-09-04 21:51:56,749 - INFO - Opened /dev/ttyUSB3 at 115200 baud
+2025-09-04 21:51:56,750 - INFO - Serial port is not open
+2025-09-04 21:51:56,750 - WARNING - /dev/ttyUSB3 not responsive
+2025-09-04 21:51:56,752 - INFO - Attempt 1/3 - Checking ports: /dev/ttyUSB2
+2025-09-04 21:51:56,756 - INFO - Opened /dev/ttyUSB2 at 115200 baud
+2025-09-04 21:51:56,756 - INFO - Serial port is not open
+2025-09-04 21:51:56,756 - WARNING - /dev/ttyUSB2 not responsive
+2025-09-04 21:51:56,759 - WARNING - All available ports failed!
+2025-09-04 21:56:56,785 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 21:56:56,786 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 21:56:56,787 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 21:56:56,788 - INFO - Serial port is not open
+2025-09-04 21:56:56,789 - WARNING - /dev/ttyS0 not responsive
+2025-09-04 21:56:56,790 - INFO - Attempt 1/3 - Checking ports: /dev/ttyUSB3
+2025-09-04 21:56:56,793 - INFO - Opened /dev/ttyUSB3 at 115200 baud
+2025-09-04 21:56:56,794 - INFO - Serial port is not open
+2025-09-04 21:56:56,795 - WARNING - /dev/ttyUSB3 not responsive
+2025-09-04 21:56:56,798 - INFO - Attempt 1/3 - Checking ports: /dev/ttyUSB2
+2025-09-04 21:56:56,803 - INFO - Opened /dev/ttyUSB2 at 115200 baud
+2025-09-04 21:56:56,804 - INFO - Serial port is not open
+2025-09-04 21:56:56,804 - WARNING - /dev/ttyUSB2 not responsive
+2025-09-04 21:56:56,807 - WARNING - All available ports failed!
+2025-09-04 21:58:07,883 - INFO - Starting test for serial port initialization...
+2025-09-04 21:58:07,894 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 21:58:07,894 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 21:58:07,895 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 21:58:07,895 - INFO - Serial port is not open
+2025-09-04 21:58:07,896 - WARNING - /dev/ttyS0 not responsive
+2025-09-04 21:58:07,896 - INFO - Attempt 1/3 - Checking ports: /dev/ttyUSB3
+2025-09-04 21:58:07,899 - INFO - Opened /dev/ttyUSB3 at 115200 baud
+2025-09-04 21:58:07,899 - INFO - Serial port is not open
+2025-09-04 21:58:07,899 - WARNING - /dev/ttyUSB3 not responsive
+2025-09-04 21:58:07,903 - INFO - Attempt 1/3 - Checking ports: /dev/ttyUSB2
+2025-09-04 21:58:07,906 - INFO - Opened /dev/ttyUSB2 at 115200 baud
+2025-09-04 21:58:07,906 - INFO - Serial port is not open
+2025-09-04 21:58:07,906 - WARNING - /dev/ttyUSB2 not responsive
+2025-09-04 21:58:07,909 - WARNING - All available ports failed!
+2025-09-04 21:59:51,503 - INFO - Starting test for serial port initialization...
+2025-09-04 22:00:52,106 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 22:01:35,164 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:01:57,784 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:12:04,471 - INFO - Starting test for serial port initialization...
+2025-09-04 22:12:04,482 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 22:12:04,482 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:12:04,483 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:12:04,483 - ERROR - Error testing /dev/ttyS0: unicode strings are not supported, please encode to bytes: 'AT'
+2025-09-04 22:12:04,484 - INFO - No responsive ports found, retrying...
+2025-09-04 22:12:14,484 - INFO - Attempt 2/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:12:14,485 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:12:14,485 - ERROR - Error testing /dev/ttyS0: unicode strings are not supported, please encode to bytes: 'AT'
+2025-09-04 22:12:14,485 - INFO - No responsive ports found, retrying...
+2025-09-04 22:12:58,326 - INFO - Starting test for serial port initialization...
+2025-09-04 22:13:25,928 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 22:13:39,316 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:13:39,319 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:16:25,038 - INFO - Starting test for serial port initialization...
+2025-09-04 22:16:29,625 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 22:16:31,974 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:16:31,977 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:24:04,883 - INFO - Starting test for serial port initialization...
+2025-09-04 22:24:09,325 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 22:24:11,681 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:24:11,687 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:24:45,100 - WARNING - /dev/ttyS0 not responsive
+2025-09-04 22:35:39,878 - INFO - Starting test for serial port initialization...
+2025-09-04 22:35:44,749 - INFO - Found ports: ['/dev/ttyS0']
+2025-09-04 22:35:44,750 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:35:44,753 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:36:07,493 - INFO - Sending command: AT
+2025-09-04 22:36:08,996 - INFO - Complete response received: OK
+2025-09-04 22:36:08,997 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 22:36:08,998 - INFO - Processed response: OK
+2025-09-04 22:36:08,999 - INFO - /dev/ttyS0 is responsive
+2025-09-04 22:36:09,000 - INFO - Successfully initialized serial port: /dev/ttyS0
+2025-09-04 22:36:36,173 - INFO - Starting test for serial port initialization...
+2025-09-04 22:36:36,178 - INFO - Found ports: ['/dev/ttyS0']
+2025-09-04 22:36:36,179 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:36:36,179 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:36:36,180 - INFO - Sending command: AT
+2025-09-04 22:36:37,681 - INFO - Complete response received: OK
+2025-09-04 22:36:37,682 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 22:36:37,683 - INFO - Processed response: OK
+2025-09-04 22:36:37,683 - INFO - /dev/ttyS0 is responsive
+2025-09-04 22:36:37,684 - INFO - Successfully initialized serial port: /dev/ttyS0
+2025-09-04 22:36:37,684 - INFO - Check modem response:
+2025-09-04 22:36:37,685 - INFO - Sending command: AT
+2025-09-04 22:36:39,186 - INFO - Complete response received: OK
+2025-09-04 22:36:39,187 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 22:36:39,188 - INFO - Processed response: OK
+2025-09-04 22:36:39,188 - INFO - Enable modem AT echo:
+2025-09-04 22:36:39,189 - INFO - Sending command: ATE1
+2025-09-04 22:36:40,690 - INFO - Complete response received: OK
+2025-09-04 22:36:40,690 - INFO - Raw AT response: ['ATE1', 'OK']
+2025-09-04 22:36:40,691 - INFO - Processed response: OK
+2025-09-04 22:36:40,691 - INFO - Force LTE only
+2025-09-04 22:36:40,691 - INFO - Sending command: AT+CNMP=38
+2025-09-04 22:36:42,193 - INFO - Complete response received: OK
+2025-09-04 22:36:42,193 - INFO - Raw AT response: ['AT+CNMP=38', 'OK']
+2025-09-04 22:36:42,194 - INFO - Processed response: OK
+2025-09-04 22:36:42,194 - INFO - Set to all bands
+2025-09-04 22:36:42,194 - INFO - Sending command: AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F
+2025-09-04 22:36:44,697 - INFO - Complete response received: OK
+2025-09-04 22:36:44,697 - INFO - Raw AT response: ['AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F', 'OK']
+2025-09-04 22:36:44,697 - INFO - Processed response: OK
+2025-09-04 22:36:44,698 - INFO - Configuring IPv4 and APN:
+2025-09-04 22:36:44,698 - INFO - Sending command: AT+CGDCONT=1,"IP","ltemobile.apn"
+2025-09-04 22:36:46,201 - INFO - Complete response received: OK
+2025-09-04 22:36:46,202 - INFO - Raw AT response: ['AT+CGDCONT=1,"IP","ltemobile.apn"', 'OK']
+2025-09-04 22:36:46,202 - INFO - Processed response: OK
+2025-09-04 22:36:46,203 - INFO - Print out the configured IP and APN
+2025-09-04 22:36:46,203 - INFO - Sending command: at+cgdcont?
+2025-09-04 22:36:52,229 - INFO - Complete response received: OK
+2025-09-04 22:36:52,229 - INFO - Raw AT response: ['at+cgdcont?', '+CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0', '+CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1', '+CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', 'OK']
+2025-09-04 22:36:52,230 - INFO - Processed response: +CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0
++CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1
++CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
+OK
+2025-09-04 22:36:52,230 - INFO - Setting SMS text mode with AT+CMGF=1
+2025-09-04 22:36:52,230 - INFO - Sending command: AT+CMGF=1
+2025-09-04 22:36:53,732 - INFO - Complete response received: OK
+2025-09-04 22:36:53,733 - INFO - Raw AT response: ['AT+CMGF=1', 'OK']
+2025-09-04 22:36:53,733 - INFO - Processed response: OK
+2025-09-04 22:36:53,734 - INFO - Configuring SMS storage to modem memory with AT+CPMS="ME","ME","ME"
+2025-09-04 22:36:53,734 - INFO - Sending command: AT+CPMS="ME","ME","ME"
+2025-09-04 22:36:56,239 - INFO - Complete response received: OK
+2025-09-04 22:36:56,240 - INFO - Raw AT response: ['AT+CPMS="ME","ME","ME"', '+CPMS: 2,23,2,23,2,23', 'OK']
+2025-09-04 22:36:56,240 - INFO - Processed response: +CPMS: 2,23,2,23,2,23
+OK
+2025-09-04 22:36:56,241 - INFO - Configuring SMS notifications with AT+CNMI=2,1,0,0,0
+2025-09-04 22:36:56,241 - INFO - Sending command: AT+CNMI=2,1,0,0,0
+2025-09-04 22:36:57,744 - INFO - Complete response received: OK
+2025-09-04 22:36:57,744 - INFO - Raw AT response: ['AT+CNMI=2,1,0,0,0', 'OK']
+2025-09-04 22:36:57,745 - INFO - Processed response: OK
+2025-09-04 22:36:57,745 - INFO - Configuring SMS status report with at+csmp=49,167,0,0
+2025-09-04 22:36:57,746 - INFO - Sending command: at+csmp=49,167,0,0
+2025-09-04 22:36:59,248 - INFO - Complete response received: OK
+2025-09-04 22:36:59,249 - INFO - Raw AT response: ['at+csmp=49,167,0,0', 'OK']
+2025-09-04 22:36:59,250 - INFO - Processed response: OK
+2025-09-04 22:36:59,250 - INFO - Clearing all SMS with AT+CMGD=1,4
+2025-09-04 22:36:59,251 - INFO - Sending command: AT+CMGD=1,4
+2025-09-04 22:37:01,753 - INFO - Complete response received: OK
+2025-09-04 22:37:01,754 - INFO - Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-04 22:37:01,754 - INFO - Processed response: OK
+2025-09-04 22:37:01,755 - INFO - Print out the assigned IP address
+2025-09-04 22:37:01,755 - INFO - Sending command: at+cgpaddr=1
+2025-09-04 22:37:05,259 - INFO - Complete response received: OK
+2025-09-04 22:37:05,259 - INFO - Raw AT response: ['at+cgpaddr=1', '+CGPADDR: 1,10.211.30.20', 'OK']
+2025-09-04 22:37:05,260 - INFO - Processed response: +CGPADDR: 1,10.211.30.20
+OK
+2025-09-04 22:37:05,260 - INFO - Print out the connected sessions:
+2025-09-04 22:37:05,261 - INFO - Sending command: at+cgact?
+2025-09-04 22:37:11,270 - INFO - Complete response received: OK
+2025-09-04 22:37:11,270 - INFO - Raw AT response: ['at+cgact?', '+CGACT: 1,1', '+CGACT: 2,1', '+CGACT: 3,0', '+CGACT: 4,0', '+CGACT: 5,0', '+CGACT: 6,1', 'OK']
+2025-09-04 22:37:11,271 - INFO - Processed response: +CGACT: 1,1
++CGACT: 2,1
++CGACT: 3,0
++CGACT: 4,0
++CGACT: 5,0
++CGACT: 6,1
+OK
+2025-09-04 22:37:11,271 - INFO - Ensuring modem is ready for SIM card
+2025-09-04 22:37:11,272 - INFO - Sending command: AT+CPIN?
+2025-09-04 22:37:14,775 - INFO - Complete response received: OK
+2025-09-04 22:37:14,775 - INFO - Raw AT response: ['AT+CPIN?', '+CPIN: READY', 'OK']
+2025-09-04 22:37:14,776 - INFO - Processed response: +CPIN: READY
+OK
+2025-09-04 22:37:14,776 - INFO - Sending command: AT+CREG?
+2025-09-04 22:37:18,278 - INFO - Complete response received: OK
+2025-09-04 22:37:18,278 - INFO - Raw AT response: ['AT+CREG?', '+CREG: 0,1', 'OK']
+2025-09-04 22:37:18,278 - INFO - Processed response: +CREG: 0,1
+OK
+2025-09-04 22:37:18,283 - INFO - Interface eth0 does not exist: Device "eth0" does not exist.
+
+2025-09-04 22:37:18,283 - INFO - eth0 not found, attempting RNDIS reset...
+2025-09-04 22:56:41,661 - INFO - Starting test for serial port initialization...
+2025-09-04 22:56:41,679 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 22:56:41,679 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:56:41,681 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:56:41,681 - INFO - Sending command: AT
+2025-09-04 22:56:43,183 - INFO - Complete response received: OK
+2025-09-04 22:56:43,189 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 22:56:43,189 - INFO - Processed response: OK
+2025-09-04 22:56:43,190 - INFO - /dev/ttyS0 is responsive
+2025-09-04 22:56:43,190 - INFO - Successfully initialized serial port: /dev/ttyS0
+2025-09-04 22:56:43,190 - INFO - Check modem response:
+2025-09-04 22:56:43,191 - INFO - Sending command: AT
+2025-09-04 22:56:44,692 - INFO - Complete response received: OK
+2025-09-04 22:56:44,693 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 22:56:44,695 - INFO - Processed response: OK
+2025-09-04 22:56:44,696 - INFO - Enable modem AT echo:
+2025-09-04 22:56:44,697 - INFO - Sending command: ATE1
+2025-09-04 22:56:46,205 - INFO - Complete response received: OK
+2025-09-04 22:56:46,206 - INFO - Raw AT response: ['ATE1', 'OK']
+2025-09-04 22:56:46,206 - INFO - Processed response: OK
+2025-09-04 22:56:46,206 - INFO - Force LTE only
+2025-09-04 22:56:46,207 - INFO - Sending command: AT+CNMP=38
+2025-09-04 22:56:47,714 - INFO - Complete response received: OK
+2025-09-04 22:56:47,715 - INFO - Raw AT response: ['AT+CNMP=38', 'OK']
+2025-09-04 22:56:47,716 - INFO - Processed response: OK
+2025-09-04 22:56:47,716 - INFO - Set to all bands
+2025-09-04 22:56:47,721 - INFO - Sending command: AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F
+2025-09-04 22:56:50,232 - INFO - Complete response received: OK
+2025-09-04 22:56:50,232 - INFO - Raw AT response: ['AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F', 'OK']
+2025-09-04 22:56:50,233 - INFO - Processed response: OK
+2025-09-04 22:56:50,233 - INFO - Configuring IPv4 and APN:
+2025-09-04 22:56:50,234 - INFO - Sending command: AT+CGDCONT=1,"IP","ltemobile.apn"
+2025-09-04 22:56:51,736 - INFO - Complete response received: OK
+2025-09-04 22:56:51,738 - INFO - Raw AT response: ['AT+CGDCONT=1,"IP","ltemobile.apn"', 'OK']
+2025-09-04 22:56:51,738 - INFO - Processed response: OK
+2025-09-04 22:56:51,738 - INFO - Print out the configured IP and APN
+2025-09-04 22:56:51,738 - INFO - Sending command: at+cgdcont?
+2025-09-04 22:56:57,749 - INFO - Complete response received: OK
+2025-09-04 22:56:57,749 - INFO - Raw AT response: ['at+cgdcont?', '+CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0', '+CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1', '+CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', 'OK']
+2025-09-04 22:56:57,749 - INFO - Processed response: +CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0
++CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1
++CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
+OK
+2025-09-04 22:56:57,750 - INFO - Setting SMS text mode with AT+CMGF=1
+2025-09-04 22:56:57,750 - INFO - Sending command: AT+CMGF=1
+2025-09-04 22:56:59,251 - INFO - Complete response received: OK
+2025-09-04 22:56:59,251 - INFO - Raw AT response: ['AT+CMGF=1', 'OK']
+2025-09-04 22:56:59,251 - INFO - Processed response: OK
+2025-09-04 22:56:59,251 - INFO - Configuring SMS storage to modem memory with AT+CPMS="ME","ME","ME"
+2025-09-04 22:56:59,252 - INFO - Sending command: AT+CPMS="ME","ME","ME"
+2025-09-04 22:57:01,754 - INFO - Complete response received: OK
+2025-09-04 22:57:01,755 - INFO - Raw AT response: ['AT+CPMS="ME","ME","ME"', '+CPMS: 0,23,0,23,0,23', 'OK']
+2025-09-04 22:57:01,755 - INFO - Processed response: +CPMS: 0,23,0,23,0,23
+OK
+2025-09-04 22:57:01,755 - INFO - Configuring SMS notifications with AT+CNMI=2,1,0,0,0
+2025-09-04 22:57:01,756 - INFO - Sending command: AT+CNMI=2,1,0,0,0
+2025-09-04 22:57:03,258 - INFO - Complete response received: OK
+2025-09-04 22:57:03,258 - INFO - Raw AT response: ['AT+CNMI=2,1,0,0,0', 'OK']
+2025-09-04 22:57:03,259 - INFO - Processed response: OK
+2025-09-04 22:57:03,259 - INFO - Configuring SMS status report with at+csmp=49,167,0,0
+2025-09-04 22:57:03,260 - INFO - Sending command: at+csmp=49,167,0,0
+2025-09-04 22:57:04,762 - INFO - Complete response received: OK
+2025-09-04 22:57:04,762 - INFO - Raw AT response: ['at+csmp=49,167,0,0', 'OK']
+2025-09-04 22:57:04,763 - INFO - Processed response: OK
+2025-09-04 22:57:04,763 - INFO - Clearing all SMS with AT+CMGD=1,4
+2025-09-04 22:57:04,763 - INFO - Sending command: AT+CMGD=1,4
+2025-09-04 22:57:07,264 - INFO - Complete response received: OK
+2025-09-04 22:57:07,264 - INFO - Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-04 22:57:07,264 - INFO - Processed response: OK
+2025-09-04 22:57:07,265 - INFO - Print out the assigned IP address
+2025-09-04 22:57:07,265 - INFO - Sending command: at+cgpaddr=1
+2025-09-04 22:57:10,768 - INFO - Complete response received: OK
+2025-09-04 22:57:10,769 - INFO - Raw AT response: ['at+cgpaddr=1', '+CGPADDR: 1,10.137.167.136', 'OK']
+2025-09-04 22:57:10,769 - INFO - Processed response: +CGPADDR: 1,10.137.167.136
+OK
+2025-09-04 22:57:10,770 - INFO - Print out the connected sessions:
+2025-09-04 22:57:10,770 - INFO - Sending command: at+cgact?
+2025-09-04 22:57:16,780 - INFO - Complete response received: OK
+2025-09-04 22:57:16,781 - INFO - Raw AT response: ['at+cgact?', '+CGACT: 1,1', '+CGACT: 2,1', '+CGACT: 3,0', '+CGACT: 4,0', '+CGACT: 5,0', '+CGACT: 6,1', 'OK']
+2025-09-04 22:57:16,781 - INFO - Processed response: +CGACT: 1,1
++CGACT: 2,1
++CGACT: 3,0
++CGACT: 4,0
++CGACT: 5,0
++CGACT: 6,1
+OK
+2025-09-04 22:57:16,782 - INFO - Ensuring modem is ready for SIM card
+2025-09-04 22:57:16,782 - INFO - Sending command: AT+CPIN?
+2025-09-04 22:57:20,285 - INFO - Complete response received: OK
+2025-09-04 22:57:20,286 - INFO - Raw AT response: ['AT+CPIN?', '+CPIN: READY', 'OK']
+2025-09-04 22:57:20,286 - INFO - Processed response: +CPIN: READY
+OK
+2025-09-04 22:57:20,287 - INFO - Sending command: AT+CREG?
+2025-09-04 22:57:23,790 - INFO - Complete response received: OK
+2025-09-04 22:57:23,790 - INFO - Raw AT response: ['AT+CREG?', '+CREG: 0,1', 'OK']
+2025-09-04 22:57:23,792 - INFO - Processed response: +CREG: 0,1
+OK
+2025-09-04 22:57:23,806 - INFO - Interface eth0 found in routing table
+2025-09-04 22:57:35,866 - INFO - Ping via eth0 to 8.8.8.8 output:
+PING 8.8.8.8 (8.8.8.8) from 192.168.225.43 eth0: 64(92) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2051ms
+
+
+2025-09-04 22:57:35,867 - INFO - Ping via eth0 to 8.8.8.8 failed: 
+2025-09-04 22:57:35,867 - INFO - Initial ping to 8.8.8.8 failed, attempting to ping www.google.com
+2025-09-04 22:57:38,050 - INFO - Ping via eth0 to www.google.com output:
+PING www.google.com(yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004)) from 2605:8d80:681:86b1:c346:ff35:41c4:c73d eth0: 64 data bytes
+72 bytes from yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004): icmp_seq=1 ttl=118 time=33.6 ms
+72 bytes from yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004): icmp_seq=2 ttl=118 time=53.0 ms
+72 bytes from yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004): icmp_seq=3 ttl=118 time=42.1 ms
+
+--- www.google.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2001ms
+rtt min/avg/max/mdev = 33.617/42.901/52.997/7.932 ms
+
+2025-09-04 22:57:38,051 - INFO - Ping to 8.8.8.8 via eth0 succeeded.
+2025-09-04 22:57:38,054 - INFO - Final routing table after initialization:
+default via 192.168.225.1 dev eth0 proto dhcp src 192.168.225.43 metric 600 
+192.168.10.0/24 dev end0 proto kernel scope link src 192.168.10.2 metric 101 
+192.168.225.0/24 dev eth0 proto kernel scope link src 192.168.225.43 metric 600 
+
+2025-09-04 22:57:38,055 - INFO - Serial port initialized successfully: /dev/ttyS0
+2025-09-04 22:57:39,260 - INFO - Starting test for serial port initialization...
+2025-09-04 22:57:39,271 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 22:57:39,271 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:57:39,271 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:57:39,272 - INFO - Sending command: AT
+2025-09-04 22:57:40,773 - INFO - Complete response received: OK
+2025-09-04 22:57:40,773 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 22:57:40,773 - INFO - Processed response: OK
+2025-09-04 22:57:40,774 - INFO - /dev/ttyS0 is responsive
+2025-09-04 22:57:40,774 - INFO - Successfully initialized serial port: /dev/ttyS0
+2025-09-04 22:57:40,774 - INFO - Check modem response:
+2025-09-04 22:57:40,774 - INFO - Sending command: AT
+2025-09-04 22:57:42,275 - INFO - Complete response received: OK
+2025-09-04 22:57:42,275 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 22:57:42,275 - INFO - Processed response: OK
+2025-09-04 22:57:42,276 - INFO - Enable modem AT echo:
+2025-09-04 22:57:42,276 - INFO - Sending command: ATE1
+2025-09-04 22:57:43,777 - INFO - Complete response received: OK
+2025-09-04 22:57:43,777 - INFO - Raw AT response: ['ATE1', 'OK']
+2025-09-04 22:57:43,777 - INFO - Processed response: OK
+2025-09-04 22:57:43,777 - INFO - Force LTE only
+2025-09-04 22:57:43,778 - INFO - Sending command: AT+CNMP=38
+2025-09-04 22:57:45,279 - INFO - Complete response received: OK
+2025-09-04 22:57:45,279 - INFO - Raw AT response: ['AT+CNMP=38', 'OK']
+2025-09-04 22:57:45,280 - INFO - Processed response: OK
+2025-09-04 22:57:45,281 - INFO - Set to all bands
+2025-09-04 22:57:45,281 - INFO - Sending command: AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F
+2025-09-04 22:57:47,783 - INFO - Complete response received: OK
+2025-09-04 22:57:47,784 - INFO - Raw AT response: ['AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F', 'OK']
+2025-09-04 22:57:47,784 - INFO - Processed response: OK
+2025-09-04 22:57:47,784 - INFO - Configuring IPv4 and APN:
+2025-09-04 22:57:47,784 - INFO - Sending command: AT+CGDCONT=1,"IP","ltemobile.apn"
+2025-09-04 22:57:49,286 - INFO - Complete response received: OK
+2025-09-04 22:57:49,287 - INFO - Raw AT response: ['AT+CGDCONT=1,"IP","ltemobile.apn"', 'OK']
+2025-09-04 22:57:49,287 - INFO - Processed response: OK
+2025-09-04 22:57:49,287 - INFO - Print out the configured IP and APN
+2025-09-04 22:57:49,288 - INFO - Sending command: at+cgdcont?
+2025-09-04 22:57:55,309 - INFO - Complete response received: OK
+2025-09-04 22:57:55,310 - INFO - Raw AT response: ['at+cgdcont?', '+CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0', '+CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1', '+CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', 'OK']
+2025-09-04 22:57:55,310 - INFO - Processed response: +CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0
++CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1
++CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
+OK
+2025-09-04 22:57:55,310 - INFO - Setting SMS text mode with AT+CMGF=1
+2025-09-04 22:57:55,311 - INFO - Sending command: AT+CMGF=1
+2025-09-04 22:57:56,813 - INFO - Complete response received: OK
+2025-09-04 22:57:56,813 - INFO - Raw AT response: ['AT+CMGF=1', 'OK']
+2025-09-04 22:57:56,814 - INFO - Processed response: OK
+2025-09-04 22:57:56,814 - INFO - Configuring SMS storage to modem memory with AT+CPMS="ME","ME","ME"
+2025-09-04 22:57:56,815 - INFO - Sending command: AT+CPMS="ME","ME","ME"
+2025-09-04 22:57:59,320 - INFO - Complete response received: OK
+2025-09-04 22:57:59,320 - INFO - Raw AT response: ['AT+CPMS="ME","ME","ME"', '+CPMS: 0,23,0,23,0,23', 'OK']
+2025-09-04 22:57:59,321 - INFO - Processed response: +CPMS: 0,23,0,23,0,23
+OK
+2025-09-04 22:57:59,321 - INFO - Configuring SMS notifications with AT+CNMI=2,1,0,0,0
+2025-09-04 22:57:59,322 - INFO - Sending command: AT+CNMI=2,1,0,0,0
+2025-09-04 22:58:00,824 - INFO - Complete response received: OK
+2025-09-04 22:58:00,825 - INFO - Raw AT response: ['AT+CNMI=2,1,0,0,0', 'OK']
+2025-09-04 22:58:00,825 - INFO - Processed response: OK
+2025-09-04 22:58:00,826 - INFO - Configuring SMS status report with at+csmp=49,167,0,0
+2025-09-04 22:58:00,826 - INFO - Sending command: at+csmp=49,167,0,0
+2025-09-04 22:58:02,328 - INFO - Complete response received: OK
+2025-09-04 22:58:02,329 - INFO - Raw AT response: ['at+csmp=49,167,0,0', 'OK']
+2025-09-04 22:58:02,329 - INFO - Processed response: OK
+2025-09-04 22:58:02,329 - INFO - Clearing all SMS with AT+CMGD=1,4
+2025-09-04 22:58:02,330 - INFO - Sending command: AT+CMGD=1,4
+2025-09-04 22:58:04,832 - INFO - Complete response received: OK
+2025-09-04 22:58:04,832 - INFO - Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-04 22:58:04,833 - INFO - Processed response: OK
+2025-09-04 22:58:04,833 - INFO - Print out the assigned IP address
+2025-09-04 22:58:04,834 - INFO - Sending command: at+cgpaddr=1
+2025-09-04 22:58:08,338 - INFO - Complete response received: OK
+2025-09-04 22:58:08,339 - INFO - Raw AT response: ['at+cgpaddr=1', '+CGPADDR: 1,10.137.167.136', 'OK']
+2025-09-04 22:58:08,339 - INFO - Processed response: +CGPADDR: 1,10.137.167.136
+OK
+2025-09-04 22:58:08,340 - INFO - Print out the connected sessions:
+2025-09-04 22:58:08,340 - INFO - Sending command: at+cgact?
+2025-09-04 22:58:14,346 - INFO - Complete response received: OK
+2025-09-04 22:58:14,346 - INFO - Raw AT response: ['at+cgact?', '+CGACT: 1,1', '+CGACT: 2,1', '+CGACT: 3,0', '+CGACT: 4,0', '+CGACT: 5,0', '+CGACT: 6,1', 'OK']
+2025-09-04 22:58:14,347 - INFO - Processed response: +CGACT: 1,1
++CGACT: 2,1
++CGACT: 3,0
++CGACT: 4,0
++CGACT: 5,0
++CGACT: 6,1
+OK
+2025-09-04 22:58:14,347 - INFO - Ensuring modem is ready for SIM card
+2025-09-04 22:58:14,347 - INFO - Sending command: AT+CPIN?
+2025-09-04 22:58:17,849 - INFO - Complete response received: OK
+2025-09-04 22:58:17,850 - INFO - Raw AT response: ['AT+CPIN?', '+CPIN: READY', 'OK']
+2025-09-04 22:58:17,850 - INFO - Processed response: +CPIN: READY
+OK
+2025-09-04 22:58:17,850 - INFO - Sending command: AT+CREG?
+2025-09-04 22:58:39,758 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 22:58:40,067 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 22:58:43,933 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 22:58:43,934 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 22:58:43,935 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 22:58:43,935 - INFO - Sending command: AT
+2025-09-04 22:58:45,437 - INFO - Complete response received: OK
+2025-09-04 22:58:45,437 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 22:58:45,438 - INFO - Processed response: OK
+2025-09-04 22:58:45,438 - INFO - /dev/ttyS0 is responsive
+2025-09-04 22:58:45,439 - INFO - Successfully initialized serial port: /dev/ttyS0
+2025-09-04 22:58:45,439 - ERROR - Failed to initialize LTE module: 'device_id'
+2025-09-04 23:00:37,763 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 23:00:37,940 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 23:00:45,578 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 23:00:45,579 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 23:00:45,580 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 23:00:45,581 - INFO - Sending command: AT
+2025-09-04 23:00:47,082 - INFO - Complete response received: OK
+2025-09-04 23:00:47,083 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 23:00:47,083 - INFO - Processed response: OK
+2025-09-04 23:00:47,083 - INFO - /dev/ttyS0 is responsive
+2025-09-04 23:00:47,083 - INFO - Successfully initialized serial port: /dev/ttyS0
+2025-09-04 23:00:47,083 - ERROR - Failed to initialize LTE module: 'device_id'
+2025-09-04 23:00:50,320 - INFO - Created TestSession with ID: 8d6688c3_20250904
+2025-09-04 23:07:00,337 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 23:07:00,338 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 23:07:00,341 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 23:07:00,342 - INFO - Sending command: AT
+2025-09-04 23:07:01,845 - INFO - Complete response received: OK
+2025-09-04 23:07:01,845 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 23:07:01,845 - INFO - Processed response: OK
+2025-09-04 23:07:01,846 - INFO - /dev/ttyS0 is responsive
+2025-09-04 23:07:01,846 - INFO - Successfully initialized serial port: /dev/ttyS0
+2025-09-04 23:07:01,846 - ERROR - Failed to initialize LTE module: 'device_id'
+2025-09-04 23:08:32,666 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 23:09:27,917 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 23:10:12,020 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 23:10:18,364 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 23:10:52,117 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 23:10:52,118 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 23:10:52,120 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 23:10:52,121 - INFO - Sending command: AT
+2025-09-04 23:10:53,625 - INFO - Complete response received: OK
+2025-09-04 23:10:53,626 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 23:10:53,627 - INFO - Processed response: OK
+2025-09-04 23:10:53,628 - INFO - /dev/ttyS0 is responsive
+2025-09-04 23:10:53,628 - INFO - Successfully initialized serial port: /dev/ttyS0
+2025-09-04 23:13:59,052 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 23:13:59,211 - INFO - Generated device_id from MAC: e45f01990709
+2025-09-04 23:14:11,801 - INFO - Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 23:14:11,801 - INFO - Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 23:14:11,802 - INFO - Opened /dev/ttyS0 at 115200 baud
+2025-09-04 23:14:11,803 - INFO - Sending command: AT
+2025-09-04 23:14:13,305 - INFO - Complete response received: OK
+2025-09-04 23:14:13,305 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 23:14:13,306 - INFO - Processed response: OK
+2025-09-04 23:14:13,306 - INFO - /dev/ttyS0 is responsive
+2025-09-04 23:14:13,307 - INFO - Successfully initialized serial port: /dev/ttyS0
+2025-09-04 23:14:13,307 - INFO - Check modem response:
+2025-09-04 23:14:13,308 - INFO - Sending command: AT
+2025-09-04 23:14:14,809 - INFO - Complete response received: OK
+2025-09-04 23:14:14,809 - INFO - Raw AT response: ['AT', 'OK']
+2025-09-04 23:14:14,810 - INFO - Processed response: OK
+2025-09-04 23:14:14,811 - INFO - Enable modem AT echo:
+2025-09-04 23:14:14,811 - INFO - Sending command: ATE1
+2025-09-04 23:14:16,312 - INFO - Complete response received: OK
+2025-09-04 23:14:16,313 - INFO - Raw AT response: ['ATE1', 'OK']
+2025-09-04 23:14:16,313 - INFO - Processed response: OK
+2025-09-04 23:14:16,314 - INFO - Force LTE only
+2025-09-04 23:14:16,314 - INFO - Sending command: AT+CNMP=38
+2025-09-04 23:14:17,816 - INFO - Complete response received: OK
+2025-09-04 23:14:17,817 - INFO - Raw AT response: ['AT+CNMP=38', 'OK']
+2025-09-04 23:14:17,818 - INFO - Processed response: OK
+2025-09-04 23:14:17,819 - INFO - Set to all bands
+2025-09-04 23:14:17,819 - INFO - Sending command: AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F
+2025-09-04 23:14:20,327 - INFO - Complete response received: OK
+2025-09-04 23:14:20,329 - INFO - Raw AT response: ['AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F', 'OK']
+2025-09-04 23:14:20,330 - INFO - Processed response: OK
+2025-09-04 23:14:20,330 - INFO - Configuring IPv4 and APN:
+2025-09-04 23:14:20,331 - INFO - Sending command: AT+CGDCONT=1,"IP","ltemobile.apn"
+2025-09-04 23:14:21,833 - INFO - Complete response received: OK
+2025-09-04 23:14:21,833 - INFO - Raw AT response: ['AT+CGDCONT=1,"IP","ltemobile.apn"', 'OK']
+2025-09-04 23:14:21,833 - INFO - Processed response: OK
+2025-09-04 23:14:21,834 - INFO - Print out the configured IP and APN
+2025-09-04 23:14:21,834 - INFO - Sending command: at+cgdcont?
+2025-09-04 23:14:27,851 - INFO - Complete response received: OK
+2025-09-04 23:14:27,852 - INFO - Raw AT response: ['at+cgdcont?', '+CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0', '+CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1', '+CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', 'OK']
+2025-09-04 23:14:27,853 - INFO - Processed response: +CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0
++CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1
++CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
+OK
+2025-09-04 23:14:27,853 - INFO - Setting SMS text mode with AT+CMGF=1
+2025-09-04 23:14:27,854 - INFO - Sending command: AT+CMGF=1
+2025-09-04 23:14:29,355 - INFO - Complete response received: OK
+2025-09-04 23:14:29,355 - INFO - Raw AT response: ['AT+CMGF=1', 'OK']
+2025-09-04 23:14:29,356 - INFO - Processed response: OK
+2025-09-04 23:14:29,356 - INFO - Configuring SMS storage to modem memory with AT+CPMS="ME","ME","ME"
+2025-09-04 23:14:29,356 - INFO - Sending command: AT+CPMS="ME","ME","ME"
+2025-09-04 23:14:31,858 - INFO - Complete response received: OK
+2025-09-04 23:14:31,859 - INFO - Raw AT response: ['AT+CPMS="ME","ME","ME"', '+CPMS: 0,23,0,23,0,23', 'OK']
+2025-09-04 23:14:31,859 - INFO - Processed response: +CPMS: 0,23,0,23,0,23
+OK
+2025-09-04 23:14:31,859 - INFO - Configuring SMS notifications with AT+CNMI=2,1,0,0,0
+2025-09-04 23:14:31,860 - INFO - Sending command: AT+CNMI=2,1,0,0,0
+2025-09-04 23:14:33,362 - INFO - Complete response received: OK
+2025-09-04 23:14:33,363 - INFO - Raw AT response: ['AT+CNMI=2,1,0,0,0', 'OK']
+2025-09-04 23:14:33,363 - INFO - Processed response: OK
+2025-09-04 23:14:33,364 - INFO - Configuring SMS status report with at+csmp=49,167,0,0
+2025-09-04 23:14:33,365 - INFO - Sending command: at+csmp=49,167,0,0
+2025-09-04 23:14:34,867 - INFO - Complete response received: OK
+2025-09-04 23:14:34,868 - INFO - Raw AT response: ['at+csmp=49,167,0,0', 'OK']
+2025-09-04 23:14:34,869 - INFO - Processed response: OK
+2025-09-04 23:14:34,870 - INFO - Clearing all SMS with AT+CMGD=1,4
+2025-09-04 23:14:34,870 - INFO - Sending command: AT+CMGD=1,4
+2025-09-04 23:14:37,373 - INFO - Complete response received: OK
+2025-09-04 23:14:37,374 - INFO - Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-04 23:14:37,374 - INFO - Processed response: OK
+2025-09-04 23:14:37,376 - INFO - Print out the assigned IP address
+2025-09-04 23:14:37,379 - INFO - Sending command: at+cgpaddr=1
+2025-09-04 23:14:40,883 - INFO - Complete response received: OK
+2025-09-04 23:14:40,883 - INFO - Raw AT response: ['at+cgpaddr=1', '+CGPADDR: 1,10.137.167.136', 'OK']
+2025-09-04 23:14:40,883 - INFO - Processed response: +CGPADDR: 1,10.137.167.136
+OK
+2025-09-04 23:14:40,883 - INFO - Print out the connected sessions:
+2025-09-04 23:14:40,884 - INFO - Sending command: at+cgact?
+2025-09-04 23:14:46,892 - INFO - Complete response received: OK
+2025-09-04 23:14:46,892 - INFO - Raw AT response: ['at+cgact?', '+CGACT: 1,1', '+CGACT: 2,1', '+CGACT: 3,0', '+CGACT: 4,0', '+CGACT: 5,0', '+CGACT: 6,1', 'OK']
+2025-09-04 23:14:46,893 - INFO - Processed response: +CGACT: 1,1
++CGACT: 2,1
++CGACT: 3,0
++CGACT: 4,0
++CGACT: 5,0
++CGACT: 6,1
+OK
+2025-09-04 23:14:46,894 - INFO - Ensuring modem is ready for SIM card
+2025-09-04 23:14:46,894 - INFO - Sending command: AT+CPIN?
+2025-09-04 23:14:50,398 - INFO - Complete response received: OK
+2025-09-04 23:14:50,399 - INFO - Raw AT response: ['AT+CPIN?', '+CPIN: READY', 'OK']
+2025-09-04 23:14:50,399 - INFO - Processed response: +CPIN: READY
+OK
+2025-09-04 23:14:50,401 - INFO - Sending command: AT+CREG?
+2025-09-04 23:14:53,905 - INFO - Complete response received: OK
+2025-09-04 23:14:53,906 - INFO - Raw AT response: ['AT+CREG?', '+CREG: 0,1', 'OK']
+2025-09-04 23:14:53,907 - INFO - Processed response: +CREG: 0,1
+OK
+2025-09-04 23:14:53,924 - INFO - Interface eth0 found in routing table
+2025-09-04 23:15:05,979 - INFO - Ping via eth0 to 8.8.8.8 output:
+PING 8.8.8.8 (8.8.8.8) from 192.168.225.43 eth0: 64(92) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2045ms
+
+
+2025-09-04 23:15:05,980 - INFO - Ping via eth0 to 8.8.8.8 failed: 
+2025-09-04 23:15:05,980 - INFO - Initial ping to 8.8.8.8 failed, attempting to ping www.google.com
+2025-09-04 23:15:08,168 - INFO - Ping via eth0 to www.google.com output:
+PING www.google.com(yyz12s06-in-x04.1e100.net (2607:f8b0:400b:802::2004)) from 2605:8d80:681:86b1:c346:ff35:41c4:c73d eth0: 64 data bytes
+72 bytes from yyz12s06-in-x04.1e100.net (2607:f8b0:400b:802::2004): icmp_seq=1 ttl=117 time=37.6 ms
+72 bytes from yyz12s06-in-x04.1e100.net (2607:f8b0:400b:802::2004): icmp_seq=2 ttl=117 time=42.0 ms
+72 bytes from yyz12s06-in-x04.1e100.net (2607:f8b0:400b:802::2004): icmp_seq=3 ttl=117 time=46.8 ms
+
+--- www.google.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 37.572/42.106/46.754/3.749 ms
+
+2025-09-04 23:15:08,168 - INFO - Ping to 8.8.8.8 via eth0 succeeded.
+2025-09-04 23:15:08,172 - INFO - Final routing table after initialization:
+default via 192.168.225.1 dev eth0 proto dhcp src 192.168.225.43 metric 600 
+192.168.10.0/24 dev end0 proto kernel scope link src 192.168.10.2 metric 101 
+192.168.225.0/24 dev eth0 proto kernel scope link src 192.168.225.43 metric 600 
+
+2025-09-04 23:15:08,173 - INFO - LTE module initialized successfully with provided config
+2025-09-04 23:15:08,230 - INFO - Created TestSession with ID: 21d3c39e_20250904
+2025-09-04 23:15:08,246 - INFO - Created TestSession with ID: 13b1f5aa_20250904
+2025-09-04 23:15:34,600 - INFO - Sending command: AT+CGPSINFO
+2025-09-04 23:15:38,103 - INFO - Complete response received: OK
+2025-09-04 23:15:38,104 - INFO - Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-04 23:15:38,105 - INFO - Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-04 23:15:38,106 - ERROR - Error executing run_test for session 13b1f5aa_20250904: expected str, bytes or os.PathLike object, not NoneType
+2025-09-04 23:21:45,800 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-04 23:21:45,976 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-04 23:21:49,747 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-04 23:21:49,748 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-04 23:21:49,749 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-09-04 23:21:49,749 [lte_test_app] INFO: Sending command: AT
+2025-09-04 23:21:51,251 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:21:51,252 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-04 23:21:51,252 [lte_test_app] INFO: Processed response: OK
+2025-09-04 23:21:51,252 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-09-04 23:21:51,253 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-09-04 23:21:51,253 [lte_test_app] INFO: Check modem response:
+2025-09-04 23:21:51,254 [lte_test_app] INFO: Sending command: AT
+2025-09-04 23:21:52,756 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:21:52,756 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-04 23:21:52,757 [lte_test_app] INFO: Processed response: OK
+2025-09-04 23:21:52,758 [lte_test_app] INFO: Enable modem AT echo:
+2025-09-04 23:21:52,758 [lte_test_app] INFO: Sending command: ATE1
+2025-09-04 23:21:54,260 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:21:54,261 [lte_test_app] INFO: Raw AT response: ['ATE1', 'OK']
+2025-09-04 23:21:54,262 [lte_test_app] INFO: Processed response: OK
+2025-09-04 23:21:54,263 [lte_test_app] INFO: Force LTE only
+2025-09-04 23:21:54,264 [lte_test_app] INFO: Sending command: AT+CNMP=38
+2025-09-04 23:21:55,768 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:21:55,769 [lte_test_app] INFO: Raw AT response: ['AT+CNMP=38', 'OK']
+2025-09-04 23:21:55,771 [lte_test_app] INFO: Processed response: OK
+2025-09-04 23:21:55,772 [lte_test_app] INFO: Set to all bands
+2025-09-04 23:21:55,773 [lte_test_app] INFO: Sending command: AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F
+2025-09-04 23:21:58,280 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:21:58,281 [lte_test_app] INFO: Raw AT response: ['AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F', 'OK']
+2025-09-04 23:21:58,282 [lte_test_app] INFO: Processed response: OK
+2025-09-04 23:21:58,282 [lte_test_app] INFO: Configuring IPv4 and APN:
+2025-09-04 23:21:58,283 [lte_test_app] INFO: Sending command: AT+CGDCONT=1,"IP","ltemobile.apn"
+2025-09-04 23:21:59,786 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:21:59,787 [lte_test_app] INFO: Raw AT response: ['AT+CGDCONT=1,"IP","ltemobile.apn"', 'OK']
+2025-09-04 23:21:59,789 [lte_test_app] INFO: Processed response: OK
+2025-09-04 23:21:59,790 [lte_test_app] INFO: Print out the configured IP and APN
+2025-09-04 23:21:59,791 [lte_test_app] INFO: Sending command: at+cgdcont?
+2025-09-04 23:22:05,815 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:22:05,816 [lte_test_app] INFO: Raw AT response: ['at+cgdcont?', '+CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0', '+CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1', '+CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', 'OK']
+2025-09-04 23:22:05,816 [lte_test_app] INFO: Processed response: +CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0
++CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1
++CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
+OK
+2025-09-04 23:22:05,817 [lte_test_app] INFO: Setting SMS text mode with AT+CMGF=1
+2025-09-04 23:22:05,818 [lte_test_app] INFO: Sending command: AT+CMGF=1
+2025-09-04 23:22:07,320 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:22:07,321 [lte_test_app] INFO: Raw AT response: ['AT+CMGF=1', 'OK']
+2025-09-04 23:22:07,321 [lte_test_app] INFO: Processed response: OK
+2025-09-04 23:22:07,322 [lte_test_app] INFO: Configuring SMS storage to modem memory with AT+CPMS="ME","ME","ME"
+2025-09-04 23:22:07,323 [lte_test_app] INFO: Sending command: AT+CPMS="ME","ME","ME"
+2025-09-04 23:22:09,828 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:22:09,828 [lte_test_app] INFO: Raw AT response: ['AT+CPMS="ME","ME","ME"', '+CPMS: 0,23,0,23,0,23', 'OK']
+2025-09-04 23:22:09,829 [lte_test_app] INFO: Processed response: +CPMS: 0,23,0,23,0,23
+OK
+2025-09-04 23:22:09,829 [lte_test_app] INFO: Configuring SMS notifications with AT+CNMI=2,1,0,0,0
+2025-09-04 23:22:09,830 [lte_test_app] INFO: Sending command: AT+CNMI=2,1,0,0,0
+2025-09-04 23:22:11,332 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:22:11,333 [lte_test_app] INFO: Raw AT response: ['AT+CNMI=2,1,0,0,0', 'OK']
+2025-09-04 23:22:11,334 [lte_test_app] INFO: Processed response: OK
+2025-09-04 23:22:11,334 [lte_test_app] INFO: Configuring SMS status report with at+csmp=49,167,0,0
+2025-09-04 23:22:11,335 [lte_test_app] INFO: Sending command: at+csmp=49,167,0,0
+2025-09-04 23:22:12,837 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:22:12,837 [lte_test_app] INFO: Raw AT response: ['at+csmp=49,167,0,0', 'OK']
+2025-09-04 23:22:12,837 [lte_test_app] INFO: Processed response: OK
+2025-09-04 23:22:12,838 [lte_test_app] INFO: Clearing all SMS with AT+CMGD=1,4
+2025-09-04 23:22:12,838 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-04 23:22:15,339 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:22:15,340 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-04 23:22:15,340 [lte_test_app] INFO: Processed response: OK
+2025-09-04 23:22:15,340 [lte_test_app] INFO: Print out the assigned IP address
+2025-09-04 23:22:15,340 [lte_test_app] INFO: Sending command: at+cgpaddr=1
+2025-09-04 23:22:18,846 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:22:18,847 [lte_test_app] INFO: Raw AT response: ['at+cgpaddr=1', '+CGPADDR: 1,10.137.167.136', 'OK']
+2025-09-04 23:22:18,848 [lte_test_app] INFO: Processed response: +CGPADDR: 1,10.137.167.136
+OK
+2025-09-04 23:22:18,848 [lte_test_app] INFO: Print out the connected sessions:
+2025-09-04 23:22:18,849 [lte_test_app] INFO: Sending command: at+cgact?
+2025-09-04 23:22:24,853 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:22:24,854 [lte_test_app] INFO: Raw AT response: ['at+cgact?', '+CGACT: 1,1', '+CGACT: 2,1', '+CGACT: 3,0', '+CGACT: 4,0', '+CGACT: 5,0', '+CGACT: 6,1', 'OK']
+2025-09-04 23:22:24,854 [lte_test_app] INFO: Processed response: +CGACT: 1,1
++CGACT: 2,1
++CGACT: 3,0
++CGACT: 4,0
++CGACT: 5,0
++CGACT: 6,1
+OK
+2025-09-04 23:22:24,854 [lte_test_app] INFO: Ensuring modem is ready for SIM card
+2025-09-04 23:22:24,854 [lte_test_app] INFO: Sending command: AT+CPIN?
+2025-09-04 23:22:28,356 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:22:28,357 [lte_test_app] INFO: Raw AT response: ['AT+CPIN?', '+CPIN: READY', 'OK']
+2025-09-04 23:22:28,357 [lte_test_app] INFO: Processed response: +CPIN: READY
+OK
+2025-09-04 23:22:28,357 [lte_test_app] INFO: Sending command: AT+CREG?
+2025-09-04 23:22:31,859 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:22:31,860 [lte_test_app] INFO: Raw AT response: ['AT+CREG?', '+CREG: 0,1', 'OK']
+2025-09-04 23:22:31,860 [lte_test_app] INFO: Processed response: +CREG: 0,1
+OK
+2025-09-04 23:22:31,868 [lte_test_app] INFO: Interface eth0 found in routing table
+2025-09-04 23:22:43,899 [lte_test_app] INFO: Ping via eth0 to 8.8.8.8 output:
+PING 8.8.8.8 (8.8.8.8) from 192.168.225.43 eth0: 64(92) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2025ms
+
+
+2025-09-04 23:22:43,900 [lte_test_app] INFO: Ping via eth0 to 8.8.8.8 failed: 
+2025-09-04 23:22:43,900 [lte_test_app] INFO: Initial ping to 8.8.8.8 failed, attempting to ping www.google.com
+2025-09-04 23:22:46,722 [lte_test_app] INFO: Ping via eth0 to www.google.com output:
+PING www.google.com(yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004)) from 2605:8d80:681:86b1:c346:ff35:41c4:c73d eth0: 64 data bytes
+72 bytes from yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004): icmp_seq=1 ttl=118 time=602 ms
+72 bytes from yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004): icmp_seq=2 ttl=118 time=289 ms
+72 bytes from yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004): icmp_seq=3 ttl=118 time=340 ms
+
+--- www.google.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+rtt min/avg/max/mdev = 289.391/410.236/601.700/136.929 ms
+
+2025-09-04 23:22:46,723 [lte_test_app] INFO: Ping to 8.8.8.8 via eth0 succeeded.
+2025-09-04 23:22:46,734 [lte_test_app] INFO: Final routing table after initialization:
+default via 192.168.225.1 dev eth0 proto dhcp src 192.168.225.43 metric 600 
+192.168.10.0/24 dev end0 proto kernel scope link src 192.168.10.2 metric 101 
+192.168.225.0/24 dev eth0 proto kernel scope link src 192.168.225.43 metric 600 
+
+2025-09-04 23:22:46,735 [lte_test_app] INFO: LTE module initialized successfully with provided config
+2025-09-04 23:22:57,210 [lte_test_app] INFO: Created TestSession with ID: 652cfadc_20250904
+2025-09-04 23:22:58,738 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-04 23:23:02,240 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:23:02,241 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-04 23:23:02,242 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-04T23:23:02.243024 - [GPS_SCAN] - Info: No valid GPS fix. Response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-04T23:23:02.243567 - [RF_SCAN] - Info: Starting RF scan with 8 attempts
+2025-09-04 23:23:02,243 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-04 23:23:04,750 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:23:04,751 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,8941057,18,EUTRAN-BAND4,2050,5,5,-199,-1202,-817,7', 'OK']
+2025-09-04 23:23:04,751 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,8941057,18,EUTRAN-BAND4,2050,5,5,-199,-1202,-817,7
+OK
+2025-09-04T23:23:04.752612 - [RF_SCAN] - Info: RF scan 1/8 response: +CPSI: LTE,Online,302-720,0x75DF,8941057,18,EUTRAN-BAND4,2050,5,5,-199,-1202,-817,7
+OK
+2025-09-04T23:23:04.753165 - [RF_SCAN] - Info: RF scan 1 reports non STM signal, 302-720, test fails!
+2025-09-04T23:23:04.753462 - [RF_SCAN] - Info: RF scan 1 completed successfully
+2025-09-04T23:23:04.768889 - [RF_SCAN] - Info: Error executing RF scan test: (builtins.TypeError) SQLite DateTime type only accepts Python datetime and date objects as input.
+[SQL: INSERT INTO rf_test (test_id, timestamp, device_id, system_mode, operation_mode, mcc_mnc, tac, scellid, pcellid, frequency_band, earfcn, dl_bandwidth_mhz, ul_bandwidth_mhz, rsrq_db, rsrp_dbm, rssi_dbm, rssnr_db, result) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: [{'scellid': '8941057', 'dl_bandwidth_mhz': 20, 'test_id': 4, 'ul_bandwidth_mhz': 20, 'rsrq_db': -19.9, 'rsrp_dbm': -120.2, 'pcellid': 18, 'result': 'f ... (72 characters truncated) ... bm': -81.7, 'tac': 30175, 'mcc_mnc': '302-720', 'frequency_band': 'EUTRAN-BAND4', 'rssnr_db': 7.0, 'earfcn': 2050, 'timestamp': '2025-09-04 23:23:02'}]]
+2025-09-04 23:23:04,769 [lte_test_app] WARNING: No RF scan data collected for session 652cfadc_20250904
+2025-09-04 23:24:50,429 [lte_test_app] INFO: Created TestSession with ID: 72251344_20250904
+2025-09-04 23:24:54,101 [lte_test_app] INFO: Sending command: AT+CGPSINFO
+2025-09-04 23:24:57,605 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:24:57,606 [lte_test_app] INFO: Raw AT response: ['AT+CGPSINFO', '+CGPSINFO: ,,,,,,,,', 'OK']
+2025-09-04 23:24:57,607 [lte_test_app] INFO: Processed response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-04T23:24:57.608616 - [GPS_SCAN] - Info: No valid GPS fix. Response: +CGPSINFO: ,,,,,,,,
+OK
+2025-09-04T23:24:57.609579 - [RF_SCAN] - Info: Starting RF scan with 8 attempts
+2025-09-04 23:24:57,610 [lte_test_app] INFO: Sending command: AT+CPSI?
+2025-09-04 23:25:00,114 [lte_test_app] INFO: Complete response received: OK
+2025-09-04 23:25:00,114 [lte_test_app] INFO: Raw AT response: ['AT+CPSI?', '+CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-135,-1140,-823,9', 'OK']
+2025-09-04 23:25:00,114 [lte_test_app] INFO: Processed response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-135,-1140,-823,9
+OK
+2025-09-04T23:25:00.115234 - [RF_SCAN] - Info: RF scan 1/8 response: +CPSI: LTE,Online,302-720,0x75DF,9935383,52,EUTRAN-BAND2,675,4,4,-135,-1140,-823,9
+OK
+2025-09-04T23:25:00.115501 - [RF_SCAN] - Info: RF scan 1 reports non STM signal, 302-720, test fails!
+2025-09-04T23:25:00.115632 - [RF_SCAN] - Info: RF scan 1 completed successfully
+2025-09-04T23:25:00.117523 - [RF_SCAN] - Info: Error executing RF scan test: (builtins.TypeError) SQLite DateTime type only accepts Python datetime and date objects as input.
+[SQL: INSERT INTO rf_test (test_id, timestamp, device_id, system_mode, operation_mode, mcc_mnc, tac, scellid, pcellid, frequency_band, earfcn, dl_bandwidth_mhz, ul_bandwidth_mhz, rsrq_db, rsrp_dbm, rssi_dbm, rssnr_db, result) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: [{'scellid': '9935383', 'dl_bandwidth_mhz': 15, 'test_id': 5, 'ul_bandwidth_mhz': 15, 'rsrq_db': -13.5, 'rsrp_dbm': -114.0, 'pcellid': 52, 'result': 'f ... (71 characters truncated) ... dbm': -82.3, 'tac': 30175, 'mcc_mnc': '302-720', 'frequency_band': 'EUTRAN-BAND2', 'rssnr_db': 9.0, 'earfcn': 675, 'timestamp': '2025-09-04 23:24:57'}]]
+2025-09-04 23:25:00,118 [lte_test_app] WARNING: No RF scan data collected for session 72251344_20250904
+2025-09-05 08:19:13,943 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-05 08:19:13,943 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-05 08:19:13,944 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-09-05 08:19:13,944 [lte_test_app] INFO: Sending command: AT
+2025-09-05 08:19:15,445 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:15,446 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-05 08:19:15,446 [lte_test_app] INFO: Processed response: OK
+2025-09-05 08:19:15,446 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-09-05 08:19:15,446 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-09-05 08:19:15,447 [lte_test_app] INFO: Check modem response:
+2025-09-05 08:19:15,447 [lte_test_app] INFO: Sending command: AT
+2025-09-05 08:19:16,948 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:16,949 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-05 08:19:16,949 [lte_test_app] INFO: Processed response: OK
+2025-09-05 08:19:16,949 [lte_test_app] INFO: Enable modem AT echo:
+2025-09-05 08:19:16,950 [lte_test_app] INFO: Sending command: ATE1
+2025-09-05 08:19:18,451 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:18,453 [lte_test_app] INFO: Raw AT response: ['ATE1', 'OK']
+2025-09-05 08:19:18,454 [lte_test_app] INFO: Processed response: OK
+2025-09-05 08:19:18,455 [lte_test_app] INFO: Force LTE only
+2025-09-05 08:19:18,456 [lte_test_app] INFO: Sending command: AT+CNMP=38
+2025-09-05 08:19:19,959 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:19,961 [lte_test_app] INFO: Raw AT response: ['AT+CNMP=38', 'OK']
+2025-09-05 08:19:19,962 [lte_test_app] INFO: Processed response: OK
+2025-09-05 08:19:19,963 [lte_test_app] INFO: Set to all bands
+2025-09-05 08:19:19,964 [lte_test_app] INFO: Sending command: AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F
+2025-09-05 08:19:22,467 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:22,468 [lte_test_app] INFO: Raw AT response: ['AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F', 'OK']
+2025-09-05 08:19:22,468 [lte_test_app] INFO: Processed response: OK
+2025-09-05 08:19:22,468 [lte_test_app] INFO: Configuring IPv4 and APN:
+2025-09-05 08:19:22,469 [lte_test_app] INFO: Sending command: AT+CGDCONT=1,"IP","ltemobile.apn"
+2025-09-05 08:19:23,970 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:23,971 [lte_test_app] INFO: Raw AT response: ['AT+CGDCONT=1,"IP","ltemobile.apn"', 'OK']
+2025-09-05 08:19:23,971 [lte_test_app] INFO: Processed response: OK
+2025-09-05 08:19:23,971 [lte_test_app] INFO: Print out the configured IP and APN
+2025-09-05 08:19:23,972 [lte_test_app] INFO: Sending command: at+cgdcont?
+2025-09-05 08:19:29,994 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:29,995 [lte_test_app] INFO: Raw AT response: ['at+cgdcont?', '+CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0', '+CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1', '+CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', 'OK']
+2025-09-05 08:19:29,995 [lte_test_app] INFO: Processed response: +CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0
++CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1
++CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
+OK
+2025-09-05 08:19:29,996 [lte_test_app] INFO: Setting SMS text mode with AT+CMGF=1
+2025-09-05 08:19:29,997 [lte_test_app] INFO: Sending command: AT+CMGF=1
+2025-09-05 08:19:31,501 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:31,503 [lte_test_app] INFO: Raw AT response: ['AT+CMGF=1', 'OK']
+2025-09-05 08:19:31,504 [lte_test_app] INFO: Processed response: OK
+2025-09-05 08:19:31,505 [lte_test_app] INFO: Configuring SMS storage to modem memory with AT+CPMS="ME","ME","ME"
+2025-09-05 08:19:31,506 [lte_test_app] INFO: Sending command: AT+CPMS="ME","ME","ME"
+2025-09-05 08:19:34,008 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:34,009 [lte_test_app] INFO: Raw AT response: ['AT+CPMS="ME","ME","ME"', '+CPMS: 0,23,0,23,0,23', 'OK']
+2025-09-05 08:19:34,009 [lte_test_app] INFO: Processed response: +CPMS: 0,23,0,23,0,23
+OK
+2025-09-05 08:19:34,009 [lte_test_app] INFO: Configuring SMS notifications with AT+CNMI=2,1,0,0,0
+2025-09-05 08:19:34,010 [lte_test_app] INFO: Sending command: AT+CNMI=2,1,0,0,0
+2025-09-05 08:19:35,511 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:35,511 [lte_test_app] INFO: Raw AT response: ['AT+CNMI=2,1,0,0,0', 'OK']
+2025-09-05 08:19:35,512 [lte_test_app] INFO: Processed response: OK
+2025-09-05 08:19:35,512 [lte_test_app] INFO: Configuring SMS status report with at+csmp=49,167,0,0
+2025-09-05 08:19:35,512 [lte_test_app] INFO: Sending command: at+csmp=49,167,0,0
+2025-09-05 08:19:37,013 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:37,015 [lte_test_app] INFO: Raw AT response: ['at+csmp=49,167,0,0', 'OK']
+2025-09-05 08:19:37,016 [lte_test_app] INFO: Processed response: OK
+2025-09-05 08:19:37,016 [lte_test_app] INFO: Clearing all SMS with AT+CMGD=1,4
+2025-09-05 08:19:37,017 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-05 08:19:39,519 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:39,520 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-05 08:19:39,521 [lte_test_app] INFO: Processed response: OK
+2025-09-05 08:19:39,521 [lte_test_app] INFO: Print out the assigned IP address
+2025-09-05 08:19:39,522 [lte_test_app] INFO: Sending command: at+cgpaddr=1
+2025-09-05 08:19:43,025 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:43,026 [lte_test_app] INFO: Raw AT response: ['at+cgpaddr=1', '+CGPADDR: 1,10.137.167.136', 'OK']
+2025-09-05 08:19:43,026 [lte_test_app] INFO: Processed response: +CGPADDR: 1,10.137.167.136
+OK
+2025-09-05 08:19:43,026 [lte_test_app] INFO: Print out the connected sessions:
+2025-09-05 08:19:43,026 [lte_test_app] INFO: Sending command: at+cgact?
+2025-09-05 08:19:49,042 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:49,044 [lte_test_app] INFO: Raw AT response: ['at+cgact?', '+CGACT: 1,1', '+CGACT: 2,1', '+CGACT: 3,0', '+CGACT: 4,0', '+CGACT: 5,0', '+CGACT: 6,1', 'OK']
+2025-09-05 08:19:49,049 [lte_test_app] INFO: Processed response: +CGACT: 1,1
++CGACT: 2,1
++CGACT: 3,0
++CGACT: 4,0
++CGACT: 5,0
++CGACT: 6,1
+OK
+2025-09-05 08:19:49,050 [lte_test_app] INFO: Ensuring modem is ready for SIM card
+2025-09-05 08:19:49,051 [lte_test_app] INFO: Sending command: AT+CPIN?
+2025-09-05 08:19:52,555 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:52,556 [lte_test_app] INFO: Raw AT response: ['AT+CPIN?', '+CPIN: READY', 'OK']
+2025-09-05 08:19:52,556 [lte_test_app] INFO: Processed response: +CPIN: READY
+OK
+2025-09-05 08:19:52,557 [lte_test_app] INFO: Sending command: AT+CREG?
+2025-09-05 08:19:56,061 [lte_test_app] INFO: Complete response received: OK
+2025-09-05 08:19:56,061 [lte_test_app] INFO: Raw AT response: ['AT+CREG?', '+CREG: 0,1', 'OK']
+2025-09-05 08:19:56,062 [lte_test_app] INFO: Processed response: +CREG: 0,1
+OK
+2025-09-05 08:19:56,079 [lte_test_app] INFO: Interface eth0 found in routing table
+2025-09-05 08:20:08,123 [lte_test_app] INFO: Ping via eth0 to 8.8.8.8 output:
+PING 8.8.8.8 (8.8.8.8) from 192.168.225.43 eth0: 64(92) bytes of data.
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2035ms
+
+
+2025-09-05 08:20:08,124 [lte_test_app] INFO: Ping via eth0 to 8.8.8.8 failed: 
+2025-09-05 08:20:08,124 [lte_test_app] INFO: Initial ping to 8.8.8.8 failed, attempting to ping www.google.com
+2025-09-05 08:20:10,977 [lte_test_app] INFO: Ping via eth0 to www.google.com output:
+PING www.google.com(yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004)) from 2605:8d80:681:86b1:c346:ff35:41c4:c73d eth0: 64 data bytes
+72 bytes from yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004): icmp_seq=1 ttl=118 time=358 ms
+72 bytes from yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004): icmp_seq=2 ttl=118 time=274 ms
+72 bytes from yyz12s08-in-x04.1e100.net (2607:f8b0:400b:803::2004): icmp_seq=3 ttl=118 time=564 ms
+
+--- www.google.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2001ms
+rtt min/avg/max/mdev = 273.567/398.360/563.731/121.884 ms
+
+2025-09-05 08:20:10,978 [lte_test_app] INFO: Ping to 8.8.8.8 via eth0 succeeded.
+2025-09-05 08:20:10,991 [lte_test_app] INFO: Final routing table after initialization:
+default via 192.168.225.1 dev eth0 proto dhcp src 192.168.225.43 metric 600 
+192.168.10.0/24 dev end0 proto kernel scope link src 192.168.10.2 metric 101 
+192.168.225.0/24 dev eth0 proto kernel scope link src 192.168.225.43 metric 600 
+
+2025-09-05 08:20:10,992 [lte_test_app] INFO: LTE module initialized successfully with provided config

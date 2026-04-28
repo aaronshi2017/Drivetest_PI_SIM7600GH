@@ -1,0 +1,133 @@
+2025-09-15 16:48:04,815 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-15 21:17:11,626 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-09-16 13:29:44,042 [lte_test_app] INFO: WebSocket client connected: Address(host='192.168.10.1', port=64307)
+2025-09-16 14:06:17,731 [lte_test_app] INFO: Initializing LTEModule with config: {'device_id': 'e45f01990709', 'sms_number': '14373188687', 'PI_number': '14373188687', 'plmn': '302720', 'earfcn': [675, 3050, 2435, 5060, 2050], 'PING_DESTINATION': 'google.com', 'LTE_B2_AT_Command': 'AT+CNBP=0x40000000,0x0000000000000000000000000000000000000000000000000000000000000002,0x000000000000003F', 'LTE_AllBand_AT_Command': 'AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F', 'apn': 'ltemobile.apn', 'ping_size': 64, 'ping_count': 10, 'ping_timeout': 12, 'sms_message': 'test message', 'test_sms': True, 'test_ping': True, 'test_rf': True, 'sms_times': 1, 'ping_times': 3, 'rf_times': 1, 'use_random_gps': True, 'plmn_mapping': {'rogersplmn': '302720', 'stmplmn': '302723', 'plmn_mapping': {'ROGERS ROGERS': '302720', 'Rogers Wireless ROGERS': '302720', 'ROGERS SPACEX SAT ROGERS': '302723', 'SpaceX ROGERS': '302723', 'ROGERS SATELLITE': '302723', '302 723 ROGERS': '302723'}}}
+2025-09-16 14:06:17,763 [lte_test_app] INFO: Found ports: ['/dev/ttyS0', '/dev/ttyUSB3', '/dev/ttyUSB2']
+2025-09-16 14:06:17,764 [lte_test_app] INFO: Attempt 1/3 - Checking ports: /dev/ttyS0
+2025-09-16 14:06:17,765 [lte_test_app] INFO: Opened /dev/ttyS0 at 115200 baud
+2025-09-16 14:06:17,766 [lte_test_app] INFO: Sending command: AT
+2025-09-16 14:06:19,268 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:19,269 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-16 14:06:19,270 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:06:19,271 [lte_test_app] INFO: /dev/ttyS0 is responsive
+2025-09-16 14:06:19,271 [lte_test_app] INFO: Successfully initialized serial port: /dev/ttyS0
+2025-09-16 14:06:19,272 [lte_test_app] INFO: Check modem response:
+2025-09-16 14:06:19,273 [lte_test_app] INFO: Sending command: AT
+2025-09-16 14:06:20,775 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:20,776 [lte_test_app] INFO: Raw AT response: ['AT', 'OK']
+2025-09-16 14:06:20,777 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:06:20,777 [lte_test_app] INFO: Enable modem AT echo:
+2025-09-16 14:06:20,778 [lte_test_app] INFO: Sending command: ATE1
+2025-09-16 14:06:22,280 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:22,281 [lte_test_app] INFO: Raw AT response: ['ATE1', 'OK']
+2025-09-16 14:06:22,282 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:06:22,282 [lte_test_app] INFO: Force LTE only
+2025-09-16 14:06:22,283 [lte_test_app] INFO: Sending command: AT+CNMP=38
+2025-09-16 14:06:23,785 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:23,786 [lte_test_app] INFO: Raw AT response: ['AT+CNMP=38', 'OK']
+2025-09-16 14:06:23,787 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:06:23,787 [lte_test_app] INFO: Set to all bands
+2025-09-16 14:06:23,788 [lte_test_app] INFO: Sending command: AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F
+2025-09-16 14:06:26,296 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:26,297 [lte_test_app] INFO: Raw AT response: ['AT+CNBP=0x100200000EE80380,0x480000000000000000000000000000000000000000000042000007FFFFDF3FFF,0x000000000000003F', 'OK']
+2025-09-16 14:06:26,297 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:06:26,298 [lte_test_app] INFO: Configuring IPv4 and APN:
+2025-09-16 14:06:26,300 [lte_test_app] INFO: Sending command: AT+CGDCONT=1,"IP","ltemobile.apn"
+2025-09-16 14:06:27,804 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:27,805 [lte_test_app] INFO: Raw AT response: ['AT+CGDCONT=1,"IP","ltemobile.apn"', 'OK']
+2025-09-16 14:06:27,805 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:06:27,806 [lte_test_app] INFO: Print out the configured IP and APN
+2025-09-16 14:06:27,807 [lte_test_app] INFO: Sending command: at+cgdcont?
+2025-09-16 14:06:33,831 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:33,832 [lte_test_app] INFO: Raw AT response: ['at+cgdcont?', '+CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0', '+CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1', '+CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', '+CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0', 'OK']
+2025-09-16 14:06:33,833 [lte_test_app] INFO: Processed response: +CGDCONT: 1,"IP","ltemobile.apn","0.0.0.0",0,0,0,0
++CGDCONT: 2,"IPV4V6","ims","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 3,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,1
++CGDCONT: 4,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 5,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
++CGDCONT: 6,"IPV4V6","","0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",0,0,0,0
+OK
+2025-09-16 14:06:33,833 [lte_test_app] INFO: Setting SMS text mode with AT+CMGF=1
+2025-09-16 14:06:33,834 [lte_test_app] INFO: Sending command: AT+CMGF=1
+2025-09-16 14:06:35,336 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:35,337 [lte_test_app] INFO: Raw AT response: ['AT+CMGF=1', 'OK']
+2025-09-16 14:06:35,338 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:06:35,338 [lte_test_app] INFO: Configuring SMS storage to modem memory with AT+CPMS="ME","ME","ME"
+2025-09-16 14:06:35,339 [lte_test_app] INFO: Sending command: AT+CPMS="ME","ME","ME"
+2025-09-16 14:06:37,843 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:37,844 [lte_test_app] INFO: Raw AT response: ['AT+CPMS="ME","ME","ME"', '+CPMS: 1,23,1,23,1,23', 'OK']
+2025-09-16 14:06:37,845 [lte_test_app] INFO: Processed response: +CPMS: 1,23,1,23,1,23
+OK
+2025-09-16 14:06:37,846 [lte_test_app] INFO: Configuring SMS notifications with AT+CNMI=2,1,0,0,0
+2025-09-16 14:06:37,846 [lte_test_app] INFO: Sending command: AT+CNMI=2,1,0,0,0
+2025-09-16 14:06:39,349 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:39,350 [lte_test_app] INFO: Raw AT response: ['AT+CNMI=2,1,0,0,0', 'OK']
+2025-09-16 14:06:39,351 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:06:39,351 [lte_test_app] INFO: Configuring SMS status report with at+csmp=49,167,0,0
+2025-09-16 14:06:39,352 [lte_test_app] INFO: Sending command: at+csmp=49,167,0,0
+2025-09-16 14:06:40,855 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:40,856 [lte_test_app] INFO: Raw AT response: ['at+csmp=49,167,0,0', 'OK']
+2025-09-16 14:06:40,856 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:06:40,857 [lte_test_app] INFO: Clearing all SMS with AT+CMGD=1,4
+2025-09-16 14:06:40,858 [lte_test_app] INFO: Sending command: AT+CMGD=1,4
+2025-09-16 14:06:43,360 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:43,361 [lte_test_app] INFO: Raw AT response: ['AT+CMGD=1,4', 'OK']
+2025-09-16 14:06:43,362 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:06:43,362 [lte_test_app] INFO: Print out the assigned IP address
+2025-09-16 14:06:43,363 [lte_test_app] INFO: Sending command: at+cgpaddr=1
+2025-09-16 14:06:46,867 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:46,868 [lte_test_app] INFO: Raw AT response: ['at+cgpaddr=1', '+CGPADDR: 1,0.0.0.0', 'OK']
+2025-09-16 14:06:46,869 [lte_test_app] INFO: Processed response: +CGPADDR: 1,0.0.0.0
+OK
+2025-09-16 14:06:46,870 [lte_test_app] INFO: Print out the connected sessions:
+2025-09-16 14:06:46,870 [lte_test_app] INFO: Sending command: at+cgact?
+2025-09-16 14:06:52,879 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:52,881 [lte_test_app] INFO: Raw AT response: ['at+cgact?', '+CGACT: 1,0', '+CGACT: 2,1', '+CGACT: 3,0', '+CGACT: 4,0', '+CGACT: 5,0', '+CGACT: 6,1', 'OK']
+2025-09-16 14:06:52,881 [lte_test_app] INFO: Processed response: +CGACT: 1,0
++CGACT: 2,1
++CGACT: 3,0
++CGACT: 4,0
++CGACT: 5,0
++CGACT: 6,1
+OK
+2025-09-16 14:06:52,882 [lte_test_app] INFO: Ensuring modem is ready for SIM card
+2025-09-16 14:06:52,882 [lte_test_app] INFO: Sending command: AT+CPIN?
+2025-09-16 14:06:56,387 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:56,388 [lte_test_app] INFO: Raw AT response: ['AT+CPIN?', '+CPIN: READY', 'OK']
+2025-09-16 14:06:56,389 [lte_test_app] INFO: Processed response: +CPIN: READY
+OK
+2025-09-16 14:06:56,389 [lte_test_app] INFO: Sending command: AT+CREG?
+2025-09-16 14:06:59,893 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:06:59,894 [lte_test_app] INFO: Raw AT response: ['AT+CREG?', '+CREG: 0,1', 'OK']
+2025-09-16 14:06:59,894 [lte_test_app] INFO: Processed response: +CREG: 0,1
+OK
+2025-09-16 14:06:59,895 [lte_test_app] INFO: Sending command: AT+COPS=2
+2025-09-16 14:07:02,398 [lte_test_app] INFO: Complete response received: OK
+2025-09-16 14:07:02,399 [lte_test_app] INFO: Raw AT response: ['AT+COPS=2', 'OK']
+2025-09-16 14:07:02,399 [lte_test_app] INFO: Processed response: OK
+2025-09-16 14:07:12,400 [lte_test_app] INFO: Sending command: AT+COPS=1,2,302720,7
+2025-09-16 14:07:17,904 [lte_test_app] INFO: Unsolicited SMS message detected: SMS DONE
+2025-09-16 14:07:27,922 [lte_test_app] INFO: Interface usb0 found in routing table
+2025-09-16 14:07:30,167 [lte_test_app] INFO: Ping via usb0 to google.com output:
+PING google.com(yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e)) from 2605:8d80:6c2e:306c:698a:52d7:c3bb:d479 usb0: 64 data bytes
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=1 ttl=116 time=45.4 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=2 ttl=116 time=89.8 ms
+72 bytes from yyz12s08-in-x0e.1e100.net (2607:f8b0:400b:803::200e): icmp_seq=3 ttl=116 time=57.2 ms
+
+--- google.com ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2003ms
+rtt min/avg/max/mdev = 45.410/64.131/89.772/18.759 ms
+
+2025-09-16 14:07:30,168 [lte_test_app] INFO: Ping to google.com via usb0 succeeded.
+2025-09-16 14:07:30,177 [lte_test_app] INFO: Final routing table after initialization:
+default via 192.168.225.1 dev usb0 proto dhcp src 192.168.225.48 metric 600 
+192.168.10.0/24 dev end0 proto kernel scope link src 192.168.10.2 metric 101 
+192.168.225.0/24 dev usb0 proto kernel scope link src 192.168.225.48 metric 600 
+
+2025-09-16 14:07:30,177 [lte_test_app] INFO: LTE module initialized successfully with provided config
+2025-09-16 14:07:30,178 [lte_test_app] INFO: Querying SIM number with AT+CNUM
+2025-09-16 14:07:30,179 [lte_test_app] INFO: Sending command: AT+CNUM
+2025-09-16 14:07:32,183 [lte_test_app] INFO: Raw AT response: ['AT+CNUM', '+CNUM: "My Number","+14373188687",145']
+2025-09-16 14:07:32,184 [lte_test_app] INFO: Processed response: +CNUM: "My Number","+14373188687",145
+2025-09-16 14:07:32,185 [lte_test_app] INFO: Retrieved SIM number: 14373188687
+2025-09-17 16:32:28,760 [lte_test_app] INFO: WebSocket client disconnected: Address(host='192.168.10.1', port=64307)

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AT Command & Network Tester</title>
+    <!-- Bootstrap CSS for professional look -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Chart.js for graphing -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom CSS for additional styling -->
+    <style>
+        body {
+            background-color: #f4f6f9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .card {
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .card-header {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+        }
+        .result-frame {
+            max-height: 300px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            padding: 10px;
+            white-space: pre-wrap;
+            font-family: monospace;
+            font-size: 0.9rem;
+        }
+        .table th {
+            background-color: #e9ecef;
+        }
+        .status-success {
+            color: green;
+        }
+        .status-failed {
+            color: red;
+        }
+        .btn-primary {
+            background-color: #007bff;
+            border-color: #007bff;
+        }
+        .btn-secondary {
+            background-color: #6c757d;
+            border-color: #6c757d;
+        }
+        ul.list-group {
+            max-height: 150px;
+            overflow-y: auto;
+        }
+        #rttChart {
+            max-height: 300px;
+        }
+    </style>
+    <script>
+        let config = {{ config | tojson }};
+        let pingInterval = null;  // For continuous ping
+        let pingData = { labels: [], rtt: [] };  // For charting RTT
+
+        // Initialize chart
+        let rttChart;
+        window.onload = () => {
+            renderLists();
+            document.getElementById('ping_destination').value = config.ping_destination;
+            document.getElementById('ping_packets').value = config.ping_packets;
+            document.getElementById('ping_tests').value = config.ping_tests;
+            
+            const ctx = document.getElementById('rttChart').getContext('2d');
+            rttChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: pingData.labels,
+                    datasets: [{
+                        label: 'RTT (ms)',
+                        data: pingData.rtt,
+                        borderColor: 'rgba(75, 192, 192, 1)',
+                        borderWidth: 2,
+                        fill: false
+                    }]
+                },
+                options: {
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        };
+
+        // Function to add item to a list
+        function addItem(listKey) {
+            const input = document.getElementById(listKey + '_input');
+            if (input.value.trim()) {
+                config[listKey].push(input.value.trim());
+                renderLists();
+                input.value = '';
+            }
+        }
+
+        // Function to remove item from a list
+        function removeItem(listKey, index) {
+            config[listKey].splice(index, 1);
+            renderLists();
+        }
+
+        // Render lists in UI
+        function renderLists() {
+            ['phone_numbers', 'plmn_list', 'email_list'].forEach(key => {
+                const listElem = document.getElementById(key + '_list');
+                listElem.innerHTML = '';
+                config[key].forEach((item, idx) => {
+                    const li = document.createElement('li');
+                    li.className = 'list-group-item d-flex justify-content-between align-items-center';
+                    li.textContent = item;
+                    const removeBtn = document.createElement('button');
+                    removeBtn.className = 'btn btn-sm btn-danger';
+                    removeBtn.textContent = 'Remove';
+                    removeBtn.onclick = () => removeItem(key, idx);
+                    li.appendChild(removeBtn);
+                    listElem.appendChild(li);
+                });
+            });
+            // Update SMS dropdown
+            const smsSelect = document.getElementById('sms_number');
+            smsSelect.innerHTML = '<option value="">-- Select --</option>';
+            config.phone_numbers.forEach(number => {
+                const option = document.createElement('option');
+                option.value = number;
+                option.textContent = number;
+                smsSelect.appendChild(option);
+            });
+        }
+
+        // Save config to JSON
+        async function saveConfig() {
+            // Update ping fields before saving
+            config.ping_destination = document.getElementById('ping_destination').value;
+            config.ping_packets = parseInt(document.getElementById('ping_packets').value) || 4;
+            config.ping_tests = parseInt(document.getElementById('ping_tests').value) || 1;
+            
+            try {
+                const res = await fetch('/update_config', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(config)
+                });
+                const data = await res.json();
+                alert(data.success ? 'Config saved!' : 'Error: ' + data.error);
+            } catch (error) {
+                alert('Error: ' + error);
+            }
+        }
+
+        // Send AT command
+        async function sendCommand() {
+            const command = document.getElementById('command').value;
+            const responseDiv = document.getElementById('response');
+            
+            try {
+                const res = await fetch('/send_at', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ command })
+                });
+                const data = await res.json();
+                responseDiv.innerText = data.response || data.error;
+            } catch (error) {
+                responseDiv.innerText = 'Error: ' + error;
+            }
+        }
+
+        // Send SMS
+        async function sendSMS() {
+            const number = document.getElementById('sms_number').value;
+            const message = document.getElementById('sms_message').value;
+            const smsResponseDiv = document.getElementById('sms_response');
+            
+            if (!number) {
+                alert('Please select a phone number.');
+                return;
+            }
+            if (!message) {
+                alert('Please enter a message.');
+                return;
+            }
+            
+            try {
+                const res = await fetch('/send_sms', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ number, message })
+                });
+                const data = await res.json();
+                smsResponseDiv.innerText = data.response || data.error;
+            } catch (error) {
+                smsResponseDiv.innerText = 'Error: ' + error;
+            }
+        }
+
+        // Run Ping (with continuous option)
+        async function runPing() {
+            const destination = document.getElementById('ping_destination').value;
+            const packets = document.getElementById('ping_packets').value;
+            const tests = document.getElementById('ping_tests').value;
+            const continuous = document.getElementById('ping_continuous').checked;
+            
+            if (continuous) {
+                // Continuous mode: Send single packets repeatedly for responsiveness
+                let testCount = pingData.labels.length + 1;
+                pingInterval = setInterval(async () => {
+                    try {
+                        const res = await fetch('/run_ping', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ destination, packets: 1, tests: 1 })  // Single packet per tick
+                        });
+                        const data = await res.json();
+                        updatePingTable(data.response, testCount);
+                        testCount++;
+                    } catch (error) {
+                        updatePingTable('Error: ' + error, testCount);
+                    }
+                }, 5000);  // Every 5 seconds
+            } else {
+                // Normal batch mode
+                try {
+                    const res = await fetch('/run_ping', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ destination, packets, tests })
+                    });
+                    const data = await res.json();
+                    updatePingTable(data.response, pingData.labels.length + 1);  // Render as single batch
+                } catch (error) {
+                    updatePingTable('Error: ' + error, pingData.labels.length + 1);
+                }
+            }
+        }
+
+        // Update ping results table and chart
+        function updatePingTable(output, testNumber) {
+            // Parse RTT (take first time= if multiple)
+            const rttMatch = output.match(/time=([\d.]+) ms/);
+            const rtt = rttMatch ? parseFloat(rttMatch[1]) : null;
+            
+            // Update table
+            const tableBody = document.getElementById('ping_table_body');
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                <td>${testNumber}</td>
+                <td>${rtt || 'N/A'}</td>
+                <td>${output.includes('0% packet loss') ? '<span class="status-success">Success</span>' : '<span class="status-failed">Failed</span>'}</td>
+                <td>${output.match(/ttl=([\d]+)/) ? output.match(/ttl=([\d]+)/)[1] : 'N/A'}</td>
+                <td>${output.match(/rtt min\/avg\/max\/mdev = ([\d.\/]+)/) ? output.match(/rtt min\/avg\/max\/mdev = ([\d.\/]+)/)[1] : 'N/A'}</td>
+            `;
+            tableBody.appendChild(row);
+            
+            // Update chart if RTT available
+            if (rtt !== null) {
+                pingData.labels.push(testNumber);
+                pingData.rtt.push(rtt);
+                rttChart.update();
+            }
+        }
+
+        // Clear ping table and chart
+        function clearPingTable() {
+            document.getElementById('ping_table_body').innerHTML = '';
+            pingData.labels = [];
+            pingData.rtt = [];
+            rttChart.update();
+        }
+
+        // Stop continuous ping
+        function stopPing() {
+            if (pingInterval) {
+                clearInterval(pingInterval);
+                pingInterval = null;
+            }
+        }
+
+        // Save logs
+        async function saveLogs() {
+            try {
+                const res = await fetch('/save_logs', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' }
+                });
+                const data = await res.json();
+                alert(data.success ? 'Logs saved to ' + data.file : 'Error: ' + data.error);
+            } catch (error) {
+                alert('Error: ' + error);
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container my-4">
+        <h1 class="text-center mb-4">AT Command & Network Tester</h1>
+        
+        <!-- Config Section in Card -->
+        <div class="card">
+            <div class="card-header">Configuration</div>
+            <div class="card-body">
+                <h5>Phone Numbers (for SMS test)</h5>
+                <div class="input-group mb-3">
+                    <input type="text" id="phone_numbers_input" class="form-control" placeholder="e.g., +1234567890">
+                    <button class="btn btn-primary" onclick="addItem('phone_numbers')">Add</button>
+                </div>
+                <ul id="phone_numbers_list" class="list-group mb-3"></ul>
+                
+                <h5>PLMN List (for attach command)</h5>
+                <div class="input-group mb-3">
+                    <input type="text" id="plmn_list_input" class="form-control" placeholder="e.g., 310410">
+                    <button class="btn btn-primary" onclick="addItem('plmn_list')">Add</button>
+                </div>
+                <ul id="plmn_list_list" class="list-group mb-3"></ul>
+                
+                <h5>Email List (for sending logs)</h5>
+                <div class="input-group mb-3">
+                    <input type="text" id="email_list_input" class="form-control" placeholder="e.g., user@example.com">
+                    <button class="btn btn-primary" onclick="addItem('email_list')">Add</button>
+                </div>
+                <ul id="email_list_list" class="list-group mb-3"></ul>
+                
+                <button class="btn btn-success" onclick="saveConfig()">Save Config to JSON</button>
+            </div>
+        </div>
+        
+        <!-- SMS Test Section in Card -->
+        <div class="card mt-4">
+            <div class="card-header">SMS Test</div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="sms_number" class="form-label">Select Phone Number:</label>
+                    <select id="sms_number" class="form-select">
+                        <option value="">-- Select --</option>
+                        {% for number in config.phone_numbers %}
+                            <option value="{{ number }}">{{ number }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="sms_message" class="form-label">Message:</label>
+                    <textarea id="sms_message" class="form-control" rows="3" placeholder="Enter your message"></textarea>
+                </div>
+                <button class="btn btn-primary" onclick="sendSMS()">Send SMS</button>
+                <div id="sms_response" class="result-frame mt-3"></div>
+            </div>
+        </div>
+        
+        <!-- AT Command Section in Card -->
+        <div class="card mt-4">
+            <div class="card-header">Send AT Command</div>
+            <div class="card-body">
+                <div class="input-group mb-3">
+                    <input type="text" id="command" class="form-control" placeholder="Enter AT command, e.g., AT+CGMI">
+                    <button class="btn btn-primary" onclick="sendCommand()">Send</button>
+                </div>
+                <div id="response" class="result-frame"></div>
+            </div>
+        </div>
+        
+        <!-- Ping Test Section in Card -->
+        <div class="card mt-4">
+            <div class="card-header">Ping Test</div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="ping_destination" class="form-label">Destination:</label>
+                    <input type="text" id="ping_destination" class="form-control" placeholder="e.g., 8.8.8.8">
+                </div>
+                <div class="mb-3">
+                    <label for="ping_packets" class="form-label">Packets per Test:</label>
+                    <input type="number" id="ping_packets" class="form-control" min="1" value="4">
+                </div>
+                <div class="mb-3">
+                    <label for="ping_tests" class="form-label">Number of Tests:</label>
+                    <input type="number" id="ping_tests" class="form-control" min="1" value="1">
+                </div>
+                <div class="form-check mb-3">
+                    <input type="checkbox" id="ping_continuous" class="form-check-input">
+                    <label for="ping_continuous" class="form-label">Continuous</label>
+                </div>
+                <button class="btn btn-primary" onclick="runPing()">Run Ping</button>
+                <button class="btn btn-secondary" onclick="stopPing()">Stop Ping</button>
+                <button class="btn btn-warning ms-2" onclick="clearPingTable()">Clear Results</button>
+                
+                <!-- Ping Results Table -->
+                <table class="table table-striped mt-3">
+                    <thead>
+                        <tr>
+                            <th>Test #</th>
+                            <th>RTT (ms)</th>
+                            <th>Status</th>
+                            <th>TTL</th>
+                            <th>Stats (min/avg/max/mdev)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="ping_table_body"></tbody>
+                </table>
+                
+                <!-- RTT Graph -->
+                <canvas id="rttChart" class="mt-3"></canvas>
+            </div>
+        </div>
+        
+        <!-- Logs Section -->
+        <div class="mt-4 text-center">
+            <h2>Save Actions Log</h2>
+            <button class="btn btn-info" onclick="saveLogs()">Save Logs (with timestamp)</button>
+        </div>
+    </div>
+    
+    <!-- Bootstrap JS for interactivity -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

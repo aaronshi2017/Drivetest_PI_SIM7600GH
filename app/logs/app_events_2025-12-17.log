@@ -1,0 +1,5 @@
+2025-12-17 06:05:49,925 [lte_test_app] INFO: Generated device_id from MAC: e45f01990709
+2025-12-17 12:52:22,457 [lte_test_app] INFO: WebSocket client connected: Address(host='192.168.10.1', port=49953)
+2025-12-17 12:52:23,294 [lte_test_app] INFO: WebSocket client disconnected: Address(host='192.168.10.1', port=49953)
+2025-12-17 12:52:25,405 [lte_test_app] INFO: WebSocket client connected: Address(host='192.168.10.1', port=62073)
+2025-12-17 12:52:26,390 [lte_test_app] INFO: WebSocket client disconnected: Address(host='192.168.10.1', port=62073)

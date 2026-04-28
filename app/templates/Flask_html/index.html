@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STM Probe Drive Test Tool</title>
+    <!-- Bootstrap CSS for professional look -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Chart.js for graphing -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom CSS for additional styling -->
+    <style>
+        body {
+            background-color: #f4f6f9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .card {
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .card-header {
+            background-color: #007bff;
+            color: white;
+            font-weight: bold;
+        }
+        .result-frame {
+            max-height: 300px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            padding: 10px;
+            background-color: #fff;
+            white-space: pre-wrap;
+            font-family: monospace;
+            font-size: 0.9rem;
+        }
+        .table th {
+            background-color: #e9ecef;
+        }
+        .status-success {
+            color: green;
+        }
+        .status-failed {
+            color: red;
+        }
+        .btn-primary {
+            background-color: #007bff;
+            border-color: #007bff;
+        }
+        .btn-secondary {
+            background-color: #6c757d;
+            border-color: #6c757d;
+        }
+        ul.list-group {
+            max-height: 150px;
+            overflow-y: auto;
+        }
+        #rttChart {
+            max-height: 300px;
+        }
+    </style>
+    <script>
+        let config = {{ config | tojson }};
+        let pingInterval = null;  // For continuous ping
+        let smsInterval = null;   // For continuous SMS
+        let smsTestCount = 1;     // For incrementing SMS ID
+        let pingData = { labels: [], rtt: [] };  // For charting RTT
+
+        // Function to format date as YYYY-MM-DD H:MM:SSAM/PM
+        function formatDate(now) {
+            const year = now.getFullYear();
+            const month = String(now.getMonth() + 1).padStart(2, '0');
+            const day = String(now.getDate()).padStart(2, '0');
+            let hours = now.getHours() % 12 || 12;
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            const ampm = now.getHours() >= 12 ? 'PM' : 'AM';
+            return `${year}-${month}-${day} ${hours}:${minutes}:${seconds}${ampm}`;
+        }
+
+        // Initialize chart
+        let rttChart;
+        window.onload = () => {
+            renderLists();
+            document.getElementById('ping_destination').value = config.ping_destination;
+            document.getElementById('ping_packets').value = config.ping_packets;
+            document.getElementById('ping_tests').value = config.ping_tests;
+            
+            const ctx = document.getElementById('rttChart').getContext('2d');
+            rttChart = new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: pingData.labels,
+                    datasets: [{
+                        label: 'RTT (ms)',
+                        data: pingData.rtt,
+                        borderColor: 'rgba(75, 192, 192, 1)',
+                        borderWidth: 2,
+                        fill: false
+                    }]
+                },
+                options: {
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+            initTooltips();
+
+            // Disable buttons if inputs are invalid
+            const sendSmsButton = document.getElementById('send_sms_button');
+            const smsNumber = document.getElementById('sms_number');
+            const smsMessage = document.getElementById('sms_message');
+            function updateSendSmsButton() {
+                sendSmsButton.disabled = !smsNumber.value || !smsMessage.value.trim();
+            }
+            smsNumber.addEventListener('change', updateSendSmsButton);
+            smsMessage.addEventListener('input', updateSendSmsButton);
+            updateSendSmsButton();
+
+            const runMultipleSmsButton = document.getElementById('run_multiple_sms_button');
+            const multipleSmsNumber = document.getElementById('multiple_sms_number');
+            function updateRunMultipleSmsButton() {
+                runMultipleSmsButton.disabled = !multipleSmsNumber.value;
+            }
+            multipleSmsNumber.addEventListener('change', updateRunMultipleSmsButton);
+            updateRunMultipleSmsButton();
+
+            const sendAtButton = document.getElementById('send_at_button');
+            const commandInput = document.getElementById('command');
+            function updateSendAtButton() {
+                sendAtButton.disabled = !commandInput.value.trim();
+            }
+            commandInput.addEventListener('input', updateSendAtButton);
+            updateSendAtButton();
+        };
+
+        // Function to initialize tooltips
+        function initTooltips() {
+            const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+            tooltipTriggerList.forEach(el => {
+                const tooltip = bootstrap.Tooltip.getInstance(el);
+                if (tooltip) {
+                    tooltip.dispose();
+                }
+            });
+            const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => {
+                const tooltip = new bootstrap.Tooltip(tooltipTriggerEl);
+                if (!tooltipTriggerEl.dataset.autoHideListener) {
+                    tooltipTriggerEl.addEventListener('shown.bs.tooltip', () => {
+                        setTimeout(() => {
+                            bootstrap.Tooltip.getInstance(tooltipTriggerEl).hide();
+                        }, 2000);
+                    });
+                    tooltipTriggerEl.dataset.autoHideListener = 'true';
+                }
+                return tooltip;
+            });
+        }
+
+        // Function to add item to a list
+        function addItem(listKey) {
+            const input = document.getElementById(listKey + '_input');
+            if (input.value.trim()) {
+                config[listKey].push(input.value.trim());
+                renderLists();
+                input.value = '';
+            }
+            initTooltips();
+        }
+
+        // Function to remove item from a list
+        function removeItem(listKey, index) {
+            config[listKey].splice(index, 1);
+            renderLists();
+            initTooltips();
+        }
+
+        // Render lists in UI
+        function renderLists() {
+            ['phone_numbers', 'email_list'].forEach(key => {
+                const listElem = document.getElementById(key + '_list');
+                listElem.innerHTML = '';
+                config[key].forEach((item, idx) => {
+                    const li = document.createElement('li');
+                    li.className = 'list-group-item d-flex justify-content-between align-items-center';
+                    li.textContent = item;
+                    const removeBtn = document.createElement('button');
+                    removeBtn.className = 'btn btn-sm btn-danger';
+                    removeBtn.textContent = 'Remove';
+                    removeBtn.onclick = () => removeItem(key, idx);
+                    removeBtn.setAttribute('data-bs-toggle', 'tooltip');
+                    removeBtn.setAttribute('data-bs-trigger', 'click');
+                    removeBtn.setAttribute('data-bs-title', 'You clicked the Remove button');
+                    li.appendChild(removeBtn);
+                    listElem.appendChild(li);
+                });
+            });
+            // Update SMS dropdowns
+            const smsSelects = [document.getElementById('sms_number'), document.getElementById('multiple_sms_number')];
+            smsSelects.forEach(select => {
+                select.innerHTML = '<option value="">-- Select --</option>';
+                config.phone_numbers.forEach(number => {
+                    const option = document.createElement('option');
+                    option.value = number;
+                    option.textContent = number;
+                    select.appendChild(option);
+                });
+            });
+        }
+
+        // Save config to JSON
+        async function saveConfig() {
+            // Update ping fields before saving
+            config.ping_destination = document.getElementById('ping_destination').value;
+            config.ping_packets = parseInt(document.getElementById('ping_packets').value) || 4;
+            config.ping_tests = parseInt(document.getElementById('ping_tests').value) || 1;
+            
+            try {
+                const res = await fetch('/update_config', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(config)
+                });
+                const data = await res.json();
+                alert(data.success ? 'Config saved!' : 'Error: ' + data.error);
+            } catch (error) {
+                alert('Error: ' + error);
+            }
+        }
+
+        // Send AT command
+        async function sendCommand() {
+            const command = document.getElementById('command').value.trim();
+            const responseDiv = document.getElementById('response');
+            
+            if (command.toUpperCase().startsWith('AT+CMGS')) {
+                alert('Please use the SMS Test section for sending SMS.');
+                return;
+            }
+
+            try {
+                const res = await fetch('/send_at', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ command })
+                });
+                const data = await res.json();
+                responseDiv.innerText = data.response || data.error;
+            } catch (error) {
+                responseDiv.innerText = 'Error: ' + error;
+            }
+        }
+
+        // Send SMS (for single)
+        async function sendSMS() {
+            const number = document.getElementById('sms_number').value;
+            const message = document.getElementById('sms_message').value.trim();
+            const smsResponseDiv = document.getElementById('sms_response');
+            const attachTimestamp = document.getElementById('attach_timestamp_single').checked;
+            
+            if (!number) {
+                alert('Please select a phone number.');
+                return;
+            }
+            if (!message) {
+                alert('Please enter a message.');
+                return;
+            }
+            
+            const now = new Date();
+            const logTime = formatDate(now);
+            let sentMessage = message;
+            if (attachTimestamp) {
+                sentMessage += ` [${logTime}]`;
+            }
+            smsResponseDiv.innerText = `${logTime} SMS sending: "${sentMessage}"\n\n`;
+            smsResponseDiv.scrollTop = smsResponseDiv.scrollHeight;
+            
+            try {
+                const res = await fetch('/send_sms', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ number, message: sentMessage })
+                });
+                const data = await res.json();
+                smsResponseDiv.innerText += (data.response || data.error) + '\n\n';
+                smsResponseDiv.scrollTop = smsResponseDiv.scrollHeight;
+            } catch (error) {
+                smsResponseDiv.innerText += 'Error: ' + error + '\n\n';
+                smsResponseDiv.scrollTop = smsResponseDiv.scrollHeight;
+            }
+        }
+
+        // Run Multiple SMS
+        async function runMultipleSMS() {
+            const number = document.getElementById('multiple_sms_number').value;
+            const interval = parseInt(document.getElementById('sms_interval').value);
+            const continuous = document.getElementById('sms_continuous').checked;
+            const count = continuous ? Infinity : parseInt(document.getElementById('sms_count').value) || 1;
+            const multipleSmsResponseDiv = document.getElementById('multiple_sms_response');
+            const attachTimestamp = document.getElementById('attach_timestamp_multiple').checked;
+            
+            if (!number) {
+                alert('Please select a phone number.');
+                return;
+            }
+            
+            smsTestCount = 1;  // Reset counter
+            multipleSmsResponseDiv.innerText = '';  // Clear previous results
+            
+            const sendOneSMS = async () => {
+                const now = new Date();
+                const logTime = formatDate(now);
+                let message = `SMS MO Test ID ${smsTestCount}`;
+                if (attachTimestamp) {
+                    message += ` [${logTime}]`;
+                }
+                multipleSmsResponseDiv.innerText += `Test ${smsTestCount}:\n${logTime} SMS sending: "${message}"\n`;
+                multipleSmsResponseDiv.scrollTop = multipleSmsResponseDiv.scrollHeight;
+                try {
+                    const res = await fetch('/send_sms', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ number, message })
+                    });
+                    const data = await res.json();
+                    multipleSmsResponseDiv.innerText += (data.response || data.error) + '\n\n';
+                    multipleSmsResponseDiv.scrollTop = multipleSmsResponseDiv.scrollHeight;
+                } catch (error) {
+                    multipleSmsResponseDiv.innerText += 'Error: ' + error + '\n\n';
+                    multipleSmsResponseDiv.scrollTop = multipleSmsResponseDiv.scrollHeight;
+                }
+                smsTestCount++;
+            };
+            
+            await sendOneSMS();  // Send first immediately
+            
+            if (count > 1 || continuous) {
+                smsInterval = setInterval(async () => {
+                    if (smsTestCount > count) {
+                        stopMultipleSMS();
+                        return;
+                    }
+                    await sendOneSMS();
+                }, interval);
+            }
+        }
+
+        // Stop multiple SMS
+        function stopMultipleSMS() {
+            if (smsInterval) {
+                clearInterval(smsInterval);
+                smsInterval = null;
+            }
+        }
+
+        // Run Ping (with continuous option)
+        async function runPing() {
+            const destination = document.getElementById('ping_destination').value;
+            const packets = document.getElementById('ping_packets').value;
+            const tests = document.getElementById('ping_tests').value;
+            const continuous = document.getElementById('ping_continuous').checked;
+            
+            if (continuous) {
+                // Continuous mode: Send single packets repeatedly for responsiveness
+                let testCount = pingData.labels.length + 1;
+                pingInterval = setInterval(async () => {
+                    try {
+                        const res = await fetch('/run_ping', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ destination, packets: 1, tests: 1 })  // Single packet per tick
+                        });
+                        const data = await res.json();
+                        updatePingTable(data.response, testCount);
+                        testCount++;
+                    } catch (error) {
+                        updatePingTable('Error: ' + error, testCount);
+                    }
+                }, 5000);  // Every 5 seconds
+            } else {
+                // Normal batch mode
+                try {
+                    const res = await fetch('/run_ping', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ destination, packets, tests })
+                    });
+                    const data = await res.json();
+                    updatePingTable(data.response, pingData.labels.length + 1);  // Render as single batch
+                } catch (error) {
+                    updatePingTable('Error: ' + error, pingData.labels.length + 1);
+                }
+            }
+        }
+
+        // Update ping results table and chart
+        function updatePingTable(output, testNumber) {
+            // Parse RTT (take first time= if multiple)
+            const rttMatch = output.match(/time=([\d.]+) ms/);
+            const rtt = rttMatch ? parseFloat(rttMatch[1]) : null;
+            
+            // Update table
+            const tableBody = document.getElementById('ping_table_body');
+            const row = document.createElement('tr');
+            row.innerHTML = `
+                <td>${testNumber}</td>
+                <td>${rtt || 'N/A'}</td>
+                <td>${output.includes('0% packet loss') ? '<span class="status-success">Success</span>' : '<span class="status-failed">Failed</span>'}</td>
+                <td>${output.match(/ttl=([\d]+)/) ? output.match(/ttl=([\d]+)/)[1] : 'N/A'}</td>
+                <td>${output.match(/rtt min\/avg\/max\/mdev = ([\d.\/]+)/) ? output.match(/rtt min\/avg\/max\/mdev = ([\d.\/]+)/)[1] : 'N/A'}</td>
+            `;
+            tableBody.appendChild(row);
+            
+            // Update chart if RTT available
+            if (rtt !== null) {
+                pingData.labels.push(testNumber);
+                pingData.rtt.push(rtt);
+                rttChart.update();
+            }
+        }
+
+        // Clear ping table and chart
+        function clearPingTable() {
+            document.getElementById('ping_table_body').innerHTML = '';
+            pingData.labels = [];
+            pingData.rtt = [];
+            rttChart.update();
+        }
+
+        // Stop continuous ping
+        function stopPing() {
+            if (pingInterval) {
+                clearInterval(pingInterval);
+                pingInterval = null;
+            }
+        }
+
+        // Save logs
+        async function saveLogs() {
+            try {
+                const res = await fetch('/save_logs', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' }
+                });
+                const data = await res.json();
+                alert(data.success ? 'Logs saved to ' + data.file : 'Error: ' + data.error);
+            } catch (error) {
+                alert('Error: ' + error);
+            }
+        }
+
+        // Get GPS info
+        async function getGPS() {
+            const gpsResponseDiv = document.getElementById('gps_response');
+            gpsResponseDiv.innerText = 'Fetching GPS info...';
+            try {
+                const res = await fetch('/get_gps', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' }
+                });
+                if (!res.ok) {
+                    gpsResponseDiv.innerText = 'Error: ' + res.statusText;
+                    return;
+                }
+                const data = await res.json();
+                if (data.error) {
+                    gpsResponseDiv.innerText = 'Error: ' + data.error;
+                } else if (!data.response) {
+                    gpsResponseDiv.innerText = 'no GPS fetched';
+                } else {
+                    gpsResponseDiv.innerText = `latitude: ${data.response.latitude || 'N/A'}\n` +
+                        `longitude: ${data.response.longitude || 'N/A'}\n` +
+                        `latitude (Decimal): ${data.response.latitude_decimal || 'N/A'}\n` +
+                        `longitude (Decimal): ${data.response.longitude_decimal || 'N/A'}`;
+                }
+            } catch (error) {
+                gpsResponseDiv.innerText = 'Error: ' + error;
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="container my-4">
+        <h1 class="text-center mb-4">STM Probe Drive Test Tool</h1>
+        
+        <!-- Config Section in Card -->
+        <div class="card">
+            <div class="card-header">Configuration</div>
+            <div class="card-body">
+                <h5>Phone Numbers (for SMS test)</h5>
+                <div class="input-group mb-3">
+                    <input type="text" id="phone_numbers_input" class="form-control" placeholder="e.g., +1234567890">
+                    <button class="btn btn-primary" onclick="addItem('phone_numbers')" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Add button for phone numbers">Add</button>
+                </div>
+                <ul id="phone_numbers_list" class="list-group mb-3"></ul>
+                
+                <h5>Email List (for sending logs)</h5>
+                <div class="input-group mb-3">
+                    <input type="text" id="email_list_input" class="form-control" placeholder="e.g., user@example.com">
+                    <button class="btn btn-primary" onclick="addItem('email_list')" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Add button for email list">Add</button>
+                </div>
+                <ul id="email_list_list" class="list-group mb-3"></ul>
+                
+                <button class="btn btn-success" onclick="saveConfig()" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Save Config to JSON button">Save Config to JSON</button>
+            </div>
+        </div>
+        
+        <!-- SMS Test Section in Card -->
+        <div class="card mt-4">
+            <div class="card-header">SMS Test</div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h5>Single SMS Test</h5>
+                        <div class="mb-3">
+                            <label for="sms_number" class="form-label">Select Phone Number:</label>
+                            <select id="sms_number" class="form-select">
+                                <option value="">-- Select --</option>
+                                {% for number in config.phone_numbers %}
+                                    <option value="{{ number }}">{{ number }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="sms_message" class="form-label">Message:</label>
+                            <textarea id="sms_message" class="form-control" rows="3" placeholder="Enter your message"></textarea>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input type="checkbox" id="attach_timestamp_single" class="form-check-input">
+                            <label for="attach_timestamp_single" class="form-check-label">Attach timestamp</label>
+                        </div>
+                        <button id="send_sms_button" class="btn btn-primary" onclick="sendSMS()" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Send SMS button">Send SMS</button>
+                        <div id="sms_response" class="result-frame mt-3"></div>
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Multiple SMS MO Test</h5>
+                        <div class="mb-3">
+                            <label for="multiple_sms_number" class="form-label">Select Phone Number:</label>
+                            <select id="multiple_sms_number" class="form-select">
+                                <option value="">-- Select --</option>
+                                {% for number in config.phone_numbers %}
+                                    <option value="{{ number }}">{{ number }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="sms_interval" class="form-label">Interval:</label>
+                            <select id="sms_interval" class="form-select">
+                                <option value="30000">30 seconds</option>
+                                <option value="60000">1 minute</option>
+                            </select>
+                        </div>
+                        <div class="form-check mb-3">
+                            <input type="checkbox" id="sms_continuous" class="form-check-input">
+                            <label for="sms_continuous" class="form-check-label">Continuous</label>
+                        </div>
+                        <div class="mb-3" id="sms_count_group">
+                            <label for="sms_count" class="form-label">Number of Times (if not continuous):</label>
+                            <input type="number" id="sms_count" class="form-control" min="1" value="1">
+                        </div>
+                        <div class="form-check mb-3">
+                            <input type="checkbox" id="attach_timestamp_multiple" class="form-check-input">
+                            <label for="attach_timestamp_multiple" class="form-check-label">Attach timestamp</label>
+                        </div>
+                        <button id="run_multiple_sms_button" class="btn btn-primary" onclick="runMultipleSMS()" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Run Multiple SMS button">Run Multiple SMS</button>
+                        <button class="btn btn-secondary" onclick="stopMultipleSMS()" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Stop button for SMS">Stop</button>
+                        <div id="multiple_sms_response" class="result-frame mt-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- AT Command Section in Card -->
+        <div class="card mt-4">
+            <div class="card-header">Send AT Command</div>
+            <div class="card-body">
+                <div class="input-group mb-3">
+                    <input type="text" id="command" class="form-control" placeholder="Enter AT command, e.g., AT+CGMI">
+                    <button id="send_at_button" class="btn btn-primary" onclick="sendCommand()" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Send button for AT command">Send</button>
+                </div>
+                <div id="response" class="result-frame"></div>
+            </div>
+        </div>
+        
+        <!-- GPS Test Section in Card -->
+        <div class="card mt-4">
+            <div class="card-header">GPS Test</div>
+            <div class="card-body">
+                <button class="btn btn-primary" onclick="getGPS()" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Get GPS Info button">Get GPS Info</button>
+                <div id="gps_response" class="result-frame mt-3"></div>
+            </div>
+        </div>
+        
+        <!-- Ping Test Section in Card -->
+        <div class="card mt-4">
+            <div class="card-header">Ping Test</div>
+            <div class="card-body">
+                <div class="mb-3">
+                    <label for="ping_destination" class="form-label">Destination:</label>
+                    <input type="text" id="ping_destination" class="form-control" placeholder="e.g., 8.8.8.8">
+                </div>
+                <div class="mb-3">
+                    <label for="ping_packets" class="form-label">Packets per Test:</label>
+                    <input type="number" id="ping_packets" class="form-control" min="1" value="4">
+                </div>
+                <div class="mb-3">
+                    <label for="ping_tests" class="form-label">Number of Tests:</label>
+                    <input type="number" id="ping_tests" class="form-control" min="1" value="1">
+                </div>
+                <div class="form-check mb-3">
+                    <input type="checkbox" id="ping_continuous" class="form-check-input">
+                    <label for="ping_continuous" class="form-check-label">Continuous</label>
+                </div>
+                <button class="btn btn-primary" onclick="runPing()" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Run Ping button">Run Ping</button>
+                <button class="btn btn-secondary" onclick="stopPing()" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Stop Ping button">Stop Ping</button>
+                <button class="btn btn-warning ms-2" onclick="clearPingTable()" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Clear Results button">Clear Results</button>
+                
+                <!-- Ping Results Table -->
+                <table class="table table-striped mt-3">
+                    <thead>
+                        <tr>
+                            <th>Test #</th>
+                            <th>RTT (ms)</th>
+                            <th>Status</th>
+                            <th>TTL</th>
+                            <th>Stats (min/avg/max/mdev)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="ping_table_body"></tbody>
+                </table>
+                
+                <!-- RTT Graph -->
+                <canvas id="rttChart" class="mt-3"></canvas>
+            </div>
+        </div>
+        
+        <!-- Logs Section -->
+        <div class="mt-4 text-center">
+            <h2>Save Actions Log</h2>
+            <button class="btn btn-info" onclick="saveLogs()" data-bs-toggle="tooltip" data-bs-trigger="click" data-bs-title="You clicked the Save Logs (with timestamp) button">Save Logs (with timestamp)</button>
+        </div>
+    </div>
+    
+    <!-- Bootstrap JS for interactivity -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

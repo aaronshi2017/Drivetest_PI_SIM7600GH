@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STM Probe Drive Test Dashboard</title>
+    <!-- Bootstrap 5 CSS CDN for professional layout -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Leaflet CSS for map (keyless alternative with OpenStreetMap) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <!-- Custom styles for business-like feel: Clean fonts, subdued colors -->
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; }
+        .navbar-brand { font-weight: bold; }
+        .card { box-shadow: 0 0.125rem 0.25rem rgba(244, 6, 6, 0.9); }
+        .btn-primary { background-color: #f90404ff; border-color: #f60404ff; }
+        /* Ensure btn-info buttons have consistent color */
+        .btn-info {
+            background-color: #17a2b8 !important; /* Default Bootstrap info color */
+            border-color: #17a2b8 !important; /* Match border to background */
+            color: #ffffff !important; /* White text */
+        }
+        .btn-info:hover {
+            background-color: #636a6cff !important; /* Darker shade on hover */
+            border-color: #515353ff !important;
+        }
+        .btn-info:focus {
+            box-shadow: 0 0 0 0.2rem rgba(43, 40, 32, 0.5) !important; /* Info focus ring */
+        }
+        #map { height: 400px; }
+        .error { color: #dc3545; }
+        .card-header {
+            background: linear-gradient(90deg, #f80c0cff, #ca5125ff); /* dark gradient */
+            color: #d0deebff; /* light font */
+            font-weight: bold;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px; /* subtle spacing */
+            text-transform: uppercase; /* all caps for emphasis */
+        }
+        .card-header h5 {
+            margin: 0; /* keep header tidy */
+        }
+        #log-display {
+            height: 300px;
+            overflow-y: auto;
+            background-color: #030303ff;
+            color: #60f30bff; /* Brighter green for better contrast */
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 14px;
+            white-space: pre-wrap;
+            border-radius: 4px;
+            padding: 10px;
+            line-height: 1.2;
+        }
+        .log-timestamp {
+            color: #b4ddd6ff;    /* cyan for timestamp */
+            font-weight: bold; /* optional */
+        }
+        .log-error { color: #ff0000; font-weight: bold; } /* Red for "error" */
+        .log-failure { color: #ff4500; font-weight: bold; } /* OrangeRed for "failure" */
+        .log-disconnection { color: #ff8c00; font-weight: bold; } /* DarkOrange for "disconnection" */
+        /* Style for tab buttons to match navbar brand */
+        .nav-tabs .nav-link {
+            background-color: #0e0e0ff0; /* Dark background like navbar-dark */
+            color: #ffffff; /* White text like navbar brand */
+            border: none;
+            font-weight: bold; /* Match navbar-brand weight */
+            text-transform: uppercase; /* Match uppercase style */
+            letter-spacing: 0.5px; /* Match subtle spacing */
+        }
+        .nav-tabs .nav-link.active {
+            background-color: #f40c0cff; /* Slightly lighter for active tab, matching card-header gradient start */
+            color: #ffffff; /* Keep white text */
+            border-bottom: 2px solid #0a0a0aff; /* Highlight active tab */
+        }
+        .nav-tabs {
+            border-bottom: 1px solid #dee2e6; /* Default Bootstrap tab border */
+        }
+        /* Custom checkbox styling */
+        .form-check-input {
+            background-color: #4a4a4a; /* Custom background color for unchecked state */
+            border-color: #ffffff; /* White border for contrast */
+        }
+        .form-check-input:checked {
+            background-color: #c2cfc5ff; /* Green background for checked state, matching log text */
+            border-color: #bfc6c1ff; /* Match checked background */
+        }
+        .form-check-input:focus {
+            box-shadow: 0 0 0 0.2rem rgba(207, 8, 8, 0.25); /* Green focus ring */
+        }
+        .form-check-input:hover:not(:checked) {
+            background-color: #5a5a5a; /* Slightly lighter gray on hover */
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar for professional header -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand center-brand" href="#">STM Probe Drive Test Dashboard</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#config-section">Configuration</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#session-section">Session Management</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#results">Results</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#log-display-section">Logs</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container mt-4">
+        <!-- 🔹 Tabs Navigation -->
+        <ul class="nav nav-tabs" id="mainTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="dashboard-tab" data-bs-toggle="tab" data-bs-target="#dashboard" type="button" role="tab">
+                    Dashboard
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="help-tab" data-bs-toggle="tab" data-bs-target="#help" type="button" role="tab">
+                    How to Use
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content mt-3" id="mainTabsContent">
+            <!-- First Tab: Dashboard (your existing UI) -->
+            <div class="tab-pane fade show active" id="dashboard" role="tabpanel" aria-labelledby="dashboard-tab">
+
+                <div class="row">
+                    <!-- Main Content -->
+                    <main class="col-md-4 d-flex flex-column">
+                        <!-- 1. Configuration Section -->
+                        <div class="card mb-4 d-flex flex-fill" id="config-section">
+                            <div class="card-header"><h5 class="mb-0">Configuration</h5></div>
+                            <div class="card-body">
+                                <form id="config-form">
+                                    <div class="mb-3">
+                                        <label class="form-label">SMS Number:</label>
+                                        <input type="text" class="form-control" id="sms-number" required>
+                                        <div class="form-check mt-2">
+                                            <input class="form-check-input" type="checkbox" id="use-pi-number">
+                                            <label class="form-check-label" for="use-pi-number">Use Pi's own Number</label>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">PLMN:</label>
+                                        <input type="text" class="form-control" id="plmn" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label">EARFCN (comma-separated):</label>
+                                        <input type="text" class="form-control" id="earfcn" placeholder="e.g., 675,2325,3050" required>
+                                        <div id="earfcn-error" class="error mt-2"></div>
+                                    </div>
+                                    <h6 class="mt-3">Test Session Configuration</h6>
+                                    <div class="mb-3 d-flex align-items-center">
+                                        <div class="form-check me-3">
+                                            <input class="form-check-input" type="checkbox" id="test-sms">
+                                            <label class="form-check-label" for="test-sms">SMS Test</label>
+                                        </div>
+                                        <label class="form-label me-2">Times:</label>
+                                        <input type="number" class="form-control w-auto" id="sms-times" value="5" min="1" required>
+                                    </div>
+                                    <div class="mb-3 d-flex align-items-center">
+                                        <div class="form-check me-3">
+                                            <input class="form-check-input" type="checkbox" id="test-ping">
+                                            <label class="form-check-label" for="test-ping">Ping Test</label>
+                                        </div>
+                                        <label class="form-label me-2">Times:</label>
+                                        <input type="number" class="form-control w-auto" id="ping-times" value="40" min="1" required>
+                                    </div>
+                                    <div class="mb-3 d-flex align-items-center">
+                                        <div class="form-check me-3">
+                                            <input class="form-check-input" type="checkbox" id="test-rf">
+                                            <label class="form-check-label" for="test-rf">RF Scan</label>
+                                        </div>
+                                        <label class="form-label me-2">Times:</label>
+                                        <input type="number" class="form-control w-auto" id="rf-times" value="10" min="1" required>
+                                    </div>
+                                    <button type="button" class="btn btn-primary me-2" onclick="saveConfig()">Save Config</button>
+                                    <button id="lte-init-btn" onclick="initializeLTE()" class="btn btn-primary">
+                                        <span id="lte-init-text">LTE Initialization</span>
+                                        <span id="lte-init-spinner" class="spinner-border spinner-border-sm ms-2 d-none"></span>
+                                    </button>
+
+                                    <div id="config-status" class="mt-2"></div>
+                                </form>
+                            </div>
+                        </div>
+                        <!-- 2. Session Management Section -->
+                        <div class="card mb-4 d-flex flex-fill" id="session-section">
+                            <div class="card-header"><h5 class="mb-0">Session Management</h5></div>
+                            <div class="card-body">
+                                <div id="validation-error" class="error mb-3"></div>
+                                    <div class="mb-3">
+                                    <label for="session-description" class="form-label">Session Description</label>
+                                    <input type="text" id="session-description" class="form-control" placeholder="Enter session description" />
+                                    <!-- 🔹 Hidden error message -->
+                                    <div id="session-desc-error" class="text-danger mt-1" style="display: none;">
+                                        ⚠️ Please enter a session description before starting!
+                                    </div>
+                                    </div>
+                                <button id="session-start-btn" class="btn btn-primary me-2" onclick="startSession()">Start Session</button>
+                                <button id="session-stop-btn" class="btn btn-secondary" onclick="stopSession()" disabled>Stop Session</button>
+                                <div id="session-status" class="mt-3"></div>
+                            </div>
+                        </div>
+                    </main>
+                    <main class="col-md-8 d-flex flex-column  ">
+                    <!-- 4. Log Display Section -->
+                        <div class="card mb-4 flex-fill" id="log-display-section">
+                            <div class="card-header"><h5 class="mb-0">Log Display</h5></div>
+                            <div class="card-body d-flex flex-column">
+                            <div id="log-display" class="flex-fill"></div>
+                            </div>
+                        </div>
+                    </main>
+
+                </div>
+                <div class="row">
+                    <main class="col-md-12 d-flex flex-column  ">
+                        <!-- 3. Result Display Section -->      
+                        <div class="card mb-4 d-flex flex-fill" id="results">
+                            <div class="card-header"><h5 class="mb-0">Result Display</h5></div>
+                            <div class="card-body">
+                                <div class="row mb-3">
+                                    <div class="col">
+                                        <label class="form-label">From Date:</label>
+                                        <input type="date" class="form-control" id="from-date">
+                                    </div>
+                                    <div class="col">
+                                        <label class="form-label">To Date:</label>
+                                        <input type="date" class="form-control" id="to-date">
+                                    </div>
+                                    <div class="col-auto align-self-end">
+                                        <button class="btn btn-primary mt-4" onclick="loadSessions()">Filter Sessions</button>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Select Test Session:</label>
+                                    <select class="form-select" id="session-select">
+                                        <option value="">-- Select Session --</option>
+                                    </select>
+                                </div>
+                                <button class="btn btn-primary" onclick="loadMap()">Load Map</button>
+                                <button class="btn btn-primary" onclick="generateReport()">Generate Report</button>
+                                <div id="map" class="mt-3"></div>
+                            </div>
+                        </div>
+                    </main>
+                </div>
+            </div>
+            <div class="tab-pane fade" id="help" role="tabpanel" aria-labelledby="help-tab">
+                <div class="card">
+                    <div class="card-header bg-dark text-white"><h5 class="mb-0">How to Use</h5></div>
+                    <div class="card-body">
+                        <ol>
+                            <li>Fill in the <b>Configuration</b> form (SMS, PLMN, EARFCN, test types).</li>
+                            <li>Click <b>Save Config</b>, then <b>LTE Initialization</b>.</li>
+                            <li>Enter a session description in <b>Session Management</b>.</li>
+                            <li>Click <b>Start Session</b> to begin tests. Logs will appear live.</li>
+                            <li>Stop the session with <b>Stop Session</b>.</li>
+                            <li>Review results in the <b>Result Display</b> tab and export reports.</li>
+                        </ol>
+                        <p class="text-muted">⚡ Tip: Ensure you have LTE coverage and SIM properly inserted before starting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer for business touch -->
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <p class="mb-0">&copy; Rogers Communications. All rights reserved.</p>
+    </footer>
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <!-- Leaflet JS for map -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script>
+        let map;
+        let config = {};  // In-memory config
+        let currentSessionId = null;
+        let isSessionActive = false; // Tracks session and test loop state
+        let ws; // Global WebSocket instance
+
+        // Initialize Leaflet Map with OpenStreetMap (keyless)
+        function initMap() {
+            map = L.map('map').setView([0, 0], 2);  // Default center and zoom
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(map);
+        }
+
+        // Handle checkbox change for using Pi's phone number
+        document.getElementById('use-pi-number').addEventListener('change', async function() {
+            if (this.checked) {
+                document.getElementById('config-status').innerText = `Pi number used for SMS is set.`;
+                document.getElementById('sms-number').disabled = true;
+            } else {
+                await setPiNumberSms(false);
+                document.getElementById('sms-number').disabled = false;
+                document.getElementById('sms-number').value = config.sms_number || '';
+                document.getElementById('config-status').innerText = '';
+            }
+        });
+
+        // Load config from backend on page load
+        async function loadConfig() {
+            try {
+                const response = await fetch('/api/load_config');
+                if (response.ok) {
+                    config = await response.json();
+                    document.getElementById('sms-number').value = config.sms_number || '';
+                    document.getElementById('plmn').value = config.plmn || '';
+                    document.getElementById('earfcn').value = Array.isArray(config.earfcn) ? config.earfcn.join(',') : '';
+                    document.getElementById('test-sms').checked = config.test_sms || false;
+                    document.getElementById('test-ping').checked = config.test_ping || false;
+                    document.getElementById('test-rf').checked = config.test_rf || false;
+                    document.getElementById('sms-times').value = config.sms_times || 5;
+                    document.getElementById('ping-times').value = config.ping_times || 40;
+                    document.getElementById('rf-times').value = config.rf_times || 10;
+                    document.getElementById('config-status').innerText = 'Config loaded from file.';
+                    appendLog("Config loaded from file.");
+                    // Initialize LTE if flag is set
+                } else {
+                    document.getElementById('config-status').innerText = 'No config file found; using defaults.';
+                    appendLog("No config file found; using defaults.");
+                }
+            } catch (error) {
+                document.getElementById('config-status').innerText = `Error loading config: ${error.message}`;
+            }
+        }
+
+        // Save config to backend (merge UI changes into existing config)
+        async function saveConfig() {
+            // Parse EARFCN input as array
+            const earfcnInput = document.getElementById('earfcn').value;
+            const earfcns = earfcnInput.split(',').map(val => parseInt(val.trim())).filter(val => !isNaN(val));
+
+            // Validate EARFCN values
+            if (earfcns.length === 0) {
+                document.getElementById('earfcn-error').innerText = 'At least one valid EARFCN is required.';
+                return;
+            }
+            if (earfcns.some(val => val <= 0)) {
+                document.getElementById('earfcn-error').innerText = 'All EARFCN values must be positive integers.';
+                return;
+            }
+            // Merge UI changes into current in-memory config
+            Object.assign(config, {
+                sms_number: document.getElementById('sms-number').value,
+                plmn: document.getElementById('plmn').value,
+                earfcn: earfcns, // Save as array
+                test_sms: document.getElementById('test-sms').checked,
+                test_ping: document.getElementById('test-ping').checked,
+                test_rf: document.getElementById('test-rf').checked,
+                sms_times: parseInt(document.getElementById('sms-times').value) || 0,
+                ping_times: parseInt(document.getElementById('ping-times').value) || 0,
+                rf_times: parseInt(document.getElementById('rf-times').value) || 0
+            });
+
+            try {
+                const response = await fetch('/api/save_config', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(config)   // send full merged config
+                });
+                if (response.ok) {
+                    document.getElementById('config-status').innerText = 'Config saved successfully.';
+                    appendLog("Config saved successfully.");
+
+                    // ✅ Reload config from backend to ensure sync
+                    const newConfigResponse = await fetch('/api/load_config');
+                    if (newConfigResponse.ok) {
+                        config = await newConfigResponse.json();
+                        console.log("Updated config reloaded:", config);
+                    }
+                } else {
+                    throw new Error('Failed to save config');
+                    appendLog("Failed to save config, check input values.");
+                }
+            } catch (error) {
+                document.getElementById('config-status').innerText = `Error: ${error.message}`;
+            }
+        }
+
+        async function initializeLTE() {
+            const buttons = document.querySelectorAll("button");
+            const lteBtn = document.getElementById("lte-init-btn");
+            const lteText = document.getElementById("lte-init-text");
+            const lteSpinner = document.getElementById("lte-init-spinner");
+
+            // Disable all buttons
+            buttons.forEach(btn => btn.disabled = true);
+
+            // Show spinner
+            lteText.textContent = "Initializing...";
+            lteSpinner.classList.remove("d-none");
+
+            appendLog("Starting LTE initialization... please wait.");
+
+            try {
+                const initResponse = await fetch('/api/initialize_lte', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        use_pi_number: document.getElementById('use-pi-number').checked,
+                        config: config
+                    })
+                });
+
+                if (initResponse.ok) {
+                    const data = await initResponse.json();
+                    appendLog("LTE initialization completed successfully ✅");
+
+                    document.getElementById('config-status').innerText += ' LTE module initialized.';
+                    if (data.sms_number) {
+                        document.getElementById('sms-number').value = data.sms_number;
+                        config.sms_number = data.sms_number;
+                    }
+                } else {
+                    throw new Error('Failed to initialize LTE module');
+                }
+            } catch (error) {
+                appendLog(`LTE initialization failed ❌: ${error.message}`);
+                document.getElementById('config-status').innerText = `Error: ${error.message}`;
+            } finally {
+                // Re-enable buttons
+                buttons.forEach(btn => btn.disabled = false);
+
+                // Hide spinner + restore text
+                lteText.textContent = "LTE Initialization";
+                lteSpinner.classList.add("d-none");
+
+                appendLog("UI unlocked. You can continue using the dashboard.");
+            }
+        }
+
+
+        // Validate configuration before starting session
+        function validateConfig() {
+            const validationError = document.getElementById('validation-error');
+            validationError.innerText = '';
+            if (!config.sms_number || !config.plmn) {
+                validationError.innerText = 'SMS Number and PLMN are required.';
+                return false;
+            }
+            if (!Array.isArray(config.earfcn) || config.earfcn.length === 0) {
+                validationError.innerText = 'At least one valid EARFCN is required.';
+                return false;
+            }
+            if (config.test_sms && !config.sms_number) {
+                validationError.innerText = 'SMS Number required for SMS test.';
+                return false;
+            }
+            if (!config.test_sms && !config.test_ping && !config.test_rf) {
+                validationError.innerText = 'Select at least one test type.';
+                return false;
+            }
+            if (config.test_sms && config.sms_times < 1) {
+                validationError.innerText = 'SMS test times must be at least 1.';
+                return false;
+            }
+            if (config.test_ping && config.ping_times < 1) {
+                validationError.innerText = 'Ping test times must be at least 1.';
+                return false;
+            }
+            if (config.test_rf && config.rf_times < 1) {
+                validationError.innerText = 'RF test times must be at least 1.';
+                return false;
+            }
+            return true;
+        }
+
+        // Start session and test loop
+        async function startSession() {
+            if (!validateConfig()) return;
+            if (isSessionActive) return;
+
+            const descInput = document.getElementById('session-description');
+            const errorMsg = document.getElementById('session-desc-error');
+            const sessionDescription = descInput.value.trim();
+
+            // 🔹 Check if empty
+            if (!sessionDescription) {
+                errorMsg.style.display = "block";   // show red warning
+                descInput.classList.add("is-invalid"); // optional: Bootstrap red border
+                descInput.focus();
+                return;
+            } else {
+                errorMsg.style.display = "none";    // hide warning
+                descInput.classList.remove("is-invalid");
+            }
+
+            try {
+                const response = await fetch('/api/start_session', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ description: sessionDescription, config: config })
+                });
+                if (response.ok) {
+                    const data = await response.json();
+                    currentSessionId = data.session_id;
+                    isSessionActive = true;
+                    document.getElementById('session-start-btn').disabled = true;
+                    document.getElementById('session-stop-btn').disabled = false;
+                    document.getElementById('session-status').innerText =
+                        `Session started with test loop. Session ID: ${currentSessionId}`;
+                    appendLog(`Session ${currentSessionId} started with test loop at ${new Date().toLocaleString()}`);
+                } else {
+                    throw new Error('Failed to start session');
+                }
+            } catch (error) {
+                document.getElementById('session-status').innerText = `Error: ${error.message}`;
+            }
+        }
+
+
+
+        // Stop session and test loop
+        async function stopSession() {
+            if (!isSessionActive) return;
+            try {
+                const response = await fetch(`/api/stop_session?session_id=${currentSessionId}`, { method: 'POST' });
+                if (response.ok) {
+                    isSessionActive = false;
+                    document.getElementById('session-start-btn').disabled = false;
+                    document.getElementById('session-stop-btn').disabled = true;
+                    document.getElementById('session-status').innerText = 'Session and test loop stopped.';
+                    appendLog(`Session ${currentSessionId} and test loop stopped at ${new Date().toLocaleString()}`);
+                    loadSessions();  // Refresh session list
+                } else {
+                    throw new Error('Failed to stop session');
+                }
+            } catch (error) {
+                document.getElementById('session-status').innerText = `Error: ${error.message}`;
+            }
+        }
+
+        // Load available sessions from backend
+        async function loadSessions() {
+            let url = '/api/get_sessions?limit=10';
+            const fromDate = document.getElementById('from-date').value;
+            const toDate = document.getElementById('to-date').value;
+            if (fromDate) url += `&from_date=${fromDate}`;
+            if (toDate) url += `&to_date=${toDate}`;
+            try {
+                const response = await fetch(url);
+                if (response.ok) {
+                    const sessions = await response.json();
+                    const select = document.getElementById('session-select');
+                    select.innerHTML = '<option value="">-- Select Session --</option>';
+                    sessions.forEach(s => {
+                        const option = document.createElement('option');
+                        option.value = s.id;
+                        if (s.end_time) {
+                            option.text = `Session ${s.id} (Ended: ${s.end_time})`;
+                        } else {
+                            option.text = `Session ${s.id} (Started: ${s.start_time})`;
+                        }
+                        select.appendChild(option);
+                    });
+                }
+            } catch (error) {
+                console.error('Error loading sessions:', error);
+            }
+        }
+
+        // Load and display map for selected session (using Leaflet)
+        async function loadMap() {
+            const sessionId = document.getElementById('session-select').value;
+            if (!sessionId) {
+                alert('Select a session first.');
+                return;
+            }
+            // Clear existing markers
+            map.eachLayer((layer) => {
+                if (layer instanceof L.Marker) {
+                    map.removeLayer(layer);
+                }
+            });
+            try {
+                const response = await fetch(`/api/get_map_data?session_id=${sessionId}`);
+                if (response.ok) {
+                    const data = await response.json();
+                    if (data.length > 0) {
+                        // Filter records with valid GPS (assuming latitude/longitude != 0 or null)
+                        const validData = data.filter(point => point.latitude && point.longitude && point.latitude !== 0 && point.longitude !== 0);
+                        if (validData.length > 0) {
+                            map.setView([validData[0].latitude, validData[0].longitude], 12);  // Center on first point
+                            validData.forEach(point => {
+                                L.marker([point.latitude, point.longitude]).addTo(map)
+                                    .bindPopup(`Time: ${point.timestamp}<br>RF Success Rate: ${point.rf_success_rate}%<br>SMS Successful Rate: ${point.sms_success_rate}%<br>Ping Successful Rate: ${point.ping_success_rate}%`);
+                            });
+                        } else {
+                            alert('No valid GPS data found for this session.');
+                        }
+                    } else {
+                        alert('No results found for this session.');
+                    }
+                } else {
+                    throw new Error('Failed to load map data');
+                }
+            } catch (error) {
+                console.error('Error loading map:', error);
+                alert('Error loading map data.');
+            }
+        }
+
+
+        function appendLog(message) {
+            const logDisplay = document.getElementById('log-display');
+            let timestamp = new Date().toLocaleString('en-US', {
+                year: 'numeric',
+                month: '2-digit',
+                day: '2-digit',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: false
+            }).replace(/[,]/g, '').replace(/\//g, '-'); // Format as "2025-09-10 11:53:00"
+
+            // If message contains a backend timestamp + log level, extract and convert it
+            const match = message.match(/^(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}(?:,\d{3})?) \[.*?\] (INFO|ERROR|DEBUG|WARNING):/);
+            if (match) {
+                const utcDate = new Date(match[1].replace(' ', 'T') + 'Z'); // Parse UTC string
+                timestamp = utcDate.toLocaleString('en-US', {
+                    year: 'numeric',
+                    month: '2-digit',
+                    day: '2-digit',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit',
+                    hour12: false
+                }).replace(/[,]/g, '').replace(/\//g, '-'); // Convert to local time
+                message = message.replace(match[0], '').trim(); // Strip timestamp + level from the rest
+            }
+
+            // Create a container <div> for this log line
+            const logLine = document.createElement("div");
+
+            // Timestamp
+            const tsSpan = document.createElement("span");
+            tsSpan.className = "log-timestamp";
+            tsSpan.textContent = `[${timestamp}] `;
+            logLine.appendChild(tsSpan);
+
+            // Add a fixed source prefix
+            const prefixSpan = document.createElement("span");
+            prefixSpan.style.color = "#00ffff"; // Cyan for prefix
+            prefixSpan.textContent = "[lte_test_app] ";
+            logLine.appendChild(prefixSpan);
+
+            // Split message into words and apply color coding
+            const words = message.split(' ');
+            words.forEach((word, index) => {
+                const span = document.createElement("span");
+
+                if (word.toLowerCase() === "error") {
+                    span.className = "log-error";
+                    span.textContent = word;
+                } else if (word.toLowerCase() === "failure") {
+                    span.className = "log-failure";
+                    span.textContent = word;
+                } else if (word.toLowerCase() === "disconnection") {
+                    span.className = "log-disconnection";
+                    span.textContent = word;
+                } else {
+                    span.style.color = "#0fe681ff"; // Lighter green for regular text
+                    span.textContent = word;
+                }
+
+                logLine.appendChild(span);
+                if (index < words.length - 1) logLine.appendChild(document.createTextNode(" "));
+            });
+
+            // Append the log line and auto-scroll
+            logDisplay.appendChild(logLine);
+            logDisplay.scrollTop = logDisplay.scrollHeight;
+        }
+
+        // Setup WebSocket connection for logs
+        function connectWebSocket() {
+            ws = new WebSocket(`ws://${window.location.host}/ws/logs`);
+            ws.onopen = () => {
+                appendLog("Connected to log websocket at " + new Date().toLocaleTimeString());
+                // Flush any buffered logs on connection
+                const wsHandler = { flush_buffer: () => {
+                    if (ws.readyState === WebSocket.OPEN) {
+                        fetch('/api/flush_logs', { method: 'POST' })
+                            .then(response => response.json())
+                            .then(data => {
+                                if (data.message && data.message !== "No buffered logs to flush") {
+                                    appendLog(data.message); // Only append if there's meaningful data
+                                }
+                            })
+                            .catch(error => appendLog(`Error flushing logs: ${error}`));
+                    }
+                }};
+                wsHandler.flush_buffer(); // Attempt to flush buffer on connect
+            };
+            ws.onmessage = (event) => {
+                appendLog(event.data); // Append received log messages
+                console.log("Received WebSocket message:", event.data);
+            };
+            ws.onclose = () => {
+                appendLog("Disconnected from log websocket. Reconnecting...");
+                setTimeout(connectWebSocket, 3000); // Retry connection after 3 seconds
+            };
+            ws.onerror = (error) => {
+                appendLog(`WebSocket error: ${error.message}`);
+            };
+        }
+
+        async function generateReport() {
+            const sessionId = document.getElementById('session-select').value;
+            if (!sessionId) {
+                alert('Select a session first.');
+                return;
+            }
+            try {
+                const response = await fetch(`/api/generate_report?session_id=${sessionId}`);
+                if (response.ok) {
+                    const blob = await response.blob();
+                    const url = window.URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.style.display = 'none';
+                    a.href = url;
+                    a.download = `${sessionId}_report.xlsx`;
+                    document.body.appendChild(a);
+                    a.click();
+                    window.URL.revokeObjectURL(url);
+                } else {
+                    throw new Error('Failed to generate report');
+                }
+            } catch (error) {
+                console.error('Error generating report:', error);
+                alert('Error generating report.');
+            }
+        }
+
+        // Enable/disable Generate Report button based on session selection
+        document.getElementById('session-select').addEventListener('change', function() {
+            const generateReportBtn = document.getElementById('generate-report-btn');
+            generateReportBtn.disabled = this.value === '';
+        });
+
+        // On page load
+        window.onload = () => {
+            initMap();
+            loadConfig();
+            loadSessions();
+            connectWebSocket(); // Start WebSocket connection
+            // Attempt immediate reconnection if connection fails on load
+            setTimeout(() => {
+                if (ws.readyState === WebSocket.CONNECTING || ws.readyState === WebSocket.CLOSING) {
+                    appendLog("Initial connection attempt failed, retrying...");
+                    connectWebSocket();
+                }
+            }, 1000);
+        };
+    </script>
+</body>
+</html>
